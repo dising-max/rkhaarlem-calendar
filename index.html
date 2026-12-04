@@ -136,7 +136,7 @@
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 18px 22px 22px;
+      padding: 18px 22px 20px;
       margin-bottom: 24px;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
     }
@@ -205,7 +205,7 @@
 
     .wheel-layout {
       display: grid;
-      grid-template-columns: 240px minmax(340px, 430px) 1fr;
+      grid-template-columns: 245px minmax(340px, 430px) 1fr;
       gap: 24px;
       align-items: center;
     }
@@ -213,20 +213,19 @@
     .wheel-side-info {
       display: flex;
       flex-direction: column;
-      gap: 12px;
     }
 
     .saint-art-card {
       background: var(--bg-page);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 10px;
+      padding: 11px;
       text-align: center;
     }
 
     .saint-art-frame {
       width: 100%;
-      height: 195px;
+      height: 215px;
       border-radius: 6px;
       overflow: hidden;
       background: #eceae4;
@@ -245,18 +244,25 @@
     }
 
     .saint-art-caption {
-      margin-top: 7px;
-      font-family: 'Droid Serif', Georgia, serif;
-      font-size: 0.78rem;
-      line-height: 1.35;
-      color: var(--text-muted);
+      margin-top: 9px;
+      text-align: left;
     }
 
     .saint-art-caption strong {
       display: block;
       color: var(--text-main);
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 0.88rem;
+      line-height: 1.3;
+    }
+
+    .saint-art-caption .saint-bio-text {
+      display: block;
+      margin-top: 4px;
       font-family: 'Roboto', Arial, sans-serif;
-      font-size: 0.79rem;
+      font-size: 0.8rem;
+      line-height: 1.42;
+      color: var(--text-muted);
     }
 
     .side-section-header {
@@ -323,21 +329,45 @@
       margin-bottom: 0;
     }
 
-    .season-legend-list {
+    /* Horizontale legenda van 1 regel breed onder de kalender */
+    .seasons-horizontal-bar {
+      margin-top: 16px;
+      padding: 9px 14px;
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 18px;
+      flex-wrap: wrap;
+      font-size: 0.8rem;
+    }
+
+    .seasons-bar-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .season-legend-row {
       list-style: none;
       padding: 0;
       margin: 0;
       display: flex;
-      flex-direction: column;
-      gap: 5px;
-      font-size: 0.8rem;
+      align-items: center;
+      gap: 8px 18px;
+      flex-wrap: wrap;
     }
 
     .season-legend-item {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 6px;
       color: var(--text-main);
+      white-space: nowrap;
     }
 
     .season-dot {
@@ -1396,7 +1426,7 @@
         grid-template-columns: 1fr;
       }
       .saint-art-frame {
-        height: 220px;
+        height: 230px;
       }
       .content-grid {
         grid-template-columns: 1fr;
@@ -1460,7 +1490,7 @@
       </div>
 
       <div class="wheel-layout">
-        <!-- Linker kolom: Afbeelding van de Heilige / Feestdag + seizoenslegenda -->
+        <!-- Linker kolom: Afbeelding + toelichting direct onder de foto -->
         <div class="wheel-side-info">
           <div class="saint-art-card">
             <div class="saint-art-frame">
@@ -1468,20 +1498,8 @@
             </div>
             <div class="saint-art-caption" id="saint-art-caption">
               <strong>H. Johannes van Damascus</strong>
-              <span>Kerkelijke afbeelding &bull; Romeinse kalender</span>
+              <span class="saint-bio-text">Syrische monnik en theoloog (8e eeuw), verdediger van de verering van heilige iconen.</span>
             </div>
-          </div>
-
-          <div class="detail-card-block">
-            <div class="side-section-label" style="margin-bottom:6px;">Kerkelijke tijden</div>
-            <ul class="season-legend-list">
-              <li class="season-legend-item"><span class="season-dot" style="background:#6b4c9a;"></span>Advent (voor Kerstmis)</li>
-              <li class="season-legend-item"><span class="season-dot" style="background:#e5e0d3;"></span>Kersttijd (Kerstmis – Epifanie)</li>
-              <li class="season-legend-item"><span class="season-dot" style="background:#c5d1c3;"></span>Tijd door het jaar I</li>
-              <li class="season-legend-item"><span class="season-dot" style="background:#8a72a8;"></span>Veertigdagentijd (voor Pasen)</li>
-              <li class="season-legend-item"><span class="season-dot" style="background:#e8dfbe;"></span>Paastijd (Pasen – Pinksteren)</li>
-              <li class="season-legend-item"><span class="season-dot" style="background:#b9c9b7;"></span>Tijd door het jaar II</li>
-            </ul>
           </div>
         </div>
 
@@ -1516,7 +1534,6 @@
               <p><strong>Credo (Geloofsbelijdenis):</strong> Wordt samen gebeden of gezongen na de preek op alle zondagen en hoogfeesten.</p>
             </div>
             <div id="wheel-secondary-text" style="margin-top:8px; font-size:0.82rem; color:var(--diocese-red); display:none;"></div>
-            <div id="wheel-note-text" style="margin-top:8px; font-size:0.82rem; color:var(--text-muted); display:none;"></div>
           </div>
 
           <div class="detail-card-block">
@@ -1530,6 +1547,19 @@
             <button type="button" class="prayer-toggle-btn" id="btn-open-rosary" onclick="openDrawerTab('rosary')">Rozenkrans &amp; Getijden</button>
           </div>
         </div>
+      </div>
+
+      <!-- Kerkelijke tijden als 1 horizontale balk onder de kalender -->
+      <div class="seasons-horizontal-bar">
+        <span class="seasons-bar-label">Kerkelijke tijden:</span>
+        <ul class="season-legend-row">
+          <li class="season-legend-item"><span class="season-dot" style="background:#6b4c9a;"></span>Advent</li>
+          <li class="season-legend-item"><span class="season-dot" style="background:#e5e0d3;"></span>Kersttijd</li>
+          <li class="season-legend-item"><span class="season-dot" style="background:#c5d1c3;"></span>Tijd door het jaar I</li>
+          <li class="season-legend-item"><span class="season-dot" style="background:#8a72a8;"></span>Veertigdagentijd</li>
+          <li class="season-legend-item"><span class="season-dot" style="background:#e8dfbe;"></span>Paastijd</li>
+          <li class="season-legend-item"><span class="season-dot" style="background:#b9c9b7;"></span>Tijd na Pinksteren</li>
+        </ul>
       </div>
 
       <!-- Uitklapbaar venster: Nederlandse mislezingen, Gebed & Rozenkrans/Getijden -->
@@ -1925,7 +1955,7 @@
 
       let wikiSlug = fixed && fixed.wiki ? fixed.wiki : null;
       let displayTitle = fixed ? fixed.title : info.title;
-      let subLabel = info.seasonLabel;
+      let bioText = (fixed && fixed.note) ? fixed.note : (info.note || info.seasonLabel);
 
       if (!wikiSlug) {
         const rawTitle = (info.title || "").split(",")[0].trim();
@@ -1937,7 +1967,7 @@
         }
       }
 
-      capEl.innerHTML = '<strong>' + displayTitle + '</strong><span>' + subLabel + '</span>';
+      capEl.innerHTML = '<strong>' + displayTitle + '</strong><span class="saint-bio-text">' + bioText + '</span>';
 
       function applyImage(url) {
         if (!url) return;
@@ -2257,14 +2287,6 @@
         secEl.style.display = "block";
       } else {
         secEl.style.display = "none";
-      }
-
-      const noteEl = document.getElementById("wheel-note-text");
-      if (info.note) {
-        noteEl.textContent = info.note;
-        noteEl.style.display = "block";
-      } else {
-        noteEl.style.display = "none";
       }
 
       const rds = liveOrdo.readings || {};
