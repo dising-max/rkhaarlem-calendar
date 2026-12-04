@@ -132,12 +132,12 @@
       padding: 0 18px;
     }
 
-    /* VOLLE BREEDTE: Liturgische weekbalk met VANDAAG altijd in het midden */
+    /* VOLLE BREEDTE: Liturgische Jaarcirkel & Ordo-kaart */
     .liturgy-full-section {
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 18px 20px 20px;
+      padding: 18px 22px 22px;
       margin-bottom: 24px;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
     }
@@ -146,9 +146,11 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
       gap: 10px;
       flex-wrap: wrap;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
     }
 
     .liturgy-bar-title {
@@ -202,132 +204,229 @@
       border-color: #10b981;
     }
 
-    .liturgy-timeline {
+    /* 3-koloms Ordo-opzet rond de Liturgische Jaarcirkel */
+    .wheel-layout {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(300px, 2.5fr) repeat(3, minmax(0, 1fr));
-      gap: 10px;
-      align-items: stretch;
+      grid-template-columns: 230px minmax(340px, 430px) 1fr;
+      gap: 24px;
+      align-items: center;
     }
 
-    .day-side-card {
-      background: var(--bg-page);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 10px;
-      min-height: 175px;
-      text-align: center;
-      cursor: pointer;
+    .wheel-side-info {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      align-items: center;
-      gap: 6px;
-      font-family: inherit;
-      transition: border-color 0.15s ease, background 0.15s ease, transform 0.1s ease;
+      gap: 12px;
     }
 
-    .day-side-card.past {
-      opacity: 0.88;
-    }
-
-    .day-side-card:hover {
-      opacity: 1;
-      background: #ffffff;
-      border-color: var(--diocese-red);
-      transform: translateY(-1px);
-    }
-
-    .day-side-card.selected-side {
-      opacity: 1;
-      background: #ffffff;
-      border-color: var(--diocese-red);
-      box-shadow: 0 2px 8px rgba(200, 16, 46, 0.14);
-    }
-
-    .side-top {
-      width: 100%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 4px;
-      font-size: 0.78rem;
+    .side-section-label {
+      font-size: 0.73rem;
       font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .season-legend-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.84rem;
+    }
+
+    .season-legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-main);
+    }
+
+    .season-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      flex-shrink: 0;
+      border: 1px solid rgba(0, 0, 0, 0.18);
+    }
+
+    .wheel-stage {
+      position: relative;
+      width: 100%;
+      max-width: 410px;
+      margin: 0 auto;
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .wheel-svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+      user-select: none;
+    }
+
+    .wheel-segment {
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+    }
+
+    .wheel-segment:hover {
+      opacity: 0.85;
+    }
+
+    .wheel-arc-label {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 9.2px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      fill: #64748b;
+      text-transform: uppercase;
+      pointer-events: none;
+    }
+
+    .wheel-marker-label {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      fill: #222222;
+      text-transform: uppercase;
+    }
+
+    /* Centrale datumkaart binnenin de cirkel */
+    .wheel-center-overlay {
+      position: absolute;
+      width: 62%;
+      height: 62%;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 12px;
+      pointer-events: none;
+    }
+
+    .wheel-center-overlay > * {
+      pointer-events: auto;
+    }
+
+    .wheel-weekday {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
       color: var(--text-muted);
     }
 
-    .side-body {
-      flex: 1;
+    .wheel-nav-row {
       display: flex;
-      flex-direction: column;
-      justify-content: center;
       align-items: center;
+      justify-content: space-between;
       width: 100%;
+      margin: 2px 0;
     }
 
-    .side-title {
-      font-size: 0.84rem;
-      line-height: 1.35;
+    .wheel-nav-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: #ffffff;
       color: var(--text-main);
-      font-weight: 500;
-      text-align: center;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .wheel-nav-btn:hover {
+      border-color: var(--diocese-red);
+      color: var(--diocese-red);
+      background: var(--diocese-red-soft);
+    }
+
+    .wheel-day-num {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: clamp(2.1rem, 4.5vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--text-main);
+    }
+
+    .wheel-month-year {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-style: italic;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+
+    .wheel-feast-title {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #4c1d95;
+      max-width: 96%;
       display: -webkit-box;
       -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
 
-    .side-rank {
-      font-size: 0.74rem;
+    .wheel-season-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
       color: var(--text-muted);
       margin-top: 4px;
     }
 
-    /* Grote centrale kaart in het midden: ALTIJD VANDAAG */
-    .day-center-card {
-      background: #ffffff;
-      border: 1.5px solid var(--diocese-red);
-      border-top: 5px solid #6b21a8;
-      border-radius: 9px;
-      padding: 16px 20px;
-      min-height: 175px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      align-items: center;
-      text-align: center;
-      gap: 10px;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
-    }
-
-    .center-top {
-      width: 100%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .center-date {
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+    .wheel-reset-btn {
+      margin-top: 6px;
+      font-size: 0.74rem;
+      font-weight: 500;
       color: var(--diocese-red);
+      background: var(--diocese-red-soft);
+      border: 1px solid rgba(200, 16, 46, 0.25);
+      border-radius: 999px;
+      padding: 2px 10px;
+      cursor: pointer;
     }
 
-    .center-body {
-      flex: 1;
+    /* Rechter paneel naast de cirkel: Ordo-details, lezingen & knoppen */
+    .wheel-details-panel {
       display: flex;
       flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      gap: 5px;
-      padding: 2px 0;
+      gap: 12px;
     }
 
-    .liturgy-color-pill {
+    .detail-card-block {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+
+    .ordo-pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .liturgy-color-pill, .ordo-pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
@@ -336,9 +435,14 @@
       font-size: 0.8rem;
       font-weight: 500;
       border: 1px solid var(--border);
-      background: var(--bg-page);
+      background: #ffffff;
       color: var(--text-main);
-      white-space: nowrap;
+    }
+
+    .ordo-pill.fasting {
+      background: var(--purple-soft);
+      color: var(--purple-text);
+      border-color: #ddd6fe;
     }
 
     .liturgy-swatch {
@@ -350,82 +454,25 @@
       flex-shrink: 0;
     }
 
-    .center-feast {
-      font-family: 'Droid Serif', Georgia, serif;
-      font-size: 1.3rem;
-      font-weight: 700;
-      color: var(--text-main);
-      line-height: 1.3;
-    }
-
-    .center-season {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      font-weight: 500;
-    }
-
-    .center-note {
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      line-height: 1.45;
-      max-width: 96%;
-    }
-
-    .ordo-strip {
-      margin-top: 12px;
-      padding: 10px 14px;
-      background: var(--bg-page);
-      border: 1px solid var(--border);
-      border-radius: 7px;
+    .readings-preview-list {
+      list-style: none;
+      padding: 0;
+      margin: 4px 0 0;
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
+      flex-direction: column;
+      gap: 4px;
       font-size: 0.86rem;
     }
 
-    .ordo-pills-row {
+    .readings-preview-list li strong {
+      color: var(--diocese-red);
+      font-weight: 500;
+    }
+
+    .drawer-action-row {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
-      gap: 7px;
-    }
-
-    .ordo-pill {
-      font-size: 0.8rem;
-      font-weight: 500;
-      padding: 3px 10px;
-      border-radius: 999px;
-      background: #ffffff;
-      color: var(--text-main);
-      border: 1px solid var(--border);
-    }
-
-    .ordo-pill.fasting {
-      background: var(--purple-soft);
-      color: var(--purple-text);
-      border-color: #ddd6fe;
-    }
-
-    .ordo-readings {
-      color: var(--text-main);
-      line-height: 1.45;
-    }
-
-    .ordo-readings a {
-      color: var(--diocese-red);
-      font-weight: 500;
-      text-decoration: none;
-      margin-left: 6px;
-    }
-
-    .center-secondary {
-      font-size: 0.82rem;
-      color: var(--diocese-red);
-      background: var(--diocese-red-soft);
-      padding: 3px 10px;
-      border-radius: 5px;
+      gap: 8px;
     }
 
     .prayer-toggle-btn {
@@ -435,8 +482,8 @@
       color: var(--diocese-red);
       background: var(--diocese-red-soft);
       border: 1px solid rgba(200, 16, 46, 0.28);
-      border-radius: 999px;
-      padding: 5px 15px;
+      border-radius: 6px;
+      padding: 7px 13px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -444,19 +491,19 @@
       transition: background 0.15s ease, color 0.15s ease;
     }
 
-    .prayer-toggle-btn:hover {
+    .prayer-toggle-btn:hover, .prayer-toggle-btn.active {
       background: var(--diocese-red);
       color: #ffffff;
     }
 
-    /* Uitklapbaar gebedsblok (NL, Latijn & Rozenkrans/Getijden) */
+    /* Uitklapbaar venster: Mislezingen (NL), Gebed (NL/Latijn) & Rozenkrans/Getijden */
     .prayer-drawer {
-      margin-top: 12px;
+      margin-top: 16px;
       background: #fcfbfa;
       border: 1px solid var(--border);
       border-top: 3px solid var(--diocese-red);
       border-radius: 8px;
-      padding: 16px 18px;
+      padding: 18px 20px;
       display: none;
     }
 
@@ -466,7 +513,7 @@
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
       padding-bottom: 10px;
       border-bottom: 1px solid var(--border);
     }
@@ -500,7 +547,7 @@
 
     .prayer-heading {
       font-family: 'Droid Serif', Georgia, serif;
-      font-size: 1.06rem;
+      font-size: 1.08rem;
       font-weight: 700;
       color: var(--text-main);
       margin: 0 0 6px;
@@ -509,7 +556,7 @@
     .prayer-body {
       font-family: 'Droid Serif', Georgia, serif;
       font-size: 0.96rem;
-      line-height: 1.7;
+      line-height: 1.72;
       color: var(--text-main);
       white-space: pre-line;
       margin: 0;
@@ -517,6 +564,18 @@
 
     .prayer-body.latin {
       font-style: italic;
+    }
+
+    .reading-section {
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .reading-section:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
     }
 
     .prayer-dual-grid {
@@ -564,7 +623,7 @@
     }
 
     .prayer-footer-bar {
-      margin-top: 12px;
+      margin-top: 14px;
       padding-top: 10px;
       border-top: 1px dashed var(--border);
       display: flex;
@@ -580,25 +639,6 @@
       color: var(--diocese-red);
       text-decoration: none;
       font-weight: 500;
-    }
-
-    .selected-day-banner {
-      margin-top: 12px;
-      background: var(--bg-page);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--diocese-red);
-      border-radius: 7px;
-      padding: 10px 14px;
-      display: none;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      font-size: 0.88rem;
-    }
-
-    .selected-day-banner strong {
-      color: var(--diocese-red);
     }
 
     .close-banner-btn {
@@ -617,7 +657,7 @@
       color: var(--diocese-red);
     }
 
-    /* 2-koloms hoofdgedeelte onder de weekbalk */
+    /* 2-koloms hoofdgedeelte onder de cirkel */
     .content-grid {
       display: grid;
       grid-template-columns: 350px 1fr;
@@ -631,7 +671,6 @@
       gap: 18px;
     }
 
-    /* Heiligenkalender & Naamdagen kaart (bovenaan in linkerkolom) */
     .saints-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -735,7 +774,6 @@
       font-weight: 500;
     }
 
-    /* Inklapbare accordeon voor Hoe werkt het abonneren? */
     details.guide-accordion {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -806,7 +844,6 @@
       min-width: 0;
     }
 
-    /* Parochie-kiezer (1 of meerdere selecteren) */
     .parish-filter-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -1231,12 +1268,11 @@
     }
 
     @media (max-width: 1040px) {
-      .liturgy-timeline {
-        grid-template-columns: repeat(3, 1fr);
+      .wheel-layout {
+        grid-template-columns: 1fr;
       }
-      .day-center-card {
-        grid-column: 1 / -1;
-        order: -1;
+      .wheel-side-info {
+        order: 2;
       }
       .content-grid {
         grid-template-columns: 1fr;
@@ -1253,12 +1289,6 @@
       .page-wrap {
         margin: 16px auto 36px;
         padding: 0 14px;
-      }
-      .liturgy-timeline {
-        grid-template-columns: 1fr 1fr;
-      }
-      .day-side-card {
-        min-height: 120px;
       }
       .prayer-dual-grid, .hours-grid {
         grid-template-columns: 1fr;
@@ -1295,28 +1325,81 @@
   </header>
 
   <div class="page-wrap">
-    <!-- VOLLE BREEDTE: Liturgische weekbalk met VANDAAG altijd vast in het midden -->
-    <section class="liturgy-full-section" aria-label="Liturgische weekkalender">
+    <!-- VOLLE BREEDTE: Liturgische Jaarcirkel & Dagelijks Ordo -->
+    <section class="liturgy-full-section" aria-label="Liturgisch jaar en dagelijks Ordo">
       <div class="liturgy-bar-header">
-        <span class="liturgy-bar-title">Liturgische kalender &bull; Afgelopen 3 dagen, vandaag &amp; komende 3 dagen</span>
+        <span class="liturgy-bar-title">Liturgisch Jaar &bull; Romeinse kalender (Bisdom Haarlem-Amsterdam)</span>
         <div class="liturgy-bar-actions">
           <button type="button" class="mini-btn" onclick="copyLink('https://dising-max.github.io/rkhaarlem-calendar/liturgische-kalender.ics', this)">Kopieer kalender-link</button>
           <a class="mini-btn primary" href="https://dising-max.github.io/rkhaarlem-calendar/liturgische-kalender.ics" download="liturgische-kalender.ics">Download jaarkalender (.ics)</a>
         </div>
       </div>
 
-      <div class="liturgy-timeline" id="liturgy-timeline"></div>
+      <div class="wheel-layout">
+        <!-- Linker kolom: Kerkelijke tijden legenda & toelichting -->
+        <div class="wheel-side-info">
+          <div class="detail-card-block">
+            <div class="side-section-label">Kerkelijke tijden in het jaar</div>
+            <ul class="season-legend-list">
+              <li class="season-legend-item"><span class="season-dot" style="background:#6b4c9a;"></span>Advent (4 weken voor Kerstmis)</li>
+              <li class="season-legend-item"><span class="season-dot" style="background:#e5e0d3;"></span>Kersttijd (Kerstmis t/m Epifanie)</li>
+              <li class="season-legend-item"><span class="season-dot" style="background:#c5d1c3;"></span>Tijd door het jaar I</li>
+              <li class="season-legend-item"><span class="season-dot" style="background:#8a72a8;"></span>Veertigdagentijd (voor Pasen)</li>
+              <li class="season-legend-item"><span class="season-dot" style="background:#e8dfbe;"></span>Paastijd (Pasen t/m Pinksteren)</li>
+              <li class="season-legend-item"><span class="season-dot" style="background:#b9c9b7;"></span>Tijd door het jaar II</li>
+            </ul>
+          </div>
+          <div class="detail-card-block" id="wheel-note-box" style="font-size:0.84rem; color:var(--text-muted);">
+            Klik op <strong>&lsaquo;</strong> of <strong>&rsaquo;</strong> in de cirkel (of op een segment van de ring) om door het liturgisch jaar te bladeren.
+          </div>
+        </div>
 
-      <!-- Rustige Ordo-balk voor Vandaag (Gloria/Credo, vasten & mislezingen) -->
-      <div class="ordo-strip" id="today-ordo-strip"></div>
+        <!-- Midden: Interactieve Liturgische Jaarcirkel (SVG) -->
+        <div class="wheel-stage">
+          <svg class="wheel-svg" id="liturgical-wheel-svg" viewBox="0 0 360 360" aria-label="Cirkel van het kerkelijk jaar"></svg>
+          <div class="wheel-center-overlay">
+            <div class="wheel-weekday" id="wheel-weekday">VRIJDAG</div>
+            <div class="wheel-nav-row">
+              <button type="button" class="wheel-nav-btn" onclick="stepSelectedDate(-1)" aria-label="Vorige dag">&lsaquo;</button>
+              <div class="wheel-day-num" id="wheel-day-num">4</div>
+              <button type="button" class="wheel-nav-btn" onclick="stepSelectedDate(1)" aria-label="Volgende dag">&rsaquo;</button>
+            </div>
+            <div class="wheel-month-year" id="wheel-month-year">december 2026</div>
+            <div class="wheel-feast-title" id="wheel-feast-title">H. Johannes van Damascus</div>
+            <div class="wheel-season-tag" id="wheel-season-tag">ADVENT</div>
+            <button type="button" class="wheel-reset-btn" id="wheel-reset-btn" style="display:none;" onclick="resetToToday()">&#8634; Terug naar vandaag</button>
+          </div>
+        </div>
 
-      <!-- Uitklapbaar tweetalig gebedsblok + Rozenkrans & Getijden -->
+        <!-- Rechter kolom: Ordo-regels, Nederlandse mislezingen & directe leesknoppen -->
+        <div class="wheel-details-panel">
+          <div class="detail-card-block">
+            <div class="side-section-label">Liturgische voorschriften (Ordo)</div>
+            <div class="ordo-pills-row" id="wheel-ordo-pills"></div>
+            <div id="wheel-secondary-text" style="margin-top:8px; font-size:0.82rem; color:var(--diocese-red); display:none;"></div>
+          </div>
+
+          <div class="detail-card-block">
+            <div class="side-section-label">Mislezingen van de dag</div>
+            <ul class="readings-preview-list" id="wheel-readings-list"></ul>
+          </div>
+
+          <div class="drawer-action-row">
+            <button type="button" class="prayer-toggle-btn" id="btn-open-readings" onclick="openDrawerTab('readings')">Lees mislezingen (NL)</button>
+            <button type="button" class="prayer-toggle-btn" id="btn-open-prayers" onclick="openDrawerTab('dual')">Gebed (NL / Latijn)</button>
+            <button type="button" class="prayer-toggle-btn" id="btn-open-rosary" onclick="openDrawerTab('rosary')">Rozenkrans &amp; Getijden</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Uitklapbaar venster: Nederlandse mislezingen, Gebed & Rozenkrans/Getijden -->
       <div class="prayer-drawer" id="prayer-drawer">
         <div class="prayer-drawer-top">
           <div class="lang-tabs" role="tablist">
-            <button type="button" class="lang-tab active" data-lang="dual" onclick="setPrayerLang('dual')">NL &amp; Latijn</button>
-            <button type="button" class="lang-tab" data-lang="nl" onclick="setPrayerLang('nl')">Nederlands</button>
-            <button type="button" class="lang-tab" data-lang="la" onclick="setPrayerLang('la')">Latijn</button>
+            <button type="button" class="lang-tab active" data-lang="readings" onclick="setPrayerLang('readings')">Mislezingen (NL)</button>
+            <button type="button" class="lang-tab" data-lang="dual" onclick="setPrayerLang('dual')">Gebed NL &amp; Latijn</button>
+            <button type="button" class="lang-tab" data-lang="nl" onclick="setPrayerLang('nl')">Gebed NL</button>
+            <button type="button" class="lang-tab" data-lang="la" onclick="setPrayerLang('la')">Gebed Latijn</button>
             <button type="button" class="lang-tab" data-lang="rosary" onclick="setPrayerLang('rosary')">Rozenkrans &amp; Getijden</button>
           </div>
           <div style="display:flex; gap:8px; align-items:center;">
@@ -1329,22 +1412,17 @@
           <span><strong>Officiële bronnen:</strong></span>
           <div style="display:flex; gap:12px; flex-wrap:wrap;">
             <a href="https://getijden.kdoc.nl/" target="_blank" rel="noopener">Getijdengebed (NL) &rarr;</a>
-            <a href="https://universalis.com/Europe/mass.htm" target="_blank" rel="noopener">Mislezingen van de dag &rarr;</a>
+            <a href="https://www.debijbel.nl/bijbel" target="_blank" rel="noopener">Online Bijbel (NBV21) &rarr;</a>
             <a href="https://universalis.com/la/" target="_blank" rel="noopener">Liturgia Horarum (Latijn) &rarr;</a>
           </div>
         </div>
-      </div>
-
-      <div class="selected-day-banner" id="selected-day-banner">
-        <div id="selected-day-text"></div>
-        <button type="button" class="close-banner-btn" onclick="clearSideSelection()">Sluiten</button>
       </div>
     </section>
 
     <!-- 2-KOLOMS HOOFDINHOUD -->
     <main class="content-grid">
       <div class="left-column">
-        <!-- 1. Heiligenkalender & Naamdagen (bovenaan in linkerkolom) -->
+        <!-- 1. Heiligenkalender & Naamdagen -->
         <section class="saints-box" aria-label="Heiligenoverzicht">
           <h2 class="guide-title">Heiligen &amp; Naamdagen</h2>
           <input
@@ -1402,7 +1480,6 @@
           <ul class="upcoming-list" id="upcoming-list"></ul>
         </section>
 
-        <!-- Gefilterde of gegroepeerde kerkenlijst -->
         <div id="list"></div>
       </div>
     </main>
@@ -1652,32 +1729,20 @@
       "12-28": { date: "28 dec", title: "HH. Onnozele Kinderen, martelaren", color: "red", rank: "Feest", note: "Gedachtenis van de jonge kinderen van Betlehem die door koning Herodes werden gedood." }
     };
 
-    let timelineDays = [];
-    let selectedSideIndex = null;
+    const todayDate = new Date();
+    todayDate.setHours(0, 0, 0, 0);
+    let selectedDate = new Date(todayDate);
+    let dayCache = {};
     let prayersConfig = null;
     let liveOrdoDays = {};
     let allSaintsRegistry = [];
-    let currentPrayerLang = "dual";
+    let currentPrayerLang = "readings";
     let prayerDrawerOpen = false;
 
     function formatIsoDate(d) {
       return d.getFullYear() + "-" +
         String(d.getMonth() + 1).padStart(2, "0") + "-" +
         String(d.getDate()).padStart(2, "0");
-    }
-
-    function formatLongDate(d) {
-      const s = d.toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-      return s.charAt(0).toUpperCase() + s.slice(1);
-    }
-
-    function formatShortChipDate(d, offset) {
-      const wd = d.toLocaleDateString("nl-NL", { weekday: "short" }).replace(".", "");
-      const capWd = wd.charAt(0).toUpperCase() + wd.slice(1);
-      const mon = d.toLocaleDateString("nl-NL", { month: "short" }).replace(".", "");
-      if (offset === -1) return "Gisteren (" + d.getDate() + " " + mon + ")";
-      if (offset === 1) return "Morgen (" + d.getDate() + " " + mon + ")";
-      return capWd + " " + d.getDate() + " " + mon;
     }
 
     function getRosaryForDate(d) {
@@ -1723,7 +1788,7 @@
         return {
           title: fixed.title,
           rank: fixed.rank,
-          season: fixed.rank + " • Romeinse kalender",
+          seasonLabel: (m === 12 && day <= 24) ? "ADVENT" : "ROMEINSE KALENDER",
           seasonKey: (m === 12 && day <= 24) ? "advent" : "ordinary",
           color: fixed.color,
           note: fixed.note || "",
@@ -1735,7 +1800,7 @@
         return {
           title: isSunday ? "Zondag van de Advent" : "Feria van de Advent",
           rank: isSunday ? "Zondag" : "Feria",
-          season: "Advent • Kerkelijk jaar",
+          seasonLabel: "ADVENT",
           seasonKey: "advent",
           color: "violet",
           note: "Tijd van verwachting en voorbereiding op de komst van de Heer met Kerstmis.",
@@ -1746,7 +1811,7 @@
         return {
           title: isSunday ? "Zondag in de Kersttijd" : "Dag in de Kersttijd",
           rank: isSunday ? "Zondag" : "Feria",
-          season: "Kersttijd • Kerkelijk jaar",
+          seasonLabel: "KERSTTIJD",
           seasonKey: "christmas",
           color: "white",
           note: "Viering van de geboorte en openbaring van Jezus Christus.",
@@ -1757,7 +1822,7 @@
         return {
           title: isSunday ? "Zondag in de Veertigdagentijd" : "Feria in de Veertigdagentijd",
           rank: isSunday ? "Zondag" : "Feria",
-          season: "Veertigdagentijd • Kerkelijk jaar",
+          seasonLabel: "VEERTIGDAGENTIJD",
           seasonKey: "lent",
           color: "violet",
           note: "Periode van gebed, vasten en naastenliefde op weg naar Pasen.",
@@ -1768,7 +1833,7 @@
         return {
           title: isSunday ? "Zondag van Pasen" : "Dag in de Paastijd",
           rank: isSunday ? "Zondag" : "Feria",
-          season: "Paastijd • Kerkelijk jaar",
+          seasonLabel: "PAASTIJD",
           seasonKey: "easter",
           color: "white",
           note: "Vreugdetijd van de Verrijzenis van de Heer.",
@@ -1778,7 +1843,7 @@
       return {
         title: isSunday ? "Zondag door het jaar" : "Feria door het jaar",
         rank: isSunday ? "Zondag" : "Feria",
-        season: "Romeinse kalender",
+        seasonLabel: "TIJD DOOR HET JAAR",
         seasonKey: "ordinary",
         color: "green",
         note: "",
@@ -1786,21 +1851,244 @@
       };
     }
 
-    function getTodayPrayerEntry() {
-      const todayItem = timelineDays[3];
-      if (!todayItem) return null;
+    function getLiturgicalYearProgress(d) {
+      // Liturgisch jaar loopt van ~29 november tot ~28 november het volgende jaar
+      const year = d.getFullYear();
+      let startOfLitYear = new Date(year, 10, 29); // 29 nov
+      if (d < startOfLitYear) {
+        startOfLitYear = new Date(year - 1, 10, 29);
+      }
+      const nextStart = new Date(startOfLitYear.getFullYear() + 1, 10, 29);
+      const ratio = (d - startOfLitYear) / (nextStart - startOfLitYear);
+      return Math.max(0, Math.min(0.999, ratio));
+    }
 
-      const isoKey = formatIsoDate(todayItem.dateObj);
-      const liveOrdo = liveOrdoDays[isoKey] || {};
-      const fallbackSeason = (prayersConfig && prayersConfig.seasons && prayersConfig.seasons[todayItem.seasonKey]) || {};
-      const fallbackFeast = (prayersConfig && prayersConfig.feasts && prayersConfig.feasts[todayItem.mmdd]) || null;
+    function polarToCartesian(cx, cy, r, angleDeg) {
+      const rad = (angleDeg - 90) * Math.PI / 180.0;
+      return {
+        x: cx + (r * Math.cos(rad)),
+        y: cy + (r * Math.sin(rad))
+      };
+    }
+
+    function describeArc(cx, cy, rOuter, rInner, startAngle, endAngle) {
+      const startOut = polarToCartesian(cx, cy, rOuter, endAngle);
+      const endOut = polarToCartesian(cx, cy, rOuter, startAngle);
+      const startIn = polarToCartesian(cx, cy, rInner, endAngle);
+      const endIn = polarToCartesian(cx, cy, rInner, startAngle);
+      const largeArc = endAngle - startAngle <= 180 ? "0" : "1";
+      return [
+        "M", startOut.x, startOut.y,
+        "A", rOuter, rOuter, 0, largeArc, 0, endOut.x, endOut.y,
+        "L", endIn.x, endIn.y,
+        "A", rInner, rInner, 0, largeArc, 1, startIn.x, startIn.y,
+        "Z"
+      ].join(" ");
+    }
+
+    function renderLiturgicalWheel() {
+      const svg = document.getElementById("liturgical-wheel-svg");
+      if (!svg) return;
+
+      const cx = 180, cy = 180, rOuter = 148, rInner = 126, rLabel = 160;
+      // Segmenten van het kerkelijk jaar in graden (0° = boven = begin Advent)
+      const segments = [
+        { label: "ADVENT", start: 0, end: 26, color: "#6b4c9a", jumpMonth: 11, jumpDay: 4 },
+        { label: "KERSTTIJD", start: 26, end: 44, color: "#e5e0d3", jumpMonth: 11, jumpDay: 26 },
+        { label: "TIJD DOOR HET JAAR I", start: 44, end: 82, color: "#c5d1c3", jumpMonth: 0, jumpDay: 20 },
+        { label: "VEERTIGDAGENTIJD", start: 82, end: 127, color: "#8a72a8", jumpMonth: 2, jumpDay: 15 },
+        { label: "PAASTIJD", start: 127, end: 176, color: "#e8dfbe", jumpMonth: 3, jumpDay: 25 },
+        { label: "TIJD NA PINKSTEREN", start: 176, end: 360, color: "#b9c9b7", jumpMonth: 6, jumpDay: 15 }
+      ];
+
+      let svgHtml = '<defs>';
+      segments.forEach(function(seg, i) {
+        const mid = (seg.start + seg.end) / 2;
+        const p1 = polarToCartesian(cx, cy, rLabel, seg.start + 2);
+        const p2 = polarToCartesian(cx, cy, rLabel, seg.end - 2);
+        const largeArc = (seg.end - seg.start) > 180 ? 1 : 0;
+        svgHtml += '<path id="wheel-text-arc-' + i + '" d="M ' + p1.x + ' ' + p1.y + ' A ' + rLabel + ' ' + rLabel + ' 0 ' + largeArc + ' 1 ' + p2.x + ' ' + p2.y + '" fill="none" />';
+      });
+      svgHtml += '</defs>';
+
+      // Teken segmenten
+      segments.forEach(function(seg, i) {
+        const dPath = describeArc(cx, cy, rOuter, rInner, seg.start + 0.6, seg.end - 0.6);
+        svgHtml += '<path class="wheel-segment" d="' + dPath + '" fill="' + seg.color + '" onclick="jumpToSeason(' + seg.jumpMonth + ',' + seg.jumpDay + ')"><title>' + seg.label + '</title></path>';
+        if ((seg.end - seg.start) >= 22) {
+          svgHtml += '<text class="wheel-arc-label"><textPath href="#wheel-text-arc-' + i + '" startOffset="50%" text-anchor="middle">' + seg.label + '</textPath></text>';
+        }
+      });
+
+      // Positie van geselecteerde datum op de ring
+      const progress = getLiturgicalYearProgress(selectedDate);
+      const angle = progress * 360;
+      const ringMidR = (rOuter + rInner) / 2;
+      const dotPos = polarToCartesian(cx, cy, ringMidR, angle);
+      const stemOut = polarToCartesian(cx, cy, rOuter + 14, angle);
+      const labelPos = polarToCartesian(cx, cy, rOuter + 24, angle);
+
+      const shortWd = selectedDate.toLocaleDateString("nl-NL", { weekday: "short" }).replace(".", "").toUpperCase();
+      const shortMon = selectedDate.toLocaleDateString("nl-NL", { month: "short" }).replace(".", "").toUpperCase();
+      const markerText = shortWd + " " + selectedDate.getDate() + " " + shortMon + ".";
+      const anchor = angle > 185 ? "end" : (angle < 175 ? "start" : "middle");
+
+      svgHtml += '<line x1="' + dotPos.x + '" y1="' + dotPos.y + '" x2="' + stemOut.x + '" y2="' + stemOut.y + '" stroke="#5c4033" stroke-width="1.5" />';
+      svgHtml += '<circle cx="' + dotPos.x + '" cy="' + dotPos.y + '" r="6.5" fill="#ffffff" stroke="#5c4033" stroke-width="3" />';
+      svgHtml += '<text x="' + labelPos.x + '" y="' + labelPos.y + '" text-anchor="' + anchor + '" class="wheel-marker-label">' + markerText + '</text>';
+
+      svg.innerHTML = svgHtml;
+    }
+
+    function getDayData(d) {
+      const iso = formatIsoDate(d);
+      if (dayCache[iso]) return dayCache[iso];
+      const fb = computeFallbackForDate(d);
+      dayCache[iso] = fb;
+      return fb;
+    }
+
+    function fetchDayFromApi(d) {
+      const iso = formatIsoDate(d);
+      if (dayCache[iso] && dayCache[iso].fetched) return;
+      const y = d.getFullYear();
+      const m = d.getMonth() + 1;
+      const day = d.getDate();
+      const mmdd = String(m).padStart(2, "0") + "-" + String(day).padStart(2, "0");
+
+      fetch("https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en/" + y + "/" + m + "/" + day)
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(data) {
+          if (!data || !data.celebrations || data.celebrations.length === 0) return;
+          const mainCel = data.celebrations[0];
+          const colorKey = (mainCel.colour || data.season || "green").toLowerCase();
+          const rawSeason = (data.season || "ordinary").toLowerCase();
+          const seasonNl = (SEASON_MAP[rawSeason] || "Romeinse kalender").toUpperCase();
+          const rankKey = (mainCel.rank || "").toLowerCase();
+          const rankNl = RANK_MAP[rankKey] || mainCel.rank || "";
+          const secondaryCels = data.celebrations.slice(1).map(function(c) { return c.title; }).join(", ");
+          const fixedInfo = FIXED_FEASTS_NL[mmdd];
+
+          dayCache[iso] = {
+            fetched: true,
+            title: mainCel.title,
+            rank: rankNl,
+            seasonLabel: seasonNl,
+            seasonKey: rawSeason,
+            color: colorKey,
+            note: fixedInfo && fixedInfo.note ? fixedInfo.note : "",
+            secondary: secondaryCels
+          };
+
+          if (formatIsoDate(selectedDate) === iso) {
+            renderSelectedDayView();
+          }
+        })
+        .catch(function() {});
+    }
+
+    function renderSelectedDayView() {
+      renderLiturgicalWheel();
+
+      const iso = formatIsoDate(selectedDate);
+      const info = getDayData(selectedDate);
+      const liveOrdo = liveOrdoDays[iso] || {};
+      const localOrdo = computeLocalOrdo(selectedDate, info.seasonKey, info.rank, info.title);
+      const cInfo = COLOR_MAP[info.color] || COLOR_MAP.green;
+
+      const weekdayFull = selectedDate.toLocaleDateString("nl-NL", { weekday: "long" }).toUpperCase();
+      const monthYear = selectedDate.toLocaleDateString("nl-NL", { month: "long", year: "numeric" });
+
+      document.getElementById("wheel-weekday").textContent = weekdayFull;
+      document.getElementById("wheel-day-num").textContent = selectedDate.getDate();
+      document.getElementById("wheel-month-year").textContent = monthYear;
+      document.getElementById("wheel-feast-title").textContent = info.title;
+      document.getElementById("wheel-feast-title").style.color = info.color === "violet" || info.color === "purple" ? "#5b21b6" : (info.color === "red" ? "#c8102e" : "#222222");
+      document.getElementById("wheel-season-tag").textContent = info.seasonLabel + (info.rank ? " • " + info.rank : "");
+
+      const isToday = iso === formatIsoDate(todayDate);
+      document.getElementById("wheel-reset-btn").style.display = isToday ? "none" : "inline-block";
+
+      const noteBox = document.getElementById("wheel-note-box");
+      if (info.note) {
+        noteBox.innerHTML = "<strong>Toelichting:</strong> " + info.note;
+      } else {
+        noteBox.innerHTML = "Klik op <strong>&lsaquo;</strong> of <strong>&rsaquo;</strong> in de cirkel (of op een segment van de ring) om door het liturgisch jaar te bladeren.";
+      }
+
+      // Ordo-regels
+      const fastingText = liveOrdo.fasting || localOrdo.fasting;
+      const hasGloria = typeof liveOrdo.gloria === "boolean" ? liveOrdo.gloria : localOrdo.gloria;
+      const hasCredo = typeof liveOrdo.credo === "boolean" ? liveOrdo.credo : localOrdo.credo;
+
+      let pillsHtml = '<span class="liturgy-color-pill"><span class="liturgy-swatch" style="background:' + cInfo.hex + ';"></span><span>Kleur: ' + cInfo.label + '</span></span>';
+      pillsHtml += '<span class="ordo-pill">Gloria: ' + (hasGloria ? 'Ja' : 'Nee') + '</span>';
+      pillsHtml += '<span class="ordo-pill">Credo: ' + (hasCredo ? 'Ja' : 'Nee') + '</span>';
+      if (fastingText) {
+        pillsHtml += '<span class="ordo-pill fasting">' + fastingText + '</span>';
+      }
+      document.getElementById("wheel-ordo-pills").innerHTML = pillsHtml;
+
+      const secEl = document.getElementById("wheel-secondary-text");
+      if (info.secondary) {
+        secEl.textContent = "Commemoratio: " + info.secondary;
+        secEl.style.display = "block";
+      } else {
+        secEl.style.display = "none";
+      }
+
+      // Mislezingen preview
+      const rds = liveOrdo.readings || {};
+      const readingsUl = document.getElementById("wheel-readings-list");
+      const rows = [];
+      if (rds.first) rows.push('<li><strong>Eerste lezing:</strong> ' + rds.first + '</li>');
+      if (rds.psalm) rows.push('<li><strong>Antwoordpsalm:</strong> ' + rds.psalm + '</li>');
+      if (rds.second) rows.push('<li><strong>Tweede lezing:</strong> ' + rds.second + '</li>');
+      if (rds.gospel) rows.push('<li><strong>Evangelie:</strong> ' + rds.gospel + '</li>');
+
+      if (rows.length > 0) {
+        readingsUl.innerHTML = rows.join("");
+      } else {
+        readingsUl.innerHTML = '<li style="color:var(--text-muted);">Klik op <em>Lees mislezingen (NL)</em> of <em>Getijdengebed</em> om de lezingen van deze dag te openen.</li>';
+      }
+
+      if (prayerDrawerOpen) {
+        renderPrayerDrawer();
+      }
+    }
+
+    function stepSelectedDate(deltaDays) {
+      selectedDate = new Date(selectedDate);
+      selectedDate.setDate(selectedDate.getDate() + deltaDays);
+      fetchDayFromApi(selectedDate);
+      renderSelectedDayView();
+    }
+
+    function jumpToSeason(monthIdx, dayNum) {
+      selectedDate = new Date(todayDate.getFullYear(), monthIdx, dayNum);
+      fetchDayFromApi(selectedDate);
+      renderSelectedDayView();
+    }
+
+    function resetToToday() {
+      selectedDate = new Date(todayDate);
+      renderSelectedDayView();
+    }
+
+    function getActivePrayerEntry() {
+      const iso = formatIsoDate(selectedDate);
+      const info = getDayData(selectedDate);
+      const mmdd = String(selectedDate.getMonth() + 1).padStart(2, "0") + "-" + String(selectedDate.getDate()).padStart(2, "0");
+      const liveOrdo = liveOrdoDays[iso] || {};
+      const fallbackSeason = (prayersConfig && prayersConfig.seasons && prayersConfig.seasons[info.seasonKey]) || {};
+      const fallbackFeast = (prayersConfig && prayersConfig.feasts && prayersConfig.feasts[mmdd]) || null;
 
       if (liveOrdo.collect_la) {
         const nlSource = fallbackFeast || fallbackSeason;
         return {
-          title_nl: nlSource.title_nl || "Gebed van de dag (" + todayItem.title + ")",
+          title_nl: nlSource.title_nl || "Gebed van de dag (" + info.title + ")",
           text_nl: nlSource.text_nl || "Heer, open ons hart voor uw woord en begeleid ons op deze dag door Christus onze Heer. Amen.",
-          title_la: "Oratio Collecta – " + (liveOrdo.collect_title || todayItem.title),
+          title_la: "Oratio Collecta – " + (liveOrdo.collect_title || info.title),
           text_la: liveOrdo.collect_la
         };
       }
@@ -1809,20 +2097,71 @@
       if (fallbackSeason.title_nl) return fallbackSeason;
 
       return {
-        title_nl: "Gebed van de dag (" + todayItem.title + ")",
+        title_nl: "Gebed van de dag (" + info.title + ")",
         text_nl: "Heer, open ons hart voor uw woord en begeleid ons op deze dag door Christus onze Heer. Amen.",
-        title_la: "Oratio Diei (" + todayItem.title + ")",
+        title_la: "Oratio Diei (" + info.title + ")",
         text_la: "Domine, aperi cor nostrum ad verbum tuum, et dirige nos in pace per Christum Dominum nostrum. Amen."
       };
     }
 
     function renderPrayerDrawer() {
       const contentEl = document.getElementById("prayer-content");
-      const todayItem = timelineDays[3];
-      if (!todayItem) return;
+      const iso = formatIsoDate(selectedDate);
+      const liveOrdo = liveOrdoDays[iso] || {};
+
+      if (currentPrayerLang === "readings") {
+        const rds = liveOrdo.readings || {};
+        const txts = liveOrdo.reading_texts || {};
+        const sections = [];
+
+        if (rds.first || txts.first) {
+          sections.push(
+            '<div class="reading-section">' +
+              '<span class="prayer-col-label">Eerste lezing</span>' +
+              '<h3 class="prayer-heading">' + (rds.first || "Eerste lezing") + '</h3>' +
+              '<p class="prayer-body">' + (txts.first || "Open de volledige Nederlandse tekst via getijden.kdoc.nl of debijbel.nl.") + '</p>' +
+            '</div>'
+          );
+        }
+        if (rds.psalm || txts.psalm) {
+          sections.push(
+            '<div class="reading-section">' +
+              '<span class="prayer-col-label">Antwoordpsalm</span>' +
+              '<h3 class="prayer-heading">' + (rds.psalm || "Antwoordpsalm") + '</h3>' +
+              '<p class="prayer-body">' + (txts.psalm || "") + '</p>' +
+            '</div>'
+          );
+        }
+        if (rds.second || txts.second) {
+          sections.push(
+            '<div class="reading-section">' +
+              '<span class="prayer-col-label">Tweede lezing</span>' +
+              '<h3 class="prayer-heading">' + (rds.second || "Tweede lezing") + '</h3>' +
+              '<p class="prayer-body">' + (txts.second || "") + '</p>' +
+            '</div>'
+          );
+        }
+        if (rds.gospel || txts.gospel) {
+          sections.push(
+            '<div class="reading-section">' +
+              '<span class="prayer-col-label">Evangelie</span>' +
+              '<h3 class="prayer-heading">' + (rds.gospel || "Evangelie") + '</h3>' +
+              '<p class="prayer-body">' + (txts.gospel || "") + '</p>' +
+            '</div>'
+          );
+        }
+
+        if (sections.length > 0) {
+          contentEl.innerHTML = sections.join("");
+        } else {
+          contentEl.innerHTML =
+            '<p class="prayer-body">Voor deze datum zijn de Nederlandse mislezingen nog niet in het kortetermijnoverzicht geladen. Bekijk de dagelijkse lezingen direct via <a href="https://getijden.kdoc.nl/" target="_blank" rel="noopener" style="color:var(--diocese-red); font-weight:500;">getijden.kdoc.nl</a>.</p>';
+        }
+        return;
+      }
 
       if (currentPrayerLang === "rosary") {
-        const rosary = getRosaryForDate(todayItem.dateObj);
+        const rosary = getRosaryForDate(selectedDate);
         const mysteriesHtml = rosary.mysteries.map(function(m) {
           return "<li>" + m + "</li>";
         }).join("");
@@ -1830,7 +2169,7 @@
         contentEl.innerHTML =
           '<div class="prayer-dual-grid">' +
             '<div>' +
-              '<span class="prayer-col-label">Rozenkransgebed van vandaag</span>' +
+              '<span class="prayer-col-label">Rozenkransgebed van deze dag</span>' +
               '<h3 class="prayer-heading">' + rosary.name + '</h3>' +
               '<ol class="rosary-list">' + mysteriesHtml + '</ol>' +
             '</div>' +
@@ -1848,7 +2187,7 @@
         return;
       }
 
-      const entry = getTodayPrayerEntry();
+      const entry = getActivePrayerEntry();
       if (!entry) return;
 
       if (currentPrayerLang === "nl") {
@@ -1876,6 +2215,18 @@
       }
     }
 
+    function openDrawerTab(lang) {
+      currentPrayerLang = lang;
+      prayerDrawerOpen = true;
+      const drawer = document.getElementById("prayer-drawer");
+      drawer.style.display = "block";
+      document.querySelectorAll(".lang-tab").forEach(function(btn) {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+      renderPrayerDrawer();
+      drawer.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
     function togglePrayerDrawer(forceState) {
       prayerDrawerOpen = typeof forceState === "boolean" ? forceState : !prayerDrawerOpen;
       const drawer = document.getElementById("prayer-drawer");
@@ -1894,15 +2245,10 @@
     }
 
     function copyActivePrayer(btn) {
-      if (currentPrayerLang === "rosary" && timelineDays[3]) {
-        const rosary = getRosaryForDate(timelineDays[3].dateObj);
-        copyLink(rosary.name + "\n" + rosary.mysteries.join("\n"), btn);
-        return;
+      const contentText = document.getElementById("prayer-content").innerText;
+      if (contentText) {
+        copyLink(contentText, btn);
       }
-      const entry = getTodayPrayerEntry();
-      if (!entry) return;
-      const text = entry.title_nl + "\n" + entry.text_nl + "\n\n" + entry.title_la + "\n" + entry.text_la;
-      copyLink(text, btn);
     }
 
     function buildDefaultSaintsList() {
@@ -1963,183 +2309,6 @@
                (s.note && s.note.toLowerCase().includes(q));
       });
       renderSaintsList(filtered, true);
-    }
-
-    function renderTimeline() {
-      const container = document.getElementById("liturgy-timeline");
-      const ordoStrip = document.getElementById("today-ordo-strip");
-      const banner = document.getElementById("selected-day-banner");
-      const bannerText = document.getElementById("selected-day-text");
-
-      container.innerHTML = timelineDays.map(function(item, idx) {
-        const cInfo = COLOR_MAP[item.color] || COLOR_MAP.green;
-
-        if (idx === 3) {
-          const topBorder = item.color === "white" ? "#b8924a" : cInfo.hex;
-          const noteHtml = item.note ? '<div class="center-note">' + item.note + '</div>' : '';
-          const secHtml = item.secondary
-            ? '<div class="center-secondary">Commemoratio: ' + item.secondary + '</div>'
-            : '';
-
-          return '<div class="day-center-card" style="border-top-color:' + topBorder + ';">' +
-            '<div class="center-top">' +
-              '<span class="center-date">Vandaag &bull; ' + item.longDate + '</span>' +
-              '<span class="liturgy-color-pill">' +
-                '<span class="liturgy-swatch" style="background:' + cInfo.hex + ';"></span>' +
-                '<span>Kleur: ' + cInfo.label + '</span>' +
-              '</span>' +
-            '</div>' +
-            '<div class="center-body">' +
-              '<div class="center-feast">' + item.title + '</div>' +
-              '<div class="center-season">' + item.season + '</div>' +
-              noteHtml +
-            '</div>' +
-            secHtml +
-            '<button type="button" class="prayer-toggle-btn" onclick="togglePrayerDrawer()">Gebed, Rozenkrans &amp; Getijden</button>' +
-          '</div>';
-        }
-
-        const pastClass = item.offset < 0 ? " past" : "";
-        const selectedClass = idx === selectedSideIndex ? " selected-side" : "";
-        const rankBadge = item.rank ? '<span class="side-rank">' + item.rank + '</span>' : '';
-
-        return '<button type="button" class="day-side-card' + pastClass + selectedClass + '" onclick="selectSideDay(' + idx + ')">' +
-          '<div class="side-top">' +
-            '<span>' + item.shortDate + '</span>' +
-            '<span class="liturgy-swatch" style="background:' + cInfo.hex + ';"></span>' +
-          '</div>' +
-          '<div class="side-body">' +
-            '<span class="side-title">' + item.title + '</span>' +
-            rankBadge +
-          '</div>' +
-        '</button>';
-      }).join("");
-
-      const todayItem = timelineDays[3];
-      if (todayItem && ordoStrip) {
-        const isoKey = formatIsoDate(todayItem.dateObj);
-        const liveOrdo = liveOrdoDays[isoKey] || {};
-        const localOrdo = computeLocalOrdo(todayItem.dateObj, todayItem.seasonKey, todayItem.rank, todayItem.title);
-        const fastingText = liveOrdo.fasting || localOrdo.fasting;
-        const hasGloria = typeof liveOrdo.gloria === "boolean" ? liveOrdo.gloria : localOrdo.gloria;
-        const hasCredo = typeof liveOrdo.credo === "boolean" ? liveOrdo.credo : localOrdo.credo;
-
-        let pillsHtml = '<div class="ordo-pills-row">';
-        pillsHtml += '<span class="ordo-pill">Gloria: ' + (hasGloria ? 'Ja' : 'Nee') + '</span>';
-        pillsHtml += '<span class="ordo-pill">Credo: ' + (hasCredo ? 'Ja' : 'Nee') + '</span>';
-        if (fastingText) {
-          pillsHtml += '<span class="ordo-pill fasting">' + fastingText + '</span>';
-        }
-        pillsHtml += '</div>';
-
-        const rds = liveOrdo.readings || {};
-        const parts = [];
-        if (rds.first) parts.push("1e: " + rds.first);
-        if (rds.psalm) parts.push("Ps: " + rds.psalm);
-        if (rds.second) parts.push("2e: " + rds.second);
-        if (rds.gospel) parts.push("Ev: " + rds.gospel);
-
-        let readingsHtml = '';
-        if (parts.length > 0) {
-          const bibleQuery = encodeURIComponent(rds.gospel || rds.first);
-          readingsHtml = '<div class="ordo-readings"><strong>Mislezingen:</strong> ' + parts.join(" &bull; ") +
-            ' <a href="https://www.debijbel.nl/bijbel/zoeken?q=' + bibleQuery + '" target="_blank" rel="noopener">Lees in Bijbel &rarr;</a></div>';
-        } else {
-          readingsHtml = '<div class="ordo-readings"><a href="https://universalis.com/Europe/mass.htm" target="_blank" rel="noopener">Bekijk de mislezingen van vandaag &rarr;</a></div>';
-        }
-
-        ordoStrip.innerHTML = pillsHtml + readingsHtml;
-      }
-
-      if (selectedSideIndex !== null && timelineDays[selectedSideIndex]) {
-        const sel = timelineDays[selectedSideIndex];
-        const sColor = COLOR_MAP[sel.color] || COLOR_MAP.green;
-        const selIso = formatIsoDate(sel.dateObj);
-        const selOrdo = liveOrdoDays[selIso] || computeLocalOrdo(sel.dateObj, sel.seasonKey, sel.rank, sel.title);
-        const rds = selOrdo.readings || {};
-        const rdText = rds.gospel ? " • Evangelie: " + rds.gospel : "";
-        const fastNote = selOrdo.fasting ? " • " + selOrdo.fasting : "";
-        const extraNote = sel.note ? " — " + sel.note : "";
-        bannerText.innerHTML =
-          "<strong>" + sel.longDate + ":</strong> " + sel.title +
-          " (" + sel.season + ", kleur: " + sColor.label + fastNote + rdText + ")" + extraNote;
-        banner.style.display = "flex";
-      } else {
-        banner.style.display = "none";
-      }
-    }
-
-    function selectSideDay(idx) {
-      selectedSideIndex = selectedSideIndex === idx ? null : idx;
-      renderTimeline();
-    }
-
-    function clearSideSelection() {
-      selectedSideIndex = null;
-      renderTimeline();
-    }
-
-    function loadLiturgicalTimeline() {
-      const baseDate = new Date();
-      timelineDays = [];
-
-      for (let offset = -3; offset <= 3; offset++) {
-        const d = new Date(baseDate);
-        d.setDate(baseDate.getDate() + offset);
-        const fb = computeFallbackForDate(d);
-        const mmdd = String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-        timelineDays.push({
-          offset: offset,
-          mmdd: mmdd,
-          dateObj: d,
-          longDate: formatLongDate(d),
-          shortDate: formatShortChipDate(d, offset),
-          title: fb.title,
-          rank: fb.rank,
-          season: fb.season,
-          seasonKey: fb.seasonKey,
-          color: fb.color,
-          note: fb.note,
-          secondary: fb.secondary
-        });
-      }
-
-      renderTimeline();
-
-      timelineDays.forEach(function(item, idx) {
-        const y = item.dateObj.getFullYear();
-        const m = item.dateObj.getMonth() + 1;
-        const day = item.dateObj.getDate();
-        fetch("https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en/" + y + "/" + m + "/" + day)
-          .then(function(r) { return r.ok ? r.json() : null; })
-          .then(function(data) {
-            if (!data || !data.celebrations || data.celebrations.length === 0) return;
-            const mainCel = data.celebrations[0];
-            const colorKey = (mainCel.colour || data.season || item.color).toLowerCase();
-            const rawSeason = (data.season || item.seasonKey).toLowerCase();
-            const seasonNl = SEASON_MAP[rawSeason] || "Romeinse kalender";
-            const weekPart = data.season_week ? " (week " + data.season_week + ")" : "";
-            const rankKey = (mainCel.rank || "").toLowerCase();
-            const rankNl = RANK_MAP[rankKey] || mainCel.rank || item.rank;
-            const secondaryCels = data.celebrations.slice(1).map(function(c) { return c.title; }).join(", ");
-            const fixedInfo = FIXED_FEASTS_NL[item.mmdd];
-
-            timelineDays[idx].title = mainCel.title;
-            timelineDays[idx].rank = rankNl;
-            timelineDays[idx].seasonKey = rawSeason;
-            timelineDays[idx].season = seasonNl + weekPart + (rankNl ? " • " + rankNl : "");
-            timelineDays[idx].color = colorKey;
-            timelineDays[idx].secondary = secondaryCels;
-            if (fixedInfo && fixedInfo.note) {
-              timelineDays[idx].note = fixedInfo.note;
-            }
-            renderTimeline();
-            if (prayerDrawerOpen && idx === 3) {
-              renderPrayerDrawer();
-            }
-          })
-          .catch(function() {});
-      });
     }
 
     const feedGroups = [
@@ -2431,13 +2600,9 @@
     allSaintsRegistry = buildDefaultSaintsList();
     renderSaintsList(allSaintsRegistry.slice(0, 5), false);
 
-    try {
-      loadLiturgicalTimeline();
-    } catch (e) {}
-
-    try {
-      renderCards(null);
-    } catch (e) {}
+    fetchDayFromApi(selectedDate);
+    renderSelectedDayView();
+    renderCards(null);
 
     fetch("gebeden.json?t=" + Date.now())
       .then(function(r) { return r.ok ? r.json() : null; })
@@ -2462,8 +2627,7 @@
 
         if (data.ordo_days) {
           liveOrdoDays = data.ordo_days;
-          renderTimeline();
-          if (prayerDrawerOpen) renderPrayerDrawer();
+          renderSelectedDayView();
         }
 
         if (data.upcoming_saints && data.upcoming_saints.length > 0) {
