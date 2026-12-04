@@ -1,0 +1,48 @@
+{
+  "seasons": {
+    "advent": {
+      "title_nl": "Gebed voor de Advent",
+      "text_nl": "Vul hier uw eigen Nederlandse adventsgebed in.",
+      "title_la": "Oratio Tempore Adventus",
+      "text_la": "Vul hier de bijbehorende Latijnse tekst in."
+    },
+    "christmas": {
+      "title_nl": "Gebed voor de Kersttijd",
+      "text_nl": "Vul hier uw eigen Nederlandse kerstgebed in.",
+      "title_la": "Oratio Tempore Nativitatis",
+      "text_la": "Vul hier de bijbehorende Latijnse tekst in."
+    },
+    "lent": {
+      "title_nl": "Gebed voor de Veertigdagentijd",
+      "text_nl": "Vul hier uw eigen Nederlandse gebed voor de veertigdagentijd in.",
+      "title_la": "Oratio Tempore Quadragesimae",
+      "text_la": "Vul hier de bijbehorende Latijnse tekst in."
+    },
+    "easter": {
+      "title_nl": "Gebed voor de Paastijd",
+      "text_nl": "Vul hier uw eigen Nederlandse paasgebed in.",
+      "title_la": "Oratio Tempore Paschali",
+      "text_la": "Vul hier de bijbehorende Latijnse tekst in."
+    },
+    "ordinary": {
+      "title_nl": "Daggebed (Tijd door het jaar)",
+      "text_nl": "Vul hier uw eigen Nederlandse daggebed in.",
+      "title_la": "Oratio Cotidiana",
+      "text_la": "Vul hier de bijbehorende Latijnse tekst in."
+    }
+  },
+  "feasts": {
+    "10-01": {
+      "title_nl": "Gebed op het hoogfeest van H. Bavo",
+      "text_nl": "Vul hier het gebed tot H. Bavo in.",
+      "title_la": "In Sollemnitate Sancti Bavonis",
+      "text_la": "Vul hier de Latijnse tekst voor H. Bavo in."
+    },
+    "12-08": {
+      "title_nl": "Gebed op het hoogfeest van de Onbevlekte Ontvangenis",
+      "text_nl": "Vul hier het gebed voor 8 december in.",
+      "title_la": "In Conceptione Immaculata B.M.V.",
+      "text_la": "Vul hier de Latijnse tekst voor 8 december in."
+    }
+  }
+}
