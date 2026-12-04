@@ -9,7 +9,7 @@
   <title>Vieringen Agenda – RK Haarlem &amp; BOAZ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Droid+Serif:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Droid+Serif:ital,wght@0,400;0,700;1,400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --diocese-red: #c8102e;
@@ -144,7 +144,7 @@
       justify-content: space-between;
       align-items: center;
       margin-bottom: 12px;
-      gap: 8px;
+      gap: 10px;
       flex-wrap: wrap;
     }
 
@@ -156,10 +156,52 @@
       color: var(--text-muted);
     }
 
-    /* 7 kolommen: 3 verleden (1fr) | 1 vandaag/midden (2.2fr) | 3 toekomst (1fr) */
+    .liturgy-bar-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .mini-btn {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 5px 11px;
+      border-radius: 5px;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--diocese-red);
+      background: #ffffff;
+      color: var(--diocese-red);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .mini-btn:hover {
+      background: var(--diocese-red-soft);
+    }
+
+    .mini-btn.primary {
+      background: var(--diocese-red);
+      color: #ffffff;
+    }
+
+    .mini-btn.primary:hover {
+      background: var(--diocese-red-dark);
+    }
+
+    .mini-btn.copied {
+      background: var(--green-soft);
+      color: var(--green-text);
+      border-color: #10b981;
+    }
+
     .liturgy-timeline {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(260px, 2.2fr) repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(270px, 2.3fr) repeat(3, minmax(0, 1fr));
       gap: 10px;
       align-items: stretch;
     }
@@ -169,7 +211,7 @@
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 10px 10px;
-      min-height: 155px;
+      min-height: 165px;
       text-align: center;
       cursor: pointer;
       display: flex;
@@ -241,7 +283,7 @@
       border-top: 5px solid #6b21a8;
       border-radius: 9px;
       padding: 14px 18px;
-      min-height: 155px;
+      min-height: 165px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -329,6 +371,132 @@
       background: var(--diocese-red-soft);
       padding: 3px 10px;
       border-radius: 5px;
+    }
+
+    .prayer-toggle-btn {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--diocese-red);
+      background: var(--diocese-red-soft);
+      border: 1px solid rgba(200, 16, 46, 0.28);
+      border-radius: 999px;
+      padding: 4px 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .prayer-toggle-btn:hover {
+      background: var(--diocese-red);
+      color: #ffffff;
+    }
+
+    /* Uitklapbaar gebedsblok (NL & Latijn) */
+    .prayer-drawer {
+      margin-top: 12px;
+      background: #fcfbfa;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--diocese-red);
+      border-radius: 8px;
+      padding: 16px 18px;
+      display: none;
+    }
+
+    .prayer-drawer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lang-tabs {
+      display: inline-flex;
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .lang-tab {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 4px 12px;
+      border: none;
+      border-radius: 4px;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .lang-tab.active {
+      background: var(--diocese-red);
+      color: #ffffff;
+    }
+
+    .prayer-heading {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 6px;
+    }
+
+    .prayer-body {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 0.94rem;
+      line-height: 1.7;
+      color: var(--text-main);
+      white-space: pre-line;
+      margin: 0;
+    }
+
+    .prayer-body.latin {
+      font-style: italic;
+    }
+
+    .prayer-dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .prayer-col-label {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--diocese-red);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .prayer-footer-bar {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .prayer-footer-bar a {
+      color: var(--diocese-red);
+      text-decoration: none;
+      font-weight: 500;
     }
 
     /* Compacte detailbalk onderaan de weekstrip wanneer op een andere dag wordt geklikt */
@@ -500,6 +668,10 @@
 
     .card.featured {
       border-left: 4px solid var(--diocese-red);
+    }
+
+    .card.liturgy-feed {
+      border-left: 4px solid #6b21a8;
     }
 
     .church-info {
@@ -767,6 +939,9 @@
       .day-side-card {
         min-height: 120px;
       }
+      .prayer-dual-grid {
+        grid-template-columns: 1fr;
+      }
       .card {
         flex-direction: column;
         align-items: stretch;
@@ -803,8 +978,34 @@
     <section class="liturgy-full-section" aria-label="Liturgische weekkalender">
       <div class="liturgy-bar-header">
         <span class="liturgy-bar-title">Liturgische kalender &bull; Afgelopen 3 dagen, vandaag &amp; komende 3 dagen</span>
+        <div class="liturgy-bar-actions">
+          <button type="button" class="mini-btn" onclick="copyLink('https://dising-max.github.io/rkhaarlem-calendar/liturgische-kalender.ics', this)">Kopieer kalender-link</button>
+          <a class="mini-btn primary" href="https://dising-max.github.io/rkhaarlem-calendar/liturgische-kalender.ics" download="liturgische-kalender.ics">Download jaarkalender (.ics)</a>
+        </div>
       </div>
+
       <div class="liturgy-timeline" id="liturgy-timeline"></div>
+
+      <!-- Uitklapbaar tweetalig gebedsblok (Nederlands & Latijn) -->
+      <div class="prayer-drawer" id="prayer-drawer">
+        <div class="prayer-drawer-top">
+          <div class="lang-tabs" role="tablist">
+            <button type="button" class="lang-tab active" data-lang="dual" onclick="setPrayerLang('dual')">NL &amp; Latijn</button>
+            <button type="button" class="lang-tab" data-lang="nl" onclick="setPrayerLang('nl')">Nederlands</button>
+            <button type="button" class="lang-tab" data-lang="la" onclick="setPrayerLang('la')">Latijn</button>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <button type="button" class="mini-btn" onclick="copyActivePrayer(this)">Kopieer gebed</button>
+            <button type="button" class="close-banner-btn" onclick="togglePrayerDrawer(false)">Sluiten</button>
+          </div>
+        </div>
+        <div id="prayer-content"></div>
+        <div class="prayer-footer-bar">
+          <span>Beheer uw eigen gebedsteksten via <code>gebeden.json</code> in de repository.</span>
+          <a href="https://www.rkk.nl/" target="_blank" rel="noopener">Dagelijkse lezingen &amp; getijden &rarr;</a>
+        </div>
+      </div>
+
       <div class="selected-day-banner" id="selected-day-banner">
         <div id="selected-day-text"></div>
         <button type="button" class="close-banner-btn" onclick="clearSideSelection()">Sluiten</button>
@@ -835,7 +1036,7 @@
           <ul class="upcoming-list" id="upcoming-list"></ul>
         </section>
 
-        <div class="section-label">Kies uw kerk, het totaaloverzicht of Engelstalige vieringen</div>
+        <div class="section-label">Kies uw kerk, het totaaloverzicht of de liturgische jaarkalender</div>
         <div id="list"></div>
       </div>
     </main>
@@ -883,6 +1084,7 @@
           <option value="H. Antonius (Aerdenhout)">H. Antonius (Aerdenhout)</option>
           <option value="St. Agatha (Zandvoort)">St. Agatha (Zandvoort)</option>
           <option value="English Mass">English Mass / Engelstalige vieringen</option>
+          <option value="Liturgische jaarkalender">Liturgische jaarkalender</option>
         </select>
       </div>
 
@@ -1029,9 +1231,11 @@
       }
     };
 
-    // Index 0,1,2 = -3,-2,-1 dagen terug | Index 3 = VANDAAG (altijd in het midden) | Index 4,5,6 = +1,+2,+3 dagen vooruit
     let timelineDays = [];
     let selectedSideIndex = null;
+    let prayersConfig = null;
+    let currentPrayerLang = "dual";
+    let prayerDrawerOpen = false;
 
     function formatLongDate(d) {
       const s = d.toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -1059,6 +1263,7 @@
           title: fixed.title,
           rank: fixed.rank,
           season: fixed.rank + " • Romeinse kalender",
+          seasonKey: (m === 12 && day <= 24) ? "advent" : "ordinary",
           color: fixed.color,
           note: fixed.note || "",
           secondary: ""
@@ -1070,6 +1275,7 @@
           title: isSunday ? "Zondag van de Advent" : "Feria van de Advent",
           rank: isSunday ? "Zondag" : "Feria",
           season: "Advent • Kerkelijk jaar",
+          seasonKey: "advent",
           color: "violet",
           note: "Tijd van verwachting en voorbereiding op de komst van de Heer met Kerstmis.",
           secondary: fixed ? fixed.title : ""
@@ -1080,6 +1286,7 @@
           title: isSunday ? "Zondag in de Kersttijd" : "Dag in de Kersttijd",
           rank: isSunday ? "Zondag" : "Feria",
           season: "Kersttijd • Kerkelijk jaar",
+          seasonKey: "christmas",
           color: "white",
           note: "Viering van de geboorte en openbaring van Jezus Christus.",
           secondary: ""
@@ -1090,6 +1297,7 @@
           title: isSunday ? "Zondag in de Veertigdagentijd" : "Feria in de Veertigdagentijd",
           rank: isSunday ? "Zondag" : "Feria",
           season: "Veertigdagentijd • Kerkelijk jaar",
+          seasonKey: "lent",
           color: "violet",
           note: "Periode van gebed, vasten en naastenliefde op weg naar Pasen.",
           secondary: ""
@@ -1100,6 +1308,7 @@
           title: isSunday ? "Zondag van Pasen" : "Dag in de Paastijd",
           rank: isSunday ? "Zondag" : "Feria",
           season: "Paastijd • Kerkelijk jaar",
+          seasonKey: "easter",
           color: "white",
           note: "Vreugdetijd van de Verrijzenis van de Heer.",
           secondary: ""
@@ -1109,10 +1318,85 @@
         title: isSunday ? "Zondag door het jaar" : "Feria door het jaar",
         rank: isSunday ? "Zondag" : "Feria",
         season: "Romeinse kalender",
+        seasonKey: "ordinary",
         color: "green",
         note: "",
         secondary: ""
       };
+    }
+
+    function getTodayPrayerEntry() {
+      const todayItem = timelineDays[3];
+      if (!todayItem) return null;
+      const defaultEntry = {
+        title_nl: "Gebed van de dag (" + todayItem.title + ")",
+        text_nl: "Voeg uw Nederlandse gebedstekst toe in gebeden.json onder '" + todayItem.seasonKey + "' of '" + todayItem.mmdd + "'.",
+        title_la: "Oratio Diei (" + todayItem.title + ")",
+        text_la: "Adde textum Latinum in gebeden.json sub '" + todayItem.seasonKey + "' vel '" + todayItem.mmdd + "'."
+      };
+
+      if (!prayersConfig) return defaultEntry;
+      if (prayersConfig.feasts && prayersConfig.feasts[todayItem.mmdd]) {
+        return prayersConfig.feasts[todayItem.mmdd];
+      }
+      if (prayersConfig.seasons && prayersConfig.seasons[todayItem.seasonKey]) {
+        return prayersConfig.seasons[todayItem.seasonKey];
+      }
+      return defaultEntry;
+    }
+
+    function renderPrayerDrawer() {
+      const contentEl = document.getElementById("prayer-content");
+      const entry = getTodayPrayerEntry();
+      if (!entry) return;
+
+      if (currentPrayerLang === "nl") {
+        contentEl.innerHTML =
+          '<h3 class="prayer-heading">' + entry.title_nl + '</h3>' +
+          '<p class="prayer-body">' + entry.text_nl + '</p>';
+      } else if (currentPrayerLang === "la") {
+        contentEl.innerHTML =
+          '<h3 class="prayer-heading">' + entry.title_la + '</h3>' +
+          '<p class="prayer-body latin">' + entry.text_la + '</p>';
+      } else {
+        contentEl.innerHTML =
+          '<div class="prayer-dual-grid">' +
+            '<div>' +
+              '<span class="prayer-col-label">Nederlands</span>' +
+              '<h3 class="prayer-heading">' + entry.title_nl + '</h3>' +
+              '<p class="prayer-body">' + entry.text_nl + '</p>' +
+            '</div>' +
+            '<div>' +
+              '<span class="prayer-col-label">Latijn (Lingua Latina)</span>' +
+              '<h3 class="prayer-heading">' + entry.title_la + '</h3>' +
+              '<p class="prayer-body latin">' + entry.text_la + '</p>' +
+            '</div>' +
+          '</div>';
+      }
+    }
+
+    function togglePrayerDrawer(forceState) {
+      prayerDrawerOpen = typeof forceState === "boolean" ? forceState : !prayerDrawerOpen;
+      const drawer = document.getElementById("prayer-drawer");
+      drawer.style.display = prayerDrawerOpen ? "block" : "none";
+      if (prayerDrawerOpen) {
+        renderPrayerDrawer();
+      }
+    }
+
+    function setPrayerLang(lang) {
+      currentPrayerLang = lang;
+      document.querySelectorAll(".lang-tab").forEach(function(btn) {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+      renderPrayerDrawer();
+    }
+
+    function copyActivePrayer(btn) {
+      const entry = getTodayPrayerEntry();
+      if (!entry) return;
+      const text = entry.title_nl + "\n" + entry.text_nl + "\n\n" + entry.title_la + "\n" + entry.text_la;
+      copyLink(text, btn);
     }
 
     function renderTimeline() {
@@ -1123,7 +1407,6 @@
       container.innerHTML = timelineDays.map(function(item, idx) {
         const cInfo = COLOR_MAP[item.color] || COLOR_MAP.green;
 
-        // Middenkolom (index 3): ALTIJD VANDAAG
         if (idx === 3) {
           const topBorder = item.color === "white" ? "#b8924a" : cInfo.hex;
           const noteHtml = item.note ? '<div class="center-note">' + item.note + '</div>' : '';
@@ -1145,10 +1428,10 @@
               noteHtml +
             '</div>' +
             secHtml +
+            '<button type="button" class="prayer-toggle-btn" onclick="togglePrayerDrawer()">Gebed van de dag (NL / Latijn)</button>' +
           '</div>';
         }
 
-        // Zijvakken (-3, -2, -1 links | +1, +2, +3 rechts)
         const pastClass = item.offset < 0 ? " past" : "";
         const selectedClass = idx === selectedSideIndex ? " selected-side" : "";
         const rankBadge = item.rank ? '<span class="side-rank">' + item.rank + '</span>' : '';
@@ -1165,7 +1448,6 @@
         '</button>';
       }).join("");
 
-      // Toon een compact detailbalkje onderaan als de gebruiker een andere dag aanklikt (terwijl Vandaag in het midden blijft)
       if (selectedSideIndex !== null && timelineDays[selectedSideIndex]) {
         const sel = timelineDays[selectedSideIndex];
         const sColor = COLOR_MAP[sel.color] || COLOR_MAP.green;
@@ -1207,6 +1489,7 @@
           title: fb.title,
           rank: fb.rank,
           season: fb.season,
+          seasonKey: fb.seasonKey,
           color: fb.color,
           note: fb.note,
           secondary: fb.secondary
@@ -1215,7 +1498,6 @@
 
       renderTimeline();
 
-      // Verrijk alle 7 dagen (-3 t/m +3) parallel met live data van de Romeinse kalender API
       timelineDays.forEach(function(item, idx) {
         const y = item.dateObj.getFullYear();
         const m = item.dateObj.getMonth() + 1;
@@ -1226,7 +1508,8 @@
             if (!data || !data.celebrations || data.celebrations.length === 0) return;
             const mainCel = data.celebrations[0];
             const colorKey = (mainCel.colour || data.season || item.color).toLowerCase();
-            const seasonNl = SEASON_MAP[(data.season || "").toLowerCase()] || "Romeinse kalender";
+            const rawSeason = (data.season || item.seasonKey).toLowerCase();
+            const seasonNl = SEASON_MAP[rawSeason] || "Romeinse kalender";
             const weekPart = data.season_week ? " (week " + data.season_week + ")" : "";
             const rankKey = (mainCel.rank || "").toLowerCase();
             const rankNl = RANK_MAP[rankKey] || mainCel.rank || item.rank;
@@ -1235,6 +1518,7 @@
 
             timelineDays[idx].title = mainCel.title;
             timelineDays[idx].rank = rankNl;
+            timelineDays[idx].seasonKey = rawSeason;
             timelineDays[idx].season = seasonNl + weekPart + (rankNl ? " • " + rankNl : "");
             timelineDays[idx].color = colorKey;
             timelineDays[idx].secondary = secondaryCels;
@@ -1242,6 +1526,9 @@
               timelineDays[idx].note = fixedInfo.note;
             }
             renderTimeline();
+            if (prayerDrawerOpen && idx === 3) {
+              renderPrayerDrawer();
+            }
           })
           .catch(function() {});
       });
@@ -1293,6 +1580,12 @@
         name: "English Mass / Engelstalige vieringen",
         address: "Alle Engelstalige vieringen binnen het parochieverband",
         file: "english-mass.ics"
+      },
+      {
+        name: "Liturgische Jaarkalender (365 dagen)",
+        address: "Alle hoogfeesten, gedachtenissen, kerkelijke tijden & liturgische kleuren",
+        file: "liturgische-kalender.ics",
+        liturgyFeed: true
       }
     ];
 
@@ -1322,11 +1615,12 @@
     }
 
     function copyLink(url, btn) {
+      const originalText = btn.textContent;
       copyTextToClipboard(url, function() {
         btn.textContent = "Gekopieerd!";
         btn.classList.add("copied");
         setTimeout(function() {
-          btn.textContent = "Kopieer link";
+          btn.textContent = originalText;
           btn.classList.remove("copied");
         }, 2500);
       });
@@ -1421,8 +1715,9 @@
           }
         }
 
+        const extraClass = f.featured ? " featured" : (f.liturgyFeed ? " liturgy-feed" : "");
         const div = document.createElement("div");
-        div.className = "card" + (f.featured ? " featured" : "");
+        div.className = "card" + extraClass;
         div.innerHTML =
           '<div class="church-info">' +
             '<span class="church-name">' + f.name + '</span>' +
@@ -1444,6 +1739,15 @@
     try {
       renderCards(null);
     } catch (e) {}
+
+    fetch("gebeden.json?t=" + Date.now())
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(cfg) {
+        if (!cfg) return;
+        prayersConfig = cfg;
+        if (prayerDrawerOpen) renderPrayerDrawer();
+      })
+      .catch(function() {});
 
     fetch("events.json?t=" + Date.now())
       .then(function(r) { return r.ok ? r.json() : null; })
