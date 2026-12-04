@@ -218,13 +218,63 @@
       gap: 12px;
     }
 
+    .side-section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
     .side-section-label {
       font-size: 0.73rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--text-muted);
-      margin-bottom: 4px;
+      margin: 0;
+    }
+
+    .ordo-help-btn {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--diocese-red);
+      background: #ffffff;
+      border: 1px solid rgba(200, 16, 46, 0.35);
+      border-radius: 999px;
+      padding: 2px 9px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .ordo-help-btn:hover, .ordo-help-btn.active {
+      background: var(--diocese-red);
+      color: #ffffff;
+    }
+
+    .ordo-help-box {
+      margin-top: 10px;
+      padding: 10px 12px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--diocese-red);
+      border-radius: 6px;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      color: var(--text-main);
+      display: none;
+    }
+
+    .ordo-help-box p {
+      margin: 0 0 6px;
+    }
+
+    .ordo-help-box p:last-child {
+      margin-bottom: 0;
     }
 
     .season-legend-list {
@@ -298,7 +348,6 @@
       text-transform: uppercase;
     }
 
-    /* Centrale datumkaart binnenin de cirkel */
     .wheel-center-overlay {
       position: absolute;
       width: 62%;
@@ -405,7 +454,6 @@
       cursor: pointer;
     }
 
-    /* Rechter paneel naast de cirkel: Ordo-details, lezingen & knoppen */
     .wheel-details-panel {
       display: flex;
       flex-direction: column;
@@ -437,6 +485,7 @@
       border: 1px solid var(--border);
       background: #ffffff;
       color: var(--text-main);
+      cursor: help;
     }
 
     .ordo-pill.fasting {
@@ -469,6 +518,13 @@
       font-weight: 500;
     }
 
+    .readings-preview-list a {
+      color: var(--diocese-red);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid rgba(200, 16, 46, 0.3);
+    }
+
     .drawer-action-row {
       display: flex;
       flex-wrap: wrap;
@@ -496,7 +552,7 @@
       color: #ffffff;
     }
 
-    /* Uitklapbaar venster: Mislezingen (NL), Gebed (NL/Latijn) & Rozenkrans/Getijden */
+    /* Uitklapbaar venster: Nederlandse mislezingen, Gebed & Rozenkrans/Getijden */
     .prayer-drawer {
       margin-top: 16px;
       background: #fcfbfa;
@@ -576,6 +632,26 @@
       margin-bottom: 0;
       padding-bottom: 0;
       border-bottom: none;
+    }
+
+    .bible-lookup-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 8px;
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--diocese-red);
+      background: #ffffff;
+      border: 1px solid rgba(200, 16, 46, 0.35);
+      border-radius: 5px;
+      padding: 5px 11px;
+      text-decoration: none;
+    }
+
+    .bible-lookup-btn:hover {
+      background: var(--diocese-red-soft);
     }
 
     .prayer-dual-grid {
@@ -1374,8 +1450,16 @@
         <!-- Rechter kolom: Ordo-regels, Nederlandse mislezingen & directe leesknoppen -->
         <div class="wheel-details-panel">
           <div class="detail-card-block">
-            <div class="side-section-label">Liturgische voorschriften (Ordo)</div>
+            <div class="side-section-header">
+              <span class="side-section-label">Liturgische voorschriften (Ordo)</span>
+              <button type="button" class="ordo-help-btn" id="ordo-help-btn" onclick="toggleOrdoHelp()">? Wat betekent dit</button>
+            </div>
             <div class="ordo-pills-row" id="wheel-ordo-pills"></div>
+            <div class="ordo-help-box" id="ordo-help-box">
+              <p><strong>Kleur van het gewaad:</strong> De kleur van de kazuifel van de priester. <em>Paars</em> staat voor bezinning en voorbereiding (Advent en Veertigdagentijd), <em>Wit</em> voor hoogfeesten, Kerstmis en Pasen, <em>Rood</em> voor martelaren en Pinksteren, en <em>Groen</em> voor de tijd door het jaar.</p>
+              <p><strong>Gloria (Eer aan God in den hoge):</strong> Feestelijke lofzang aan het begin van de Mis. Deze vervalt op gewone weekdagen en tijdens de Advent en Veertigdagentijd (behalve op feesten en hoogfeesten).</p>
+              <p><strong>Credo (Geloofsbelijdenis):</strong> Wordt samen gebeden of gezongen na de preek op alle zondagen en hoogfeesten.</p>
+            </div>
             <div id="wheel-secondary-text" style="margin-top:8px; font-size:0.82rem; color:var(--diocese-red); display:none;"></div>
           </div>
 
@@ -1422,7 +1506,6 @@
     <!-- 2-KOLOMS HOOFDINHOUD -->
     <main class="content-grid">
       <div class="left-column">
-        <!-- 1. Heiligenkalender & Naamdagen -->
         <section class="saints-box" aria-label="Heiligenoverzicht">
           <h2 class="guide-title">Heiligen &amp; Naamdagen</h2>
           <input
@@ -1441,7 +1524,6 @@
           </div>
         </section>
 
-        <!-- 2. Inklapbare instructies voor agenda-abonnementen -->
         <details class="guide-accordion">
           <summary>Hoe werkt het abonneren?</summary>
           <div class="guide-item">
@@ -1460,7 +1542,6 @@
       </div>
 
       <div class="right-column">
-        <!-- Parochie-kiezer (1 of meerdere selecteren) -->
         <section class="parish-filter-box" aria-label="Kies uw parochiekerk">
           <div class="parish-filter-top">
             <div>
@@ -1565,6 +1646,14 @@
 
     let selectedParishes = new Set();
 
+    function toggleOrdoHelp() {
+      const box = document.getElementById("ordo-help-box");
+      const btn = document.getElementById("ordo-help-btn");
+      const isVisible = box.style.display === "block";
+      box.style.display = isVisible ? "none" : "block";
+      btn.classList.toggle("active", !isVisible);
+    }
+
     function loadSavedParishes() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY_PARISHES);
@@ -1626,12 +1715,12 @@
     }
 
     const COLOR_MAP = {
-      violet: { label: "Paars", hex: "#6b21a8" },
-      purple: { label: "Paars", hex: "#6b21a8" },
-      white:  { label: "Wit",   hex: "#f8fafc" },
-      green:  { label: "Groen", hex: "#15803d" },
-      red:    { label: "Rood",  hex: "#c8102e" },
-      rose:   { label: "Roze",  hex: "#db2777" }
+      violet: { label: "Paars", hex: "#6b21a8", desc: "Kleur van bezinning en voorbereiding (Advent en Veertigdagentijd)" },
+      purple: { label: "Paars", hex: "#6b21a8", desc: "Kleur van bezinning en voorbereiding (Advent en Veertigdagentijd)" },
+      white:  { label: "Wit",   hex: "#f8fafc", desc: "Kleur van vreugde en feest (Kerstmis, Pasen en hoogfeesten)" },
+      green:  { label: "Groen", hex: "#15803d", desc: "Kleur van hoop en groei (Tijd door het jaar)" },
+      red:    { label: "Rood",  hex: "#c8102e", desc: "Kleur van de Heilige Geest, het lijden van Christus en martelaren" },
+      rose:   { label: "Roze",  hex: "#db2777", desc: "Kleur van getemperde vreugde op zondag Gaudete en Laetare" }
     };
 
     const SEASON_MAP = {
@@ -1852,9 +1941,8 @@
     }
 
     function getLiturgicalYearProgress(d) {
-      // Liturgisch jaar loopt van ~29 november tot ~28 november het volgende jaar
       const year = d.getFullYear();
-      let startOfLitYear = new Date(year, 10, 29); // 29 nov
+      let startOfLitYear = new Date(year, 10, 29);
       if (d < startOfLitYear) {
         startOfLitYear = new Date(year - 1, 10, 29);
       }
@@ -1891,7 +1979,6 @@
       if (!svg) return;
 
       const cx = 180, cy = 180, rOuter = 148, rInner = 126, rLabel = 160;
-      // Segmenten van het kerkelijk jaar in graden (0° = boven = begin Advent)
       const segments = [
         { label: "ADVENT", start: 0, end: 26, color: "#6b4c9a", jumpMonth: 11, jumpDay: 4 },
         { label: "KERSTTIJD", start: 26, end: 44, color: "#e5e0d3", jumpMonth: 11, jumpDay: 26 },
@@ -1903,7 +1990,6 @@
 
       let svgHtml = '<defs>';
       segments.forEach(function(seg, i) {
-        const mid = (seg.start + seg.end) / 2;
         const p1 = polarToCartesian(cx, cy, rLabel, seg.start + 2);
         const p2 = polarToCartesian(cx, cy, rLabel, seg.end - 2);
         const largeArc = (seg.end - seg.start) > 180 ? 1 : 0;
@@ -1911,7 +1997,6 @@
       });
       svgHtml += '</defs>';
 
-      // Teken segmenten
       segments.forEach(function(seg, i) {
         const dPath = describeArc(cx, cy, rOuter, rInner, seg.start + 0.6, seg.end - 0.6);
         svgHtml += '<path class="wheel-segment" d="' + dPath + '" fill="' + seg.color + '" onclick="jumpToSeason(' + seg.jumpMonth + ',' + seg.jumpDay + ')"><title>' + seg.label + '</title></path>';
@@ -1920,7 +2005,6 @@
         }
       });
 
-      // Positie van geselecteerde datum op de ring
       const progress = getLiturgicalYearProgress(selectedDate);
       const angle = progress * 360;
       const ringMidR = (rOuter + rInner) / 2;
@@ -1987,6 +2071,10 @@
         .catch(function() {});
     }
 
+    function buildBibleLookupUrl(refText) {
+      return "https://www.debijbel.nl/bijbel/zoeken?q=" + encodeURIComponent(refText);
+    }
+
     function renderSelectedDayView() {
       renderLiturgicalWheel();
 
@@ -2016,40 +2104,53 @@
         noteBox.innerHTML = "Klik op <strong>&lsaquo;</strong> of <strong>&rsaquo;</strong> in de cirkel (of op een segment van de ring) om door het liturgisch jaar te bladeren.";
       }
 
-      // Ordo-regels
       const fastingText = liveOrdo.fasting || localOrdo.fasting;
       const hasGloria = typeof liveOrdo.gloria === "boolean" ? liveOrdo.gloria : localOrdo.gloria;
       const hasCredo = typeof liveOrdo.credo === "boolean" ? liveOrdo.credo : localOrdo.credo;
 
-      let pillsHtml = '<span class="liturgy-color-pill"><span class="liturgy-swatch" style="background:' + cInfo.hex + ';"></span><span>Kleur: ' + cInfo.label + '</span></span>';
-      pillsHtml += '<span class="ordo-pill">Gloria: ' + (hasGloria ? 'Ja' : 'Nee') + '</span>';
-      pillsHtml += '<span class="ordo-pill">Credo: ' + (hasCredo ? 'Ja' : 'Nee') + '</span>';
+      const gloriaTip = hasGloria
+        ? "Gloria: Ja — Het Eer aan God in den hoge wordt vandaag gebeden of gezongen."
+        : "Gloria: Nee — Het Eer aan God in den hoge wordt vandaag weggelaten (Advent, Veertigdagentijd of gewone weekdag).";
+      const credoTip = hasCredo
+        ? "Credo: Ja — De Geloofsbelijdenis wordt vandaag na de preek gebeden of gezongen."
+        : "Credo: Nee — Op doordeweekse dagen buiten hoogfeesten wordt de Geloofsbelijdenis weggelaten.";
+
+      let pillsHtml = '<span class="liturgy-color-pill" title="' + cInfo.desc + '"><span class="liturgy-swatch" style="background:' + cInfo.hex + ';"></span><span>Kleur: ' + cInfo.label + '</span></span>';
+      pillsHtml += '<span class="ordo-pill" title="' + gloriaTip + '">Gloria: ' + (hasGloria ? 'Ja' : 'Nee') + '</span>';
+      pillsHtml += '<span class="ordo-pill" title="' + credoTip + '">Credo: ' + (hasCredo ? 'Ja' : 'Nee') + '</span>';
       if (fastingText) {
-        pillsHtml += '<span class="ordo-pill fasting">' + fastingText + '</span>';
+        pillsHtml += '<span class="ordo-pill fasting" title="Vasten- of onthoudingsvoorschrift">' + fastingText + '</span>';
       }
       document.getElementById("wheel-ordo-pills").innerHTML = pillsHtml;
 
       const secEl = document.getElementById("wheel-secondary-text");
       if (info.secondary) {
-        secEl.textContent = "Commemoratio: " + info.secondary;
+        secEl.textContent = "Commemoratio (gedachtenis): " + info.secondary;
         secEl.style.display = "block";
       } else {
         secEl.style.display = "none";
       }
 
-      // Mislezingen preview
       const rds = liveOrdo.readings || {};
       const readingsUl = document.getElementById("wheel-readings-list");
       const rows = [];
-      if (rds.first) rows.push('<li><strong>Eerste lezing:</strong> ' + rds.first + '</li>');
-      if (rds.psalm) rows.push('<li><strong>Antwoordpsalm:</strong> ' + rds.psalm + '</li>');
-      if (rds.second) rows.push('<li><strong>Tweede lezing:</strong> ' + rds.second + '</li>');
-      if (rds.gospel) rows.push('<li><strong>Evangelie:</strong> ' + rds.gospel + '</li>');
+      if (rds.first) {
+        rows.push('<li><strong>Eerste lezing:</strong> <a href="' + buildBibleLookupUrl(rds.first) + '" target="_blank" rel="noopener">' + rds.first + '</a></li>');
+      }
+      if (rds.psalm) {
+        rows.push('<li><strong>Antwoordpsalm:</strong> <a href="' + buildBibleLookupUrl(rds.psalm) + '" target="_blank" rel="noopener">' + rds.psalm + '</a></li>');
+      }
+      if (rds.second) {
+        rows.push('<li><strong>Tweede lezing:</strong> <a href="' + buildBibleLookupUrl(rds.second) + '" target="_blank" rel="noopener">' + rds.second + '</a></li>');
+      }
+      if (rds.gospel) {
+        rows.push('<li><strong>Evangelie:</strong> <a href="' + buildBibleLookupUrl(rds.gospel) + '" target="_blank" rel="noopener">' + rds.gospel + '</a></li>');
+      }
 
       if (rows.length > 0) {
         readingsUl.innerHTML = rows.join("");
       } else {
-        readingsUl.innerHTML = '<li style="color:var(--text-muted);">Klik op <em>Lees mislezingen (NL)</em> of <em>Getijdengebed</em> om de lezingen van deze dag te openen.</li>';
+        readingsUl.innerHTML = '<li style="color:var(--text-muted);">Klik op <em>Lees mislezingen (NL)</em> of open direct <a href="https://getijden.kdoc.nl/" target="_blank" rel="noopener">getijden.kdoc.nl</a> voor de Nederlandse lezingen van deze dag.</li>';
       }
 
       if (prayerDrawerOpen) {
@@ -2104,6 +2205,23 @@
       };
     }
 
+    function renderReadingBlock(label, refStr, fullText) {
+      const title = refStr || label;
+      const bodyHtml = fullText
+        ? '<p class="prayer-body">' + fullText + '</p>'
+        : '<p class="prayer-body" style="color:var(--text-muted); font-size:0.9rem;">Lees deze Nederlandse Bijbelpassage direct in de NBV21-vertaling:</p>';
+      const linkHtml = refStr
+        ? '<a class="bible-lookup-btn" href="' + buildBibleLookupUrl(refStr) + '" target="_blank" rel="noopener">Open ' + refStr + ' in de Bijbel (NL) &rarr;</a>'
+        : '';
+
+      return '<div class="reading-section">' +
+        '<span class="prayer-col-label">' + label + '</span>' +
+        '<h3 class="prayer-heading">' + title + '</h3>' +
+        bodyHtml +
+        linkHtml +
+      '</div>';
+    }
+
     function renderPrayerDrawer() {
       const contentEl = document.getElementById("prayer-content");
       const iso = formatIsoDate(selectedDate);
@@ -2115,47 +2233,28 @@
         const sections = [];
 
         if (rds.first || txts.first) {
-          sections.push(
-            '<div class="reading-section">' +
-              '<span class="prayer-col-label">Eerste lezing</span>' +
-              '<h3 class="prayer-heading">' + (rds.first || "Eerste lezing") + '</h3>' +
-              '<p class="prayer-body">' + (txts.first || "Open de volledige Nederlandse tekst via getijden.kdoc.nl of debijbel.nl.") + '</p>' +
-            '</div>'
-          );
+          sections.push(renderReadingBlock("Eerste lezing", rds.first, txts.first));
         }
         if (rds.psalm || txts.psalm) {
-          sections.push(
-            '<div class="reading-section">' +
-              '<span class="prayer-col-label">Antwoordpsalm</span>' +
-              '<h3 class="prayer-heading">' + (rds.psalm || "Antwoordpsalm") + '</h3>' +
-              '<p class="prayer-body">' + (txts.psalm || "") + '</p>' +
-            '</div>'
-          );
+          sections.push(renderReadingBlock("Antwoordpsalm", rds.psalm, txts.psalm));
         }
         if (rds.second || txts.second) {
-          sections.push(
-            '<div class="reading-section">' +
-              '<span class="prayer-col-label">Tweede lezing</span>' +
-              '<h3 class="prayer-heading">' + (rds.second || "Tweede lezing") + '</h3>' +
-              '<p class="prayer-body">' + (txts.second || "") + '</p>' +
-            '</div>'
-          );
+          sections.push(renderReadingBlock("Tweede lezing", rds.second, txts.second));
         }
         if (rds.gospel || txts.gospel) {
-          sections.push(
-            '<div class="reading-section">' +
-              '<span class="prayer-col-label">Evangelie</span>' +
-              '<h3 class="prayer-heading">' + (rds.gospel || "Evangelie") + '</h3>' +
-              '<p class="prayer-body">' + (txts.gospel || "") + '</p>' +
-            '</div>'
-          );
+          sections.push(renderReadingBlock("Evangelie", rds.gospel, txts.gospel));
         }
 
         if (sections.length > 0) {
           contentEl.innerHTML = sections.join("");
         } else {
           contentEl.innerHTML =
-            '<p class="prayer-body">Voor deze datum zijn de Nederlandse mislezingen nog niet in het kortetermijnoverzicht geladen. Bekijk de dagelijkse lezingen direct via <a href="https://getijden.kdoc.nl/" target="_blank" rel="noopener" style="color:var(--diocese-red); font-weight:500;">getijden.kdoc.nl</a>.</p>';
+            '<div class="reading-section">' +
+              '<span class="prayer-col-label">Nederlandse Liturgie</span>' +
+              '<h3 class="prayer-heading">Mislezingen van deze dag</h3>' +
+              '<p class="prayer-body">Voor deze datum zijn de lezingreferenties nog niet lokaal opgeslagen. Open de volledige Nederlandse lezingen en het getijdengebed direct bij de Katholieke Kerk in Nederland:</p>' +
+              '<a class="bible-lookup-btn" href="https://getijden.kdoc.nl/" target="_blank" rel="noopener">Open Nederlandse lezingen &amp; getijden (kdoc.nl) &rarr;</a>' +
+            '</div>';
         }
         return;
       }
