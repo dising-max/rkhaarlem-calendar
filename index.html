@@ -2,59 +2,416 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RK Haarlem Vieringen Agenda</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#c8102e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Vieringen Agenda – RK Haarlem &amp; BOAZ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Droid+Serif:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1f2937; line-height: 1.6; }
-    h1 { color: #7c2d12; margin-bottom: 8px; }
-    .card { border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-    .church-name { font-weight: 600; font-size: 1.05rem; }
-    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
-    a.btn, button { background: #7c2d12; color: white; border: none; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.9rem; cursor: pointer; display: inline-block; }
-    button.secondary { background: #f3f4f6; color: #1f2937; border: 1px solid #d1d5db; }
-    .note { background: #fef3c7; padding: 12px 16px; border-radius: 8px; font-size: 0.9rem; margin-bottom: 24px; }
-    .note ul { margin: 6px 0 0 18px; padding: 0; }
+    :root {
+      --diocese-red: #c8102e;
+      --diocese-red-dark: #9e0b23;
+      --diocese-red-soft: #fdf2f4;
+      --bg-page: #f7f7f7;
+      --card-bg: #ffffff;
+      --text-main: #222222;
+      --text-muted: #5f6368;
+      --border: #e2e2e2;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: rgba(200, 16, 46, 0.12);
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Roboto', Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      margin: 0;
+      padding: 0;
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+      padding-bottom: env(safe-area-inset-bottom);
+      line-height: 1.65;
+    }
+
+    .top-bar {
+      height: 5px;
+      background-color: var(--diocese-red);
+    }
+
+    header {
+      background: var(--card-bg);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 20px 24px;
+      text-align: center;
+    }
+
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .diocese-crest {
+      width: 74px;
+      height: auto;
+      margin: 0 auto 12px;
+      display: block;
+    }
+
+    .diocese-label {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--diocese-red);
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: clamp(1.65rem, 4vw, 2.15rem);
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 10px;
+      line-height: 1.25;
+    }
+
+    .subtitle {
+      max-width: 640px;
+      margin: 0 auto;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .subtitle a {
+      color: var(--diocese-red);
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(200, 16, 46, 0.35);
+    }
+
+    .subtitle a:hover {
+      border-bottom-color: var(--diocese-red);
+    }
+
+    main {
+      max-width: 820px;
+      margin: 24px auto 48px;
+      padding: 0 18px;
+    }
+
+    .guide-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--diocese-red);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+    }
+
+    .guide-title {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 8px;
+    }
+
+    .guide-box ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+
+    .guide-box li {
+      margin-bottom: 8px;
+    }
+
+    .guide-box li:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-label {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin: 0 0 12px 2px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: var(--diocese-red);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .card.featured {
+      border-left: 4px solid var(--diocese-red);
+    }
+
+    .church-info {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .church-name {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.08rem;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .church-place {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    a.btn, button {
+      font-family: 'Roboto', Arial, sans-serif;
+      background: var(--diocese-red);
+      color: #ffffff;
+      border: 1px solid var(--diocese-red);
+      min-height: 44px; /* Apple HIG minimum touch target */
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      white-space: nowrap;
+      touch-action: manipulation;
+      transition: background 0.15s ease, transform 0.08s ease;
+    }
+
+    a.btn:active, button:active {
+      transform: scale(0.98);
+    }
+
+    a.btn:hover {
+      background: var(--diocese-red-dark);
+      border-color: var(--diocese-red-dark);
+    }
+
+    button.secondary {
+      background: #ffffff;
+      color: var(--diocese-red);
+      border: 1px solid var(--diocese-red);
+    }
+
+    button.secondary:hover {
+      background: var(--diocese-red-soft);
+    }
+
+    button.secondary.copied {
+      background: #ecfdf5;
+      color: #065f46;
+      border-color: #10b981;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px 18px 36px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    footer a {
+      color: var(--diocese-red);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* iPad Portrait & Small Tablet (601px - 840px) */
+    @media (max-width: 840px) {
+      main {
+        padding: 0 20px;
+      }
+      .card {
+        padding: 16px;
+      }
+    }
+
+    /* iPhone & Mobile Phones (<= 640px) */
+    @media (max-width: 640px) {
+      header {
+        padding: 22px 16px 20px;
+      }
+      .diocese-crest {
+        width: 64px;
+      }
+      .diocese-label {
+        font-size: 0.7rem;
+        line-height: 1.4;
+      }
+      main {
+        margin: 18px auto 36px;
+        padding: 0 14px;
+      }
+      .guide-box {
+        padding: 14px 16px;
+      }
+      .card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 15px;
+      }
+      .actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+      a.btn, button {
+        width: 100%;
+        padding: 11px 10px;
+        font-size: 0.84rem;
+      }
+    }
+
+    /* Very compact phones (<= 375px, e.g. iPhone SE) */
+    @media (max-width: 375px) {
+      .actions {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
-  <h1>Vieringen Agenda – RK Haarlem & BOAZ</h1>
-  <p>Kies uw parochiekerk om alle vieringen automatisch in uw Apple Agenda, Google Agenda of Outlook te zetten. De agenda wordt elke ochtend bijgewerkt vanaf <a href="https://rkhaarlem.nl/vieringen/">rkhaarlem.nl</a>.</p>
+  <div class="top-bar"></div>
 
-  <div class="note">
-    <strong>Hoe abonneren (zodat wijzigingen elke ochtend automatisch meelopen):</strong>
-    <ul>
-      <li><strong>Mac (Apple Agenda):</strong> Klik op <em>Kopieer abonnement-link</em>, open Apple Agenda en kies in de menubalk bovenaan <em>Archief → Nieuw agenda-abonnement…</em> (<code>⌥⌘S</code>).</li>
-      <li><strong>iPhone / iPad:</strong> Klik op <em>Kopieer abonnement-link</em> en ga naar <em>Instellingen → Apps → Agenda → Agenda-accounts → Voeg account toe → Andere → Voeg agenda-abonnement toe</em>.</li>
-      <li><strong>Google Agenda:</strong> Klik op <em>Kopieer abonnement-link</em> en plak deze op uw computer via <em>Andere agenda's (+) → Via URL</em>.</li>
-    </ul>
-  </div>
+  <header>
+    <div class="header-inner">
+      <img class="diocese-crest" src="Bisdom_logo.png" alt="Wapen Bisdom Haarlem-Amsterdam">
+      <div class="diocese-label">Bisdom Haarlem-Amsterdam &bull; Parochieverband Haarlem &amp; BOAZ</div>
+      <h1>Vieringen Agenda</h1>
+      <p class="subtitle">
+        Kies uw parochiekerk om alle H. Missen, hoogfeesten en het Angelusgebed automatisch in uw digitale agenda te zetten. Elke ochtend bijgewerkt vanaf <a href="https://rkhaarlem.nl/vieringen/" target="_blank" rel="noopener">rkhaarlem.nl</a>.
+      </p>
+    </div>
+  </header>
 
-  <div id="list"></div>
+  <main>
+    <div class="guide-box">
+      <div class="guide-title">Hoe abonneren (zodat wijzigingen automatisch meelopen)</div>
+      <ul>
+        <li><strong>iPhone / iPad:</strong> Tik op <em>Kopieer link</em> en ga naar <em>Instellingen &rarr; Apps &rarr; Agenda &rarr; Agenda-accounts &rarr; Voeg account toe &rarr; Andere &rarr; Voeg agenda-abonnement toe</em>.</li>
+        <li><strong>Mac (Apple Agenda):</strong> Klik op <em>Kopieer link</em>, open Apple Agenda en kies in de menubalk bovenaan <em>Archief &rarr; Nieuw agenda-abonnement&hellip;</em> (<code>&#8997;&#8984;S</code>).</li>
+        <li><strong>Google Agenda:</strong> Klik op <em>Kopieer link</em> en plak deze op uw computer via <em>Andere agenda's (+) &rarr; Via URL</em>.</li>
+      </ul>
+    </div>
+
+    <div class="section-label">Kies uw kerk of het totaaloverzicht</div>
+    <div id="list"></div>
+  </main>
+
+  <footer>
+    Katholieke Gemeenschappen van Haarlem en BOAZ &bull; <a href="https://rkhaarlem.nl/vieringen/" target="_blank" rel="noopener">rkhaarlem.nl</a>
+  </footer>
 
   <script>
     const base = "https://dising-max.github.io/rkhaarlem-calendar/";
     const feeds = [
-      { name: "Alle kerken (compleet overzicht)", file: "rkhaarlem.ics" },
-      { name: "St. Bavo Kathedraal (Haarlem)", file: "st-bavo-kathedraal.ics" },
-      { name: "St. Joseph (Haarlem)", file: "st-joseph.ics" },
-      { name: "Moeder van de Verlosser (Schalkwijk)", file: "moeder-van-de-verlosser.ics" },
-      { name: "H. Antonius (Groenmarkt Haarlem)", file: "antonius-groenmarkt.ics" },
-      { name: "H. Drie-Eenheid (Bloemendaal)", file: "drie-eenheid-bloemendaal.ics" },
-      { name: "O.L.V. Onbevlekt Ontvangen (Overveen)", file: "olv-overveen.ics" },
-      { name: "H. Antonius (Aerdenhout)", file: "antonius-aerdenhout.ics" },
-      { name: "St. Agatha (Zandvoort)", file: "st-agatha-zandvoort.ics" }
+      { name: "Alle kerken (compleet overzicht)", place: "Alle vieringen in Haarlem, Bloemendaal, Overveen, Aerdenhout & Zandvoort", file: "rkhaarlem.ics", featured: true },
+      { name: "Kathedrale Basiliek St. Bavo", place: "Haarlem &bull; Inclusief doordeweekse missen &amp; Angelusgebed", file: "st-bavo-kathedraal.ics" },
+      { name: "St. Josephkerk", place: "Haarlem Centrum", file: "st-joseph.ics" },
+      { name: "Moeder van de Verlosser", place: "Haarlem Schalkwijk", file: "moeder-van-de-verlosser.ics" },
+      { name: "H. Antonius", place: "Groenmarkt, Haarlem", file: "antonius-groenmarkt.ics" },
+      { name: "H. Drie-Eenheid", place: "Bloemendaal", file: "drie-eenheid-bloemendaal.ics" },
+      { name: "O.L.V. Onbevlekt Ontvangen", place: "Overveen", file: "olv-overveen.ics" },
+      { name: "H. Antonius", place: "Aerdenhout", file: "antonius-aerdenhout.ics" },
+      { name: "St. Agatha", place: "Zandvoort", file: "st-agatha-zandvoort.ics" }
     ];
+
+    function copyLink(url, btn) {
+      const done = () => {
+        btn.textContent = "Gekopieerd!";
+        btn.classList.add("copied");
+        setTimeout(() => {
+          btn.textContent = "Kopieer link";
+          btn.classList.remove("copied");
+        }, 2500);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(done).catch(() => fallbackCopy(url, done));
+      } else {
+        fallbackCopy(url, done);
+      }
+    }
+
+    function fallbackCopy(text, callback) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand("copy");
+        callback();
+      } catch (e) {
+        prompt("Kopieer deze agenda-link:", text);
+      }
+      document.body.removeChild(ta);
+    }
 
     const list = document.getElementById("list");
     feeds.forEach(f => {
       const httpsUrl = base + f.file;
       const div = document.createElement("div");
-      div.className = "card";
+      div.className = "card" + (f.featured ? " featured" : "");
       div.innerHTML = `
-        <span class="church-name">${f.name}</span>
+        <div class="church-info">
+          <span class="church-name">${f.name}</span>
+          <span class="church-place">${f.place}</span>
+        </div>
         <div class="actions">
           <a class="btn" href="${httpsUrl}" download="${f.file}">Download .ics</a>
-          <button class="secondary" onclick="navigator.clipboard.writeText('${httpsUrl}'); this.textContent='Gekopieerd!'">Kopieer abonnement-link</button>
+          <button type="button" class="secondary" onclick="copyLink('${httpsUrl}', this)">Kopieer link</button>
         </div>
       `;
       list.appendChild(div);
