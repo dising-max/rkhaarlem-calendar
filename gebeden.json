@@ -2,47 +2,47 @@
   "seasons": {
     "advent": {
       "title_nl": "Gebed voor de Advent",
-      "text_nl": "Vul hier uw eigen Nederlandse adventsgebed in.",
+      "text_nl": "Heer, wek uw kracht op en kom ons te hulp;\nricht ons hart op de komst van uw Zoon Jezus Christus,\nzodat wij in waakzaamheid en gebed naar Hem uitzien\nen Hem met vreugde mogen ontvangen.\nDoor Christus onze Heer. Amen.",
       "title_la": "Oratio Tempore Adventus",
-      "text_la": "Vul hier de bijbehorende Latijnse tekst in."
+      "text_la": "Excita, quaesumus, Domine, potentiam tuam, et veni:\nut ab imminentibus peccatorum nostrorum periculis,\nte mereamur protegente eripi, te liberante salvari.\nQui vivis et regnas in saecula saeculorum. Amen."
     },
     "christmas": {
       "title_nl": "Gebed voor de Kersttijd",
-      "text_nl": "Vul hier uw eigen Nederlandse kerstgebed in.",
+      "text_nl": "God, Gij hebt de menselijke natuur op wonderbare wijze geschapen\nen nog wonderbaarder hersteld;\ngeef dat wij mogen delen in de godheid van Hem\ndie zich verwaardigd heeft onze mensheid aan te nemen,\nJezus Christus, uw Zoon, onze Heer. Amen.",
       "title_la": "Oratio Tempore Nativitatis",
-      "text_la": "Vul hier de bijbehorende Latijnse tekst in."
+      "text_la": "Deus, qui humanae substantiae dignitatem mirabiliter condidisti,\net mirabilius reformasti:\nda nobis per huius aquae et vini mysterium,\neius divinitatis esse consortes,\nqui humanitatis nostrae fieri dignatus est particeps,\nIesus Christus Filius tuus Dominus noster. Amen."
     },
     "lent": {
       "title_nl": "Gebed voor de Veertigdagentijd",
-      "text_nl": "Vul hier uw eigen Nederlandse gebed voor de veertigdagentijd in.",
+      "text_nl": "Barmhartige God, zie genadig neer op uw volk\ndat in deze veertigdagentijd naar U terugkeert;\nzuiver ons hart door gebed en versterving\nen leid ons naar de vreugde van Pasen.\nDoor Christus onze Heer. Amen.",
       "title_la": "Oratio Tempore Quadragesimae",
-      "text_la": "Vul hier de bijbehorende Latijnse tekst in."
+      "text_la": "Parce, Domine, parce populo tuo:\nne in aeternum irascaris nobis.\nConcede nobis, omnipotens Deus,\nut per annua quadragesimalis exercitia sacramenti,\net ad intellegendum Christi proficiamus arcanum,\net effectus eius digna conversatione sectemur. Amen."
     },
     "easter": {
-      "title_nl": "Gebed voor de Paastijd",
-      "text_nl": "Vul hier uw eigen Nederlandse paasgebed in.",
-      "title_la": "Oratio Tempore Paschali",
-      "text_la": "Vul hier de bijbehorende Latijnse tekst in."
+      "title_nl": "Gebed voor de Paastijd (Regina Caeli)",
+      "text_nl": "Koningin des hemels, verheug u, alleluia,\nwant Hij die gij waardig waart te dragen, alleluia,\nis verrezen zoals Hij gezegd heeft, alleluia.\nBid voor ons tot God, alleluia.\nVerheug en verblijd u, Maagd Maria, alleluia,\nwant de Heer is waarlijk verrezen, alleluia.",
+      "title_la": "Regina Caeli (Tempore Paschali)",
+      "text_la": "Regina caeli, laetare, alleluia:\nQuia quem meruisti portare, alleluia,\nResurrexit, sicut dixit, alleluia.\nOra pro nobis Deum, alleluia.\nGaude et laetare, Virgo Maria, alleluia,\nQuia surrexit Dominus vere, alleluia."
     },
     "ordinary": {
-      "title_nl": "Daggebed (Tijd door het jaar)",
-      "text_nl": "Vul hier uw eigen Nederlandse daggebed in.",
-      "title_la": "Oratio Cotidiana",
-      "text_la": "Vul hier de bijbehorende Latijnse tekst in."
+      "title_nl": "Daggebed (Angelus – De Engel des Heren)",
+      "text_nl": "De Engel des Heren heeft aan Maria geboodschapt,\nen zij heeft ontvangen van de Heilige Geest.\nZie de dienstmaagd des Heren;\nmij geschiede naar uw woord.\nEn het Woord is vlees geworden,\nen het heeft onder ons gewoond.\nBid voor ons, Heilige Moeder van God,\nopdat wij de beloften van Christus waardig worden. Amen.",
+      "title_la": "Angelus Domini",
+      "text_la": "Angelus Domini nuntiavit Mariae,\net concepit de Spiritu Sancto.\nEcce ancilla Domini:\nfiat mihi secundum verbum tuum.\nEt Verbum caro factum est,\net habitavit in nobis.\nOra pro nobis, sancta Dei Genetrix,\nut digni efficiamur promissionibus Christi. Amen."
     }
   },
   "feasts": {
     "10-01": {
       "title_nl": "Gebed op het hoogfeest van H. Bavo",
-      "text_nl": "Vul hier het gebed tot H. Bavo in.",
+      "text_nl": "God, Gij hebt de heilige belijder Bavo geroepen\nom alles achter te laten en U te volgen in gebed en boete;\ngeef dat wij op zijn voorspraak met heel ons hart naar U verlangen.\nDoor Christus onze Heer. Amen.",
       "title_la": "In Sollemnitate Sancti Bavonis",
-      "text_la": "Vul hier de Latijnse tekst voor H. Bavo in."
+      "text_la": "Deus, qui beatum Bavonem confessorem tuum\nper arta vitae semita ad caelestia regna perduxisti:\nconcede nobis eius intercessione,\nut terrena despicientes, caelestia semper inquiramus.\nPer Christum Dominum nostrum. Amen."
     },
     "12-08": {
       "title_nl": "Gebed op het hoogfeest van de Onbevlekte Ontvangenis",
-      "text_nl": "Vul hier het gebed voor 8 december in.",
+      "text_nl": "God, Gij hebt door de Onbevlekte Ontvangenis van de Maagd Maria\neen waardige woonplaats bereid voor uw Zoon;\nbehoud ons door haar voorspraak rein van hart op weg naar U.\nDoor Christus onze Heer. Amen.",
       "title_la": "In Conceptione Immaculata B.M.V.",
-      "text_la": "Vul hier de Latijnse tekst voor 8 december in."
+      "text_la": "Deus, qui per immaculatam Virginis Conceptionem\ndignum Filio tuo habitaculum praeparasti:\nquaesumus; ut qui ex morte eiusdem Filii tui praevisa,\neam ab omni labe praeservasti,\nnos quoque mundos eius intercessione ad te pervenire concedas.\nPer eundem Christum Dominum nostrum. Amen."
     }
   }
 }
