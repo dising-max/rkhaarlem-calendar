@@ -10,7 +10,10 @@ URL = "https://rkhaarlem.nl/vieringen/"
 CAL_API_BASE = "https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en"
 UNIVERSALIS_MASS_BASE = "https://universalis.com"
 EVANGELIZO_READER_URL = "https://feed.evangelizo.org/v2/reader.php"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/3.2)"}
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept-Language": "nl-NL,nl;q=0.9,en;q=0.8",
+}
 
 DUTCH_MONTHS = {
     "januari": 1, "februari": 2, "maart": 3, "april": 4,
@@ -60,41 +63,204 @@ RANK_NAMES_NL = {
     "feria": "Feria",
 }
 
-# Nederlandse heiligen- en diocesane kalender (Bisdom Haarlem-Amsterdam)
+# Uitgebreide Nederlandse en Romeinse heiligenkalender (inclusief Nederlandse & diocesane heiligen)
 FIXED_FEASTS_NL = {
     "01-01": ("H. Maria Moeder van God", "Wit", "Hoogfeest"),
+    "01-02": ("HH. Basilius de Grote en Gregorius van Nazianze, bisschoppen en kerkleraren", "Wit", "Verplichte gedachtenis"),
+    "01-03": ("Allerheiligste Naam van Jezus", "Wit", "Vrije gedachtenis"),
     "01-06": ("Openbaring des Heren – Driekoningen", "Wit", "Hoogfeest"),
+    "01-07": ("H. Raymundus van Peñafort, priester", "Wit", "Vrije gedachtenis"),
+    "01-13": ("H. Hilarius, bisschop en kerkleraar", "Wit", "Vrije gedachtenis"),
+    "01-17": ("H. Antonius, abt", "Wit", "Verplichte gedachtenis"),
+    "01-20": ("HH. Fabianus, paus, en Sebastianus, martelaren", "Rood", "Vrije gedachtenis"),
+    "01-21": ("H. Agnes, maagd en martelares", "Rood", "Verplichte gedachtenis"),
+    "01-22": ("H. Vincentius, diaken en martelaar", "Rood", "Vrije gedachtenis"),
+    "01-24": ("H. Franciscus van Sales, bisschop en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "01-25": ("Bekering van de H. apostel Paulus", "Wit", "Feest"),
+    "01-26": ("HH. Timoteüs en Titus, bisschoppen", "Wit", "Verplichte gedachtenis"),
+    "01-27": ("H. Angela Merici, maagd", "Wit", "Vrije gedachtenis"),
+    "01-28": ("H. Thomas van Aquino, priester en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "01-31": ("H. Johannes Bosco, priester", "Wit", "Verplichte gedachtenis"),
+    "02-02": ("Opdracht van de Heer (Maria Lichtmis)", "Wit", "Feest"),
+    "02-03": ("H. Blasius, bisschop en martelaar / H. Ansgarius, bisschop", "Rood", "Vrije gedachtenis"),
     "02-05": ("H. Agatha, maagd en martelares", "Rood", "Verplichte gedachtenis"),
+    "02-06": ("HH. Paulus Miki en gezellen, martelaren", "Rood", "Verplichte gedachtenis"),
+    "02-08": ("H. Hiëronymus Emiliani / H. Jozefina Bakhita, maagd", "Wit", "Vrije gedachtenis"),
+    "02-10": ("H. Scholastica, maagd", "Wit", "Verplichte gedachtenis"),
+    "02-11": ("O.L. Vrouw van Lourdes", "Wit", "Vrije gedachtenis"),
+    "02-14": ("HH. Cyrillus en Methodius, patronen van Europa", "Wit", "Feest"),
+    "02-21": ("H. Petrus Damiani, bisschop en kerkleraar", "Wit", "Vrije gedachtenis"),
+    "02-22": ("Sint-Petrus' Stoel", "Wit", "Feest"),
+    "02-23": ("H. Polycarpus, bisschop en martelaar", "Rood", "Verplichte gedachtenis"),
+    "03-04": ("H. Casimir", "Wit", "Vrije gedachtenis"),
+    "03-07": ("HH. Perpetua en Felicitas, martelaressen", "Rood", "Verplichte gedachtenis"),
+    "03-08": ("H. Johannes de Deo, kloosterstichter", "Wit", "Vrije gedachtenis"),
+    "03-09": ("H. Francisca van Rome, kloosterlinge", "Wit", "Vrije gedachtenis"),
+    "03-17": ("H. Patricius (Saint Patrick), bisschop", "Wit", "Vrije gedachtenis"),
+    "03-18": ("H. Cyrillus van Jeruzalem, bisschop en kerkleraar", "Wit", "Vrije gedachtenis"),
     "03-19": ("H. Jozef, bruidegom van de H. Maagd Maria", "Wit", "Hoogfeest"),
     "03-25": ("Aankondiging van de Heer (Maria Boodschap)", "Wit", "Hoogfeest"),
+    "04-02": ("H. Franciscus van Paola, kluizenaar", "Wit", "Vrije gedachtenis"),
+    "04-04": ("H. Isidorus, bisschop en kerkleraar", "Wit", "Vrije gedachtenis"),
+    "04-07": ("H. Johannes Baptist de la Salle, priester", "Wit", "Verplichte gedachtenis"),
+    "04-11": ("H. Stanislaus, bisschop en martelaar", "Rood", "Verplichte gedachtenis"),
+    "04-13": ("H. Martinus I, paus en martelaar", "Rood", "Vrije gedachtenis"),
+    "04-14": ("H. Lidwina van Schiedam, maagd", "Wit", "Vrije gedachtenis"),
+    "04-21": ("H. Anselmus, bisschop en kerkleraar", "Wit", "Vrije gedachtenis"),
+    "04-23": ("H. Georgius (Sint-Joris), martelaar / H. Adalbert", "Rood", "Vrije gedachtenis"),
+    "04-24": ("H. Fidelis van Sigmaringen, priester en martelaar", "Rood", "Vrije gedachtenis"),
+    "04-25": ("H. Marcus, evangelist", "Rood", "Feest"),
+    "04-28": ("H. Petrus Chanel / H. Louis-Marie Grignion de Montfort", "Wit", "Vrije gedachtenis"),
     "04-29": ("H. Catharina van Siena, maagd en kerklerares", "Wit", "Feest"),
+    "04-30": ("H. Pius V, paus", "Wit", "Vrije gedachtenis"),
+    "05-01": ("H. Jozef, arbeider", "Wit", "Vrije gedachtenis"),
+    "05-02": ("H. Athanasius, bisschop en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "05-03": ("HH. Filippus en Jakobus, apostelen", "Rood", "Feest"),
+    "05-12": ("HH. Nereus en Achilleus / H. Pancratius, martelaar", "Rood", "Vrije gedachtenis"),
+    "05-13": ("O.L. Vrouw van Fatima / H. Servatius, bisschop", "Wit", "Vrije gedachtenis"),
     "05-14": ("H. Matthias, apostel", "Rood", "Feest"),
+    "05-18": ("H. Johannes I, paus en martelaar", "Rood", "Vrije gedachtenis"),
+    "05-20": ("H. Bernardinus van Siena, priester", "Wit", "Vrije gedachtenis"),
+    "05-22": ("H. Rita van Cascia, kloosterlinge", "Wit", "Vrije gedachtenis"),
+    "05-25": ("H. Beda de Eerbiedwaardige / H. Gregorius VII / H. Maria Magdalena de' Pazzi", "Wit", "Vrije gedachtenis"),
+    "05-26": ("H. Filippus Neri, priester", "Wit", "Verplichte gedachtenis"),
+    "05-27": ("H. Augustinus van Canterbury, bisschop", "Wit", "Vrije gedachtenis"),
+    "05-31": ("Maria Visitatie (Maria Bezoek)", "Wit", "Feest"),
+    "06-01": ("H. Justinus, martelaar", "Rood", "Verplichte gedachtenis"),
+    "06-02": ("HH. Marcellinus en Petrus, martelaren", "Rood", "Vrije gedachtenis"),
+    "06-03": ("HH. Carolus Lwanga en gezellen, martelaren", "Rood", "Verplichte gedachtenis"),
     "06-05": ("H. Bonifatius, bisschop en martelaar", "Rood", "Feest"),
+    "06-06": ("H. Norbertus, bisschop", "Wit", "Vrije gedachtenis"),
+    "06-09": ("H. Efrem de Syriër, diaken en kerkleraar", "Wit", "Vrije gedachtenis"),
+    "06-11": ("H. Barnabas, apostel", "Rood", "Verplichte gedachtenis"),
     "06-13": ("H. Antonius van Padua, priester en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "06-19": ("H. Romualdus, abt", "Wit", "Vrije gedachtenis"),
+    "06-21": ("H. Aloysius Gonzaga, kloosterling", "Wit", "Verplichte gedachtenis"),
+    "06-22": ("H. Paulinus van Nola / HH. John Fisher en Thomas More, martelaren", "Rood", "Vrije gedachtenis"),
     "06-24": ("Geboorte van de H. Johannes de Doper", "Wit", "Hoogfeest"),
+    "06-27": ("H. Cyrillus van Alexandrië, bisschop en kerkleraar", "Wit", "Vrije gedachtenis"),
+    "06-28": ("H. Ireneüs, bisschop en martelaar", "Rood", "Verplichte gedachtenis"),
     "06-29": ("HH. Petrus en Paulus, apostelen", "Rood", "Hoogfeest"),
+    "06-30": ("Eerste martelaren van de Kerk van Rome", "Rood", "Vrije gedachtenis"),
+    "07-03": ("H. Thomas, apostel", "Rood", "Feest"),
+    "07-04": ("H. Elisabeth van Portugal", "Wit", "Vrije gedachtenis"),
+    "07-05": ("H. Antonius Maria Zaccaria, priester", "Wit", "Vrije gedachtenis"),
+    "07-06": ("H. Maria Goretti, maagd en martelares", "Rood", "Vrije gedachtenis"),
     "07-09": ("HH. Martelaren van Gorcum", "Rood", "Feest"),
+    "07-11": ("H. Benedictus, abt, patroon van Europa", "Wit", "Feest"),
+    "07-13": ("H. Hendrik, keizer", "Wit", "Vrije gedachtenis"),
+    "07-14": ("H. Camillus de Lellis, priester", "Wit", "Vrije gedachtenis"),
+    "07-15": ("H. Bonaventura, bisschop en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "07-16": ("O.L. Vrouw van de berg Karmel", "Wit", "Vrije gedachtenis"),
+    "07-20": ("H. Apollinaris, bisschop en martelaar", "Rood", "Vrije gedachtenis"),
+    "07-21": ("H. Laurentius van Brindisi, priester en kerkleraar", "Wit", "Vrije gedachtenis"),
     "07-22": ("H. Maria Magdalena", "Wit", "Feest"),
+    "07-23": ("H. Birgitta van Zweden, kloosterlinge, patrones van Europa", "Wit", "Feest"),
+    "07-24": ("H. Sharbel Makhlouf, priester", "Wit", "Vrije gedachtenis"),
+    "07-25": ("H. Jakobus, apostel", "Rood", "Feest"),
+    "07-26": ("HH. Joachim en Anna, ouders van de H. Maagd Maria", "Wit", "Verplichte gedachtenis"),
+    "07-29": ("HH. Marta, Maria en Lazarus", "Wit", "Verplichte gedachtenis"),
+    "07-30": ("H. Petrus Chrysologus, bisschop en kerkleraar", "Wit", "Vrije gedachtenis"),
+    "07-31": ("H. Ignatius van Loyola, priester", "Wit", "Verplichte gedachtenis"),
+    "08-01": ("H. Alfonsus van Liguori, bisschop en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "08-02": ("H. Eusebius van Vercelli / H. Petrus Julianus Eymard", "Wit", "Vrije gedachtenis"),
+    "08-04": ("H. Johannes Maria Vianney (Pastoor van Ars), priester", "Wit", "Verplichte gedachtenis"),
+    "08-05": ("Kerkwijding van de Basiliek van Santa Maria Maggiore", "Wit", "Vrije gedachtenis"),
+    "08-06": ("Gedaanteverandering van de Heer", "Wit", "Feest"),
+    "08-07": ("HH. Sixtus II en gezellen / H. Cajetanus", "Rood", "Vrije gedachtenis"),
+    "08-08": ("H. Dominicus, priester", "Wit", "Verplichte gedachtenis"),
+    "08-09": ("H. Teresia Benedicta van het Kruis (Edith Stein), patrones van Europa", "Rood", "Feest"),
+    "08-10": ("H. Laurentius, diaken en martelaar", "Rood", "Feest"),
+    "08-11": ("H. Clara, maagd", "Wit", "Verplichte gedachtenis"),
+    "08-12": ("H. Johanna Francisca de Chantal, kloosterlinge", "Wit", "Vrije gedachtenis"),
+    "08-13": ("HH. Pontianus, paus, en Hippolytus, priester, martelaren", "Rood", "Vrije gedachtenis"),
+    "08-14": ("H. Maximiliaan Maria Kolbe, priester en martelaar", "Rood", "Verplichte gedachtenis"),
     "08-15": ("Maria Tenhemelopneming", "Wit", "Hoogfeest"),
+    "08-16": ("H. Stefanus van Hongarije", "Wit", "Vrije gedachtenis"),
+    "08-19": ("H. Johannes Eudes, priester", "Wit", "Vrije gedachtenis"),
+    "08-20": ("H. Bernardus, abt en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "08-21": ("H. Pius X, paus", "Wit", "Verplichte gedachtenis"),
+    "08-22": ("Maria Koningin", "Wit", "Verplichte gedachtenis"),
+    "08-23": ("H. Rosa van Lima, maagd", "Wit", "Vrije gedachtenis"),
+    "08-24": ("H. Bartolomeüs, apostel", "Rood", "Feest"),
+    "08-25": ("H. Lodewijk / H. Jozef van Calasanz", "Wit", "Vrije gedachtenis"),
+    "08-27": ("H. Monica", "Wit", "Verplichte gedachtenis"),
+    "08-28": ("H. Augustinus, bisschop en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "08-29": ("Marteldood van de H. Johannes de Doper", "Rood", "Verplichte gedachtenis"),
+    "09-03": ("H. Gregorius de Grote, paus en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "09-08": ("Maria Geboorte", "Wit", "Feest"),
+    "09-09": ("H. Petrus Claver, priester", "Wit", "Vrije gedachtenis"),
+    "09-12": ("Allerheiligste Naam van Maria", "Wit", "Vrije gedachtenis"),
+    "09-13": ("H. Johannes Chrysostomus, bisschop en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "09-14": ("Kruisverheffing", "Rood", "Feest"),
+    "09-15": ("O.L. Vrouw van Smarten", "Wit", "Verplichte gedachtenis"),
+    "09-16": ("HH. Cornelius, paus, en Cyprianus, bisschop, martelaren", "Rood", "Verplichte gedachtenis"),
+    "09-17": ("H. Robertus Bellarminus / H. Hildegard van Bingen / H. Lambertus", "Wit", "Vrije gedachtenis"),
+    "09-19": ("H. Januarius, bisschop en martelaar", "Rood", "Vrije gedachtenis"),
+    "09-20": ("HH. Andreas Kim Taegon, Paulus Chong Hasang en gezellen, martelaren", "Rood", "Verplichte gedachtenis"),
+    "09-21": ("H. Matteüs, apostel en evangelist", "Rood", "Feest"),
+    "09-23": ("H. Pius van Pietrelcina (Pater Pio), priester", "Wit", "Verplichte gedachtenis"),
+    "09-26": ("HH. Cosmas en Damianus, martelaren", "Rood", "Vrije gedachtenis"),
+    "09-27": ("H. Vincentius a Paulo, priester", "Wit", "Verplichte gedachtenis"),
+    "09-28": ("H. Wenceslaus / HH. Laurentius Ruiz en gezellen", "Rood", "Vrije gedachtenis"),
     "09-29": ("HH. Michaël, Gabriël en Rafaël, aartsengelen", "Wit", "Feest"),
-    "10-01": ("H. Bavo, patroon van het Bisdom Haarlem-Amsterdam", "Wit", "Hoogfeest"),
+    "09-30": ("H. Hiëronymus, priester en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "10-01": ("H. Bavo, patroon van het Bisdom Haarlem-Amsterdam / H. Teresia van het Kind Jezus", "Wit", "Hoogfeest"),
+    "10-02": ("HH. Engelbewaarders", "Wit", "Verplichte gedachtenis"),
     "10-04": ("H. Franciscus van Assisi, kloosterstichter", "Wit", "Verplichte gedachtenis"),
+    "10-05": ("H. Faustina Kowalska, maagd", "Wit", "Vrije gedachtenis"),
+    "10-06": ("H. Bruno, priester", "Wit", "Vrije gedachtenis"),
+    "10-07": ("O.L. Vrouw van de Rozenkrans", "Wit", "Verplichte gedachtenis"),
+    "10-09": ("HH. Dionysius en gezellen / H. Johannes Leonardi", "Rood", "Vrije gedachtenis"),
+    "10-11": ("H. Johannes XXIII, paus", "Wit", "Vrije gedachtenis"),
+    "10-14": ("H. Callistus I, paus en martelaar", "Rood", "Vrije gedachtenis"),
+    "10-15": ("H. Teresia van Avila, maagd en kerklerares", "Wit", "Verplichte gedachtenis"),
+    "10-16": ("H. Hedwig / H. Margareta Maria Alacoque", "Wit", "Vrije gedachtenis"),
+    "10-17": ("H. Ignatius van Antiochië, bisschop en martelaar", "Rood", "Verplichte gedachtenis"),
+    "10-18": ("H. Lucas, evangelist", "Rood", "Feest"),
+    "10-19": ("HH. Johannes de Brébeuf, Isaak Jogues en gezellen / H. Paulus van het Kruis", "Rood", "Vrije gedachtenis"),
+    "10-22": ("H. Johannes Paulus II, paus", "Wit", "Vrije gedachtenis"),
+    "10-23": ("H. Johannes van Capestrano, priester", "Wit", "Vrije gedachtenis"),
+    "10-24": ("H. Antonius Maria Claret, bisschop", "Wit", "Vrije gedachtenis"),
+    "10-28": ("HH. Simon en Judas, apostelen", "Rood", "Feest"),
     "11-01": ("Allerheiligen", "Wit", "Hoogfeest"),
+    "11-02": ("Allerzielen", "Paars", "Gedachtenis"),
+    "11-03": ("H. Martinus de Porres, kloosterling / H. Hubertus, bisschop", "Wit", "Vrije gedachtenis"),
+    "11-04": ("H. Carolus Borromeus, bisschop", "Wit", "Verplichte gedachtenis"),
     "11-07": ("H. Willibrord, bisschop, geloofsverkondiger van onze streken", "Wit", "Feest"),
+    "11-09": ("Kerkwijding van de Basiliek van Lateranen", "Wit", "Feest"),
+    "11-10": ("H. Leo de Grote, paus en kerkleraar", "Wit", "Verplichte gedachtenis"),
     "11-11": ("H. Martinus (Sint-Maarten), bisschop", "Wit", "Verplichte gedachtenis"),
+    "11-12": ("H. Josafat, bisschop en martelaar", "Rood", "Verplichte gedachtenis"),
+    "11-15": ("H. Albertus de Grote, bisschop en kerkleraar", "Wit", "Vrije gedachtenis"),
+    "11-16": ("H. Margareta van Schotland / H. Gertrudis, maagd", "Wit", "Vrije gedachtenis"),
     "11-17": ("H. Elisabeth van Hongarije, kloosterlinge", "Wit", "Verplichte gedachtenis"),
+    "11-18": ("Kerkwijding van de Basilieken van Sint-Pieter en Sint-Paulus", "Wit", "Vrije gedachtenis"),
+    "11-21": ("Opdracht van de H. Maagd Maria", "Wit", "Verplichte gedachtenis"),
+    "11-22": ("H. Cecilia, maagd en martelares", "Rood", "Verplichte gedachtenis"),
+    "11-23": ("H. Clemens I, paus / H. Columbanus, abt", "Rood", "Vrije gedachtenis"),
+    "11-24": ("HH. Andreas Dung-Lac en gezellen, martelaren", "Rood", "Verplichte gedachtenis"),
+    "11-25": ("H. Catharina van Alexandrië, maagd en martelares", "Rood", "Vrije gedachtenis"),
     "11-30": ("H. Andreas, apostel", "Rood", "Feest"),
     "12-03": ("H. Franciscus Xaverius, priester", "Wit", "Verplichte gedachtenis"),
-    "12-04": ("H. Johannes van Damascus, priester en kerkleraar", "Paars", "Vrije gedachtenis"),
+    "12-04": ("H. Johannes van Damascus, priester en kerkleraar / H. Barbara, martelares", "Paars", "Vrije gedachtenis"),
     "12-06": ("H. Nicolaas, bisschop", "Paars", "Vrije gedachtenis"),
     "12-07": ("H. Ambrosius, bisschop en kerkleraar", "Wit", "Verplichte gedachtenis"),
     "12-08": ("Onbevlekte Ontvangenis van de H. Maagd Maria", "Wit", "Hoogfeest"),
+    "12-09": ("H. Juan Diego Cuauhtlatoatzin", "Wit", "Vrije gedachtenis"),
+    "12-10": ("O.L. Vrouw van Loreto", "Wit", "Vrije gedachtenis"),
+    "12-11": ("H. Damasus I, paus", "Wit", "Vrije gedachtenis"),
+    "12-12": ("O.L. Vrouw van Guadalupe", "Wit", "Vrije gedachtenis"),
     "12-13": ("H. Lucia, maagd en martelares", "Rood", "Verplichte gedachtenis"),
     "12-14": ("H. Johannes van het Kruis, priester en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "12-21": ("H. Petrus Canisius, priester en kerkleraar", "Wit", "Vrije gedachtenis"),
+    "12-23": ("H. Johannes van Kenty, priester", "Wit", "Vrije gedachtenis"),
     "12-25": ("Geboorte van de Heer – Kerstmis", "Wit", "Hoogfeest"),
     "12-26": ("H. Stefanus, eerste martelaar", "Rood", "Feest"),
     "12-27": ("H. Johannes, apostel en evangelist", "Wit", "Feest"),
     "12-28": ("HH. Onnozele Kinderen, martelaren", "Rood", "Feest"),
+    "12-29": ("H. Thomas Becket, bisschop en martelaar", "Rood", "Vrije gedachtenis"),
+    "12-31": ("H. Silvester I, paus", "Wit", "Vrije gedachtenis"),
 }
 
 CHURCH_FEEDS = {
@@ -146,7 +312,6 @@ def compute_ordo_rules(target: date, raw_season: str, rank_nl: str, title: str) 
     elif is_friday and "hoogfeest" not in low_rank:
         fasting = "Wekelijkse onthoudingsdag (vrijdag)"
 
-    # Quatertemperdagen (Advent in dec, en september)
     if target.weekday() in (2, 4, 5):
         if target.month == 12 and 14 <= target.day <= 23:
             fasting = (fasting + " • " if fasting else "") + "Quatertemperdag van de Advent"
@@ -200,7 +365,7 @@ def save_calendar(events: list, filename: str):
 
 
 def fetch_daily_liturgical_data(start_date: date, days_back: int = 3, days_ahead: int = 14) -> dict:
-    """Haalt voor elke dag de volledige Nederlandse mislezingen (Evangelizo NL) en Latijnse Collecta op."""
+    """Haalt voor elke dag de Nederlandse mislezingen (Evangelizo NL) en Latijnse Collecta op."""
     daily_data = {}
     evangelizo_map = [
         ("first", "FR", "lt"),
@@ -216,7 +381,6 @@ def fetch_daily_liturgical_data(start_date: date, days_back: int = 3, days_ahead
 
         entry = {}
 
-        # 1. Latijnse Collecta (openingsgebed) via Universalis
         try:
             r_la = requests.get(f"{UNIVERSALIS_MASS_BASE}/L/{date_str}/jsonpmass.js", headers=HEADERS, timeout=8)
             if r_la.ok:
@@ -229,7 +393,6 @@ def fetch_daily_liturgical_data(start_date: date, days_back: int = 3, days_ahead
         except Exception:
             pass
 
-        # 2. Volledige Nederlandse mislezingen via Evangelizo (lang=NL)
         readings = {}
         reading_texts = {}
         for key, r_code, r_type in evangelizo_map:
@@ -261,9 +424,10 @@ def fetch_daily_liturgical_data(start_date: date, days_back: int = 3, days_ahead
 
 
 def generate_liturgical_calendar(today: date, daily_data: dict, filename: str = "liturgische-kalender.ics"):
-    """Genereert 365 dagen aan liturgische dagen (.ics) én verzamelt het heiligenoverzicht voor het hele jaar."""
+    """Genereert 365 dagen aan liturgische dagen (.ics) én verzamelt het complete heiligenregister voor het hele jaar."""
     liturgical_events = []
     upcoming_saints = []
+    seen_saints_keys = set()
     ordo_days = {}
 
     for offset in range(365):
@@ -280,8 +444,9 @@ def generate_liturgical_calendar(today: date, daily_data: dict, filename: str = 
         rank_nl = ""
         secondary_list = []
 
-        if mmdd in FIXED_FEASTS_NL and not (target.weekday() == 6 and target.month in (3, 12)):
-            title, color_nl, rank_nl = FIXED_FEASTS_NL[mmdd]
+        fixed_tuple = FIXED_FEASTS_NL.get(mmdd)
+        if fixed_tuple and not (target.weekday() == 6 and target.month in (3, 12)):
+            title, color_nl, rank_nl = fixed_tuple
             color_key = {"Paars": "violet", "Wit": "white", "Rood": "red", "Groen": "green"}.get(color_nl, "green")
 
         try:
@@ -342,25 +507,30 @@ def generate_liturgical_calendar(today: date, daily_data: dict, filename: str = 
                 "collect_title": day_extra.get("title", ""),
             }
 
-        # Verzamel alle heiligen/gedachtenissen van het hele jaar (365 dagen)
-        if not title.lower().startswith(("feria", "zondag")):
+        # Voeg alle heiligen/gedachtenissen van het jaar toe (zowel vaste NL-kalender als API-gedachtenissen)
+        def add_saint_entry(s_name: str, s_rank: str, s_col_key: str, s_col_nl: str):
+            if not s_name or s_name.lower().startswith(("feria", "zondag", "sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday")):
+                return
+            dedup_key = f"{mmdd}:{s_name.lower()[:28]}"
+            if dedup_key in seen_saints_keys:
+                return
+            seen_saints_keys.add(dedup_key)
             upcoming_saints.append({
                 "date": date_label,
                 "mmdd": mmdd,
-                "name": title,
-                "rank": rank_nl or "Gedachtenis",
-                "color": color_key,
-                "color_nl": color_nl,
+                "name": s_name,
+                "rank": s_rank or "Gedachtenis",
+                "color": s_col_key,
+                "color_nl": s_col_nl,
             })
+
+        add_saint_entry(title, rank_nl, color_key, color_nl)
+        if fixed_tuple:
+            f_title, f_col_nl, f_rank = fixed_tuple
+            f_col_key = {"Paars": "violet", "Wit": "white", "Rood": "red", "Groen": "green"}.get(f_col_nl, "green")
+            add_saint_entry(f_title, f_rank, f_col_key, f_col_nl)
         for sec_name in secondary_list:
-            upcoming_saints.append({
-                "date": date_label,
-                "mmdd": mmdd,
-                "name": sec_name,
-                "rank": "Vrije gedachtenis",
-                "color": color_key,
-                "color_nl": color_nl,
-            })
+            add_saint_entry(sec_name, "Vrije gedachtenis", color_key, color_nl)
 
         desc_lines = [
             f"Liturgische dag: {title}",
