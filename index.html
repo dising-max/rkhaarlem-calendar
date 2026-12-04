@@ -1920,7 +1920,7 @@
       return "https://www.debijbel.nl/bijbel/zoeken?q=" + encodeURIComponent(cleanRef);
     }
 
-    function updateSaintArtwork(d, info) {
+function updateSaintArtwork(d, info) {
       const imgEl = document.getElementById("saint-art-img");
       const capEl = document.getElementById("saint-art-caption");
       if (!imgEl || !capEl) return;
@@ -1934,7 +1934,6 @@
       let subLabel = info.seasonLabel;
 
       if (!wikiSlug) {
-        // Probeer eerst op de Engelse heiligennaam uit de API te zoeken (bijv. "Saint Nicholas")
         const rawTitle = (info.title || "").split(",")[0].trim();
         if (rawTitle && !/^(feria|sunday|monday|tuesday|wednesday|thursday|friday|saturday|zondag)/i.test(rawTitle)) {
           wikiSlug = rawTitle.replace(/\s+/g, "_");
@@ -1946,8 +1945,14 @@
 
       capEl.innerHTML = '<strong>' + displayTitle + '</strong><span>' + subLabel + '</span>';
 
+      function applyImage(url) {
+        if (!url) return;
+        imgEl.style.display = "block";
+        imgEl.src = url;
+      }
+
       if (artCache[wikiSlug]) {
-        imgEl.src = artCache[wikiSlug];
+        applyImage(artCache[wikiSlug]);
         return;
       }
 
@@ -1955,25 +1960,22 @@
         .then(function(r) { return r.ok ? r.json() : null; })
         .then(function(data) {
           if (data && data.thumbnail && data.thumbnail.source) {
-            // Gebruik een scherpere versie van de thumbnail (480px)
-            const sharpUrl = data.thumbnail.source.replace(/\/\d+px-/, "/480px-");
-            artCache[wikiSlug] = sharpUrl;
-            imgEl.src = sharpUrl;
+            artCache[wikiSlug] = data.thumbnail.source;
+            applyImage(data.thumbnail.source);
           } else if (wikiSlug !== seasonFb.wiki) {
-            // Val terug op de seizoensafbeelding
             fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(seasonFb.wiki))
               .then(function(r2) { return r2.ok ? r2.json() : null; })
               .then(function(d2) {
                 if (d2 && d2.thumbnail && d2.thumbnail.source) {
-                  const sharpUrl2 = d2.thumbnail.source.replace(/\/\d+px-/, "/480px-");
-                  artCache[wikiSlug] = sharpUrl2;
-                  imgEl.src = sharpUrl2;
+                  artCache[wikiSlug] = d2.thumbnail.source;
+                  applyImage(d2.thumbnail.source);
                 }
               })
               .catch(function() {});
           }
         })
         .catch(function() {});
+    }
     }
 
     function getRosaryForDate(d) {
