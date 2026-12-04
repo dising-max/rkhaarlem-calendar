@@ -9,7 +9,7 @@ from ics import Calendar, Event
 URL = "https://rkhaarlem.nl/vieringen/"
 CAL_API_BASE = "https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en"
 UNIVERSALIS_LATIN_BASE = "https://universalis.com/L"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/2.2)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/2.4)"}
 
 DUTCH_MONTHS = {
     "januari": 1, "februari": 2, "maart": 3, "april": 4,
@@ -61,10 +61,30 @@ RANK_NAMES_NL = {
 
 # Nederlandse heiligen- en diocesane kalender (Bisdom Haarlem-Amsterdam)
 FIXED_FEASTS_NL = {
+    "01-01": ("H. Maria Moeder van God", "Wit", "Hoogfeest"),
+    "01-06": ("Openbaring des Heren – Driekoningen", "Wit", "Hoogfeest"),
+    "02-05": ("H. Agatha, maagd en martelares", "Rood", "Verplichte gedachtenis"),
+    "03-19": ("H. Jozef, bruidegom van de H. Maagd Maria", "Wit", "Hoogfeest"),
+    "03-25": ("Aankondiging van de Heer (Maria Boodschap)", "Wit", "Hoogfeest"),
+    "04-29": ("H. Catharina van Siena, maagd en kerklerares", "Wit", "Feest"),
+    "05-14": ("H. Matthias, apostel", "Rood", "Feest"),
+    "06-05": ("H. Bonifatius, bisschop en martelaar", "Rood", "Feest"),
+    "06-13": ("H. Antonius van Padua, priester en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "06-24": ("Geboorte van de H. Johannes de Doper", "Wit", "Hoogfeest"),
+    "06-29": ("HH. Petrus en Paulus, apostelen", "Rood", "Hoogfeest"),
     "07-09": ("HH. Martelaren van Gorcum", "Rood", "Feest"),
+    "07-22": ("H. Maria Magdalena", "Wit", "Feest"),
+    "08-15": ("Maria Tenhemelopneming", "Wit", "Hoogfeest"),
+    "09-29": ("HH. Michaël, Gabriël en Rafaël, aartsengelen", "Wit", "Feest"),
     "10-01": ("H. Bavo, patroon van het Bisdom Haarlem-Amsterdam", "Wit", "Hoogfeest"),
+    "10-04": ("H. Franciscus van Assisi, kloosterstichter", "Wit", "Verplichte gedachtenis"),
+    "11-01": ("Allerheiligen", "Wit", "Hoogfeest"),
+    "11-07": ("H. Willibrord, bisschop, geloofsverkondiger van onze streken", "Wit", "Feest"),
+    "11-11": ("H. Martinus (Sint-Maarten), bisschop", "Wit", "Verplichte gedachtenis"),
+    "11-17": ("H. Elisabeth van Hongarije, kloosterlinge", "Wit", "Verplichte gedachtenis"),
     "11-30": ("H. Andreas, apostel", "Rood", "Feest"),
     "12-03": ("H. Franciscus Xaverius, priester", "Wit", "Verplichte gedachtenis"),
+    "12-04": ("H. Johannes van Damascus, priester en kerkleraar", "Paars", "Vrije gedachtenis"),
     "12-06": ("H. Nicolaas, bisschop", "Paars", "Vrije gedachtenis"),
     "12-07": ("H. Ambrosius, bisschop en kerkleraar", "Wit", "Verplichte gedachtenis"),
     "12-08": ("Onbevlekte Ontvangenis van de H. Maagd Maria", "Wit", "Hoogfeest"),
@@ -74,8 +94,6 @@ FIXED_FEASTS_NL = {
     "12-26": ("H. Stefanus, eerste martelaar", "Rood", "Feest"),
     "12-27": ("H. Johannes, apostel en evangelist", "Wit", "Feest"),
     "12-28": ("HH. Onnozele Kinderen, martelaren", "Rood", "Feest"),
-    "01-01": ("H. Maria Moeder van God", "Wit", "Hoogfeest"),
-    "01-06": ("Openbaring des Heren – Driekoningen", "Wit", "Hoogfeest"),
 }
 
 # Officiële kerken, volledige navigatie-adressen en zoekwoorden
@@ -179,23 +197,27 @@ def fetch_daily_liturgical_prayers(start_date: date, days_back: int = 3, days_ah
 
 
 def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str = "liturgische-kalender.ics"):
-    """Genereert een heel jaar (365 dagen) aan liturgische dagen als hele-dag-afspraken."""
+    """Genereert 365 dagen aan liturgische dagen (.ics) én verzamelt het heiligenoverzicht voor het hele jaar."""
     liturgical_events = []
+    upcoming_saints = []
 
     for offset in range(365):
         target = today + timedelta(days=offset)
         mmdd = f"{target.month:02d}-{target.day:02d}"
         iso_key = target.strftime("%Y-%m-%d")
+        date_label = f"{target.day} {DUTCH_MONTHS_SHORT[target.month]}"
 
         title = None
+        color_key = "green"
         color_nl = "Groen"
         season_nl = "Romeinse kalender"
         rank_nl = ""
-        secondary_note = ""
+        secondary_list = []
 
         # Check eerst eigen Nederlandse/diocesane feesten
         if mmdd in FIXED_FEASTS_NL and not (target.weekday() == 6 and target.month in (3, 12)):
             title, color_nl, rank_nl = FIXED_FEASTS_NL[mmdd]
+            color_key = {"Paars": "violet", "Wit": "white", "Rood": "red", "Groen": "green"}.get(color_nl, "green")
 
         # Haal de rest op uit de officiële Romeinse kalender API
         try:
@@ -208,7 +230,8 @@ def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str
                     main_cel = cels[0]
                     if not title:
                         title = main_cel.get("title", "Feria")
-                    raw_col = (main_cel.get("colour") or data.get("season") or "green").lower()
+                    raw_col = (main_cel.get("colour") or data.get("season") or color_key).lower()
+                    color_key = raw_col
                     color_nl = COLOR_NAMES_NL.get(raw_col, color_nl)
                     raw_season = (data.get("season") or "").lower()
                     season_nl = SEASON_NAMES_NL.get(raw_season, season_nl)
@@ -217,23 +240,47 @@ def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str
                     raw_rank = (main_cel.get("rank") or "").lower()
                     rank_nl = RANK_NAMES_NL.get(raw_rank, main_cel.get("rank", rank_nl))
                     if len(cels) > 1:
-                        secondary_note = "Tevens gedachtenis: " + ", ".join(c.get("title", "") for c in cels[1:])
+                        secondary_list = [c.get("title", "") for c in cels[1:] if c.get("title")]
         except Exception:
             pass
 
         if not title:
             if (target.month == 11 and target.day >= 27) or (target.month == 12 and target.day <= 24):
                 title = "Zondag van de Advent" if target.weekday() == 6 else "Feria van de Advent"
+                color_key = "violet"
                 color_nl = "Paars"
                 season_nl = "Advent"
             elif (target.month == 12 and target.day >= 25) or (target.month == 1 and target.day <= 12):
                 title = "Kersttijd"
+                color_key = "white"
                 color_nl = "Wit"
                 season_nl = "Kersttijd"
             else:
                 title = "Zondag door het jaar" if target.weekday() == 6 else "Feria door het jaar"
+                color_key = "green"
                 color_nl = "Groen"
                 season_nl = "Tijd door het jaar"
+
+        # Verzamel alle heiligen/gedachtenissen van het hele jaar (365 dagen) voor events.json
+        if offset < 365:
+            if not title.lower().startswith(("feria", "zondag")):
+                upcoming_saints.append({
+                    "date": date_label,
+                    "mmdd": mmdd,
+                    "name": title,
+                    "rank": rank_nl or "Gedachtenis",
+                    "color": color_key,
+                    "color_nl": color_nl,
+                })
+            for sec_name in secondary_list:
+                upcoming_saints.append({
+                    "date": date_label,
+                    "mmdd": mmdd,
+                    "name": sec_name,
+                    "rank": "Vrije gedachtenis",
+                    "color": color_key,
+                    "color_nl": color_nl,
+                })
 
         desc_lines = [
             f"Liturgische dag: {title}",
@@ -242,10 +289,9 @@ def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str
         ]
         if rank_nl:
             desc_lines.append(f"Rang: {rank_nl}")
-        if secondary_note:
-            desc_lines.append(secondary_note)
+        if secondary_list:
+            desc_lines.append("Tevens gedachtenis: " + ", ".join(secondary_list))
 
-        # Voeg het Latijnse openingsgebed toe als het voor deze dag is opgehaald
         if iso_key in daily_prayers and daily_prayers[iso_key].get("collect_la"):
             desc_lines.append("")
             desc_lines.append("Oratio Collecta (Latijn):")
@@ -263,7 +309,7 @@ def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str
         liturgical_events.append(ev)
 
     save_calendar(liturgical_events, filename)
-    return liturgical_events
+    return liturgical_events, upcoming_saints
 
 
 def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, existing_slots: set):
@@ -416,11 +462,11 @@ def scrape_celebrations():
     for filename, events in church_events.items():
         save_calendar(events, filename)
 
-    # 4. Haal het daggebed op (-3 tot +14 dagen) en genereer de liturgische jaarkalender (365 dagen)
+    # 4. Haal het daggebed op en genereer de liturgische jaarkalender + heiligenoverzicht (365 dagen)
     daily_prayers = fetch_daily_liturgical_prayers(now.date(), days_back=3, days_ahead=14)
-    liturgical_events = generate_liturgical_calendar(now.date(), daily_prayers, "liturgische-kalender.ics")
+    liturgical_events, upcoming_saints = generate_liturgical_calendar(now.date(), daily_prayers, "liturgische-kalender.ics")
 
-    # 5. Schrijf events.json weg voor de live weergave, status-badge en daggebeden op index.html
+    # 5. Schrijf events.json weg voor de live weergave, status-badge, gebeden en heiligen op index.html
     upcoming_all = sorted(
         [e for e in all_events if e.begin.datetime >= now],
         key=lambda e: e.begin
@@ -458,15 +504,16 @@ def scrape_celebrations():
                 "time": format_dutch_dt(e.begin.datetime),
                 "location": e.location.split(",")[0],
             }
-            for e in upcoming_all[:6]
+            for e in upcoming_all[:12]
         ],
         "feeds": feed_summaries,
         "daily_prayers": daily_prayers,
+        "upcoming_saints": upcoming_saints,
     }
 
     with open("events.json", "w", encoding="utf-8") as jf:
         json.dump(status_payload, jf, ensure_ascii=False, indent=2)
-    print("Saved live summary and daily prayers to events.json")
+    print(f"Saved live summary, daily prayers and {len(upcoming_saints)} saints to events.json")
 
 
 if __name__ == "__main__":
