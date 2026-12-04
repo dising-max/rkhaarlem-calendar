@@ -7,6 +7,7 @@ from bs4 import BeautifulSoup
 from ics import Calendar, Event
 
 URL = "https://rkhaarlem.nl/vieringen/"
+KOORSCHOOL_URL = "https://www.koorschoolhaarlem.nl/agenda/"
 CAL_API_BASE = "https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en"
 UNIVERSALIS_MASS_BASE = "https://universalis.com"
 EVANGELIZO_READER_URL = "https://feed.evangelizo.org/v2/reader.php"
@@ -63,7 +64,6 @@ RANK_NAMES_NL = {
     "feria": "Feria",
 }
 
-# Uitgebreide Nederlandse en Romeinse heiligenkalender (inclusief Nederlandse & diocesane heiligen)
 FIXED_FEASTS_NL = {
     "01-01": ("H. Maria Moeder van God", "Wit", "Hoogfeest"),
     "01-02": ("HH. Basilius de Grote en Gregorius van Nazianze, bisschoppen en kerkleraren", "Wit", "Verplichte gedachtenis"),
@@ -300,7 +300,6 @@ CHURCH_FEEDS = {
 
 
 def compute_ordo_rules(target: date, raw_season: str, rank_nl: str, title: str) -> dict:
-    """Berekent vasten/onthouding, quatertemperdagen en Gloria/Credo volgens het Romeins ordo."""
     is_sunday = target.weekday() == 6
     is_friday = target.weekday() == 4
     low_title = title.lower()
@@ -364,8 +363,97 @@ def save_calendar(events: list, filename: str):
     print(f"Saved {len(events)} events to {filename}")
 
 
+def scrape_koorschool_agenda(today: date) -> list:
+    """Haalt de actuele optredens en concerten op van Koorschool Haarlem (koorschoolhaarlem.nl/agenda/)."""
+    events = []
+    try:
+        resp = requests.get(KOORSCHOOL_URL, headers=HEADERS, timeout=15)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
+
+        month_pattern = "|".join(DUTCH_MONTHS.keys())
+        date_regex = re.compile(rf"(\d{{1,2}})\s+({month_pattern})(?:\s+(\d{{4}}))?", re.IGNORECASE)
+
+        seen = set()
+        for link in soup.find_all("a", href=True):
+            href = link["href"]
+            if "/agenda/" not in href or href.rstrip("/") == KOORSCHOOL_URL.rstrip("/"):
+                continue
+
+            container = link.find_parent(["article", "div", "li", "section"]) or link
+            text_lines = [line.strip() for line in container.get_text("\n").splitlines() if line.strip()]
+            full_text = " ".join(text_lines)
+
+            m = date_regex.search(full_text)
+            if not m:
+                continue
+
+            day_num = int(m.group(1))
+            month_num = DUTCH_MONTHS[m.group(2).lower()]
+            year_num = int(m.group(3)) if m.group(3) else (
+                today.year + 1 if (month_num < today.month and today.month >= 11) else today.year
+            )
+
+            try:
+                ev_date = date(year_num, month_num, day_num)
+            except ValueError:
+                continue
+
+            if ev_date < today:
+                continue
+
+            # Zoek de titel en korte beschrijving in het kaartje
+            heading_el = container.find(["h2", "h3", "h4"])
+            title = heading_el.get_text(" ", strip=True) if heading_el else ""
+            if not title:
+                for line in text_lines:
+                    if not date_regex.search(line) and "lees meer" not in line.lower() and len(line) > 3:
+                        title = line
+                        break
+
+            if not title:
+                continue
+
+            dedup_key = f"{ev_date.isoformat()}:{title.lower()}"
+            if dedup_key in seen:
+                continue
+            seen.add(dedup_key)
+
+            summary = ""
+            for p_el in container.find_all("p"):
+                p_txt = p_el.get_text(" ", strip=True)
+                if p_txt and p_txt.lower() != title.lower() and not date_regex.fullmatch(p_txt) and "lees meer" not in p_txt.lower():
+                    summary = p_txt
+                    break
+
+            location = "Kathedrale Basiliek St. Bavo, Haarlem"
+            low_combined = f"{title} {summary}".lower()
+            if "joseph" in low_combined:
+                location = "St. Josephkerk, Haarlem"
+            elif "bavo" in low_combined or "kathedraal" in low_combined or "kerstnacht" in low_combined or "lessons and carols" in low_combined or "jesus college" in low_combined:
+                location = "Kathedrale Basiliek St. Bavo, Leidsevaart 146, Haarlem"
+
+            full_url = href if href.startswith("http") else f"https://www.koorschoolhaarlem.nl{href}"
+            date_label = f"{DUTCH_DAYS_SHORT[ev_date.weekday()]} {ev_date.day} {DUTCH_MONTHS_SHORT[ev_date.month]} {ev_date.year}"
+
+            events.append({
+                "date": date_label,
+                "iso_date": ev_date.isoformat(),
+                "title": title,
+                "summary": summary or "Optreden van de Koorschool Haarlem",
+                "location": location,
+                "url": full_url,
+            })
+
+        events.sort(key=lambda x: x["iso_date"])
+        print(f"Scraped {len(events)} Koorschool Haarlem performances")
+    except Exception as exc:
+        print(f"Warning: could not scrape Koorschool Haarlem agenda: {exc}")
+
+    return events
+
+
 def fetch_daily_liturgical_data(start_date: date, days_back: int = 3, days_ahead: int = 14) -> dict:
-    """Haalt voor elke dag de Nederlandse mislezingen (Evangelizo NL) en Latijnse Collecta op."""
     daily_data = {}
     evangelizo_map = [
         ("first", "FR", "lt"),
@@ -424,7 +512,6 @@ def fetch_daily_liturgical_data(start_date: date, days_back: int = 3, days_ahead
 
 
 def generate_liturgical_calendar(today: date, daily_data: dict, filename: str = "liturgische-kalender.ics"):
-    """Genereert 365 dagen aan liturgische dagen (.ics) én verzamelt het complete heiligenregister voor het hele jaar."""
     liturgical_events = []
     upcoming_saints = []
     seen_saints_keys = set()
@@ -507,7 +594,6 @@ def generate_liturgical_calendar(today: date, daily_data: dict, filename: str = 
                 "collect_title": day_extra.get("title", ""),
             }
 
-        # Voeg alle heiligen/gedachtenissen van het jaar toe (zowel vaste NL-kalender als API-gedachtenissen)
         def add_saint_entry(s_name: str, s_rank: str, s_col_key: str, s_col_nl: str):
             if not s_name or s_name.lower().startswith(("feria", "zondag", "sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday")):
                 return
@@ -579,7 +665,6 @@ def generate_liturgical_calendar(today: date, daily_data: dict, filename: str = 
 
 
 def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, existing_slots: set):
-    """Leest het vaste weekrooster onderaan /vieringen/ (Maandag t/m Zondag) en genereert 12 weken vooruit."""
     lines = [l.strip() for l in soup.get_text("\n").splitlines() if l.strip()]
     weekly_items = []
     current_day = None
@@ -727,6 +812,7 @@ def scrape_celebrations():
 
     daily_data = fetch_daily_liturgical_data(now.date(), days_back=3, days_ahead=14)
     liturgical_events, upcoming_saints, ordo_days = generate_liturgical_calendar(now.date(), daily_data, "liturgische-kalender.ics")
+    koorschool_events = scrape_koorschool_agenda(now.date())
 
     upcoming_all = sorted(
         [e for e in all_events if e.begin.datetime >= now],
@@ -770,11 +856,12 @@ def scrape_celebrations():
         "feeds": feed_summaries,
         "ordo_days": ordo_days,
         "upcoming_saints": upcoming_saints,
+        "koorschool_events": koorschool_events,
     }
 
     with open("events.json", "w", encoding="utf-8") as jf:
         json.dump(status_payload, jf, ensure_ascii=False, indent=2)
-    print(f"Saved live summary, Dutch readings, ordo data and {len(upcoming_saints)} saints to events.json")
+    print(f"Saved live summary, {len(upcoming_saints)} saints and {len(koorschool_events)} Koorschool events to events.json")
 
 
 if __name__ == "__main__":
