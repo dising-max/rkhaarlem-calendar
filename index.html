@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#c8102e">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <title>Liturgische Kalender en Vieringen Agenda – RK Haarlem &amp; BOAZ</title>
+  <title>Vieringen Agenda en Liturgische Kalender – RK Haarlem &amp; BOAZ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Droid+Serif:ital,wght@0,400;0,700;1,400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
@@ -22,6 +22,8 @@
       --border: #e2e2e2;
       --green-soft: #ecfdf5;
       --green-text: #065f46;
+      --purple-soft: #f5f3ff;
+      --purple-text: #5b21b6;
     }
 
     * {
@@ -81,7 +83,7 @@
 
     h1 {
       font-family: 'Droid Serif', Georgia, serif;
-      font-size: clamp(1.6rem, 3.8vw, 2.1rem);
+      font-size: clamp(1.55rem, 3.6vw, 2.05rem);
       font-weight: 700;
       color: var(--text-main);
       margin: 0 0 8px;
@@ -201,7 +203,7 @@
 
     .liturgy-timeline {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(270px, 2.3fr) repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(280px, 2.4fr) repeat(3, minmax(0, 1fr));
       gap: 10px;
       align-items: stretch;
     }
@@ -211,7 +213,7 @@
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 10px 10px;
-      min-height: 165px;
+      min-height: 175px;
       text-align: center;
       cursor: pointer;
       display: flex;
@@ -283,7 +285,7 @@
       border-top: 5px solid #6b21a8;
       border-radius: 9px;
       padding: 14px 18px;
-      min-height: 165px;
+      min-height: 175px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -318,7 +320,7 @@
       align-items: center;
       text-align: center;
       gap: 4px;
-      padding: 4px 0;
+      padding: 2px 0;
     }
 
     .liturgy-color-pill {
@@ -359,14 +361,55 @@
     }
 
     .center-note {
-      font-size: 0.8rem;
+      font-size: 0.79rem;
       color: var(--text-muted);
       line-height: 1.4;
       max-width: 95%;
     }
 
-    .center-secondary {
+    .ordo-pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .ordo-pill {
+      font-size: 0.73rem;
+      font-weight: 500;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--bg-page);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    .ordo-pill.fasting {
+      background: var(--purple-soft);
+      color: var(--purple-text);
+      border-color: #ddd6fe;
+    }
+
+    .center-readings {
       font-size: 0.78rem;
+      color: var(--text-main);
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      padding: 4px 11px;
+      border-radius: 6px;
+      line-height: 1.4;
+    }
+
+    .center-readings a {
+      color: var(--diocese-red);
+      font-weight: 500;
+      text-decoration: none;
+      margin-left: 4px;
+    }
+
+    .center-secondary {
+      font-size: 0.77rem;
       color: var(--diocese-red);
       background: var(--diocese-red-soft);
       padding: 3px 10px;
@@ -394,7 +437,7 @@
       color: #ffffff;
     }
 
-    /* Uitklapbaar gebedsblok (NL & Latijn) */
+    /* Uitklapbaar gebedsblok (NL, Latijn & Rozenkrans/Getijden) */
     .prayer-drawer {
       margin-top: 12px;
       background: #fcfbfa;
@@ -411,7 +454,7 @@
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       padding-bottom: 10px;
       border-bottom: 1px solid var(--border);
     }
@@ -423,6 +466,7 @@
       border-radius: 6px;
       padding: 2px;
       gap: 2px;
+      flex-wrap: wrap;
     }
 
     .lang-tab {
@@ -477,6 +521,33 @@
       letter-spacing: 0.06em;
       color: var(--diocese-red);
       margin-bottom: 4px;
+      display: block;
+    }
+
+    .rosary-list {
+      margin: 6px 0 0;
+      padding-left: 18px;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .hours-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .hour-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 0.82rem;
+    }
+
+    .hour-card strong {
+      color: var(--diocese-red);
       display: block;
     }
 
@@ -615,7 +686,7 @@
       display: flex;
       flex-direction: column;
       gap: 8px;
-      max-height: 360px;
+      max-height: 410px;
       overflow-y: auto;
     }
 
@@ -1023,7 +1094,7 @@
       .day-side-card {
         min-height: 120px;
       }
-      .prayer-dual-grid {
+      .prayer-dual-grid, .hours-grid {
         grid-template-columns: 1fr;
       }
       .card {
@@ -1046,7 +1117,7 @@
     <div class="header-inner">
       <img class="diocese-crest" src="Bisdom_logo.png" alt="Wapen Bisdom Haarlem-Amsterdam">
       <div class="diocese-label">Bisdom Haarlem-Amsterdam &bull; Parochieverband Haarlem &amp; BOAZ</div>
-      <h1>Vieringen Agenda</h1>
+      <h1>Vieringen Agenda en Liturgische Kalender</h1>
       <p class="subtitle">
         Zet alle H. Missen, hoogfeesten en het Angelusgebed van uw parochiekerk in uw digitale agenda — inclusief straatadres voor directe navigatie. Bron: <a href="https://rkhaarlem.nl/vieringen/" target="_blank" rel="noopener">rkhaarlem.nl</a>.
       </p>
@@ -1070,16 +1141,17 @@
 
       <div class="liturgy-timeline" id="liturgy-timeline"></div>
 
-      <!-- Uitklapbaar tweetalig gebedsblok (Nederlands & Latijn) -->
+      <!-- Uitklapbaar tweetalig gebedsblok + Rozenkrans & Getijden -->
       <div class="prayer-drawer" id="prayer-drawer">
         <div class="prayer-drawer-top">
           <div class="lang-tabs" role="tablist">
             <button type="button" class="lang-tab active" data-lang="dual" onclick="setPrayerLang('dual')">NL &amp; Latijn</button>
             <button type="button" class="lang-tab" data-lang="nl" onclick="setPrayerLang('nl')">Nederlands</button>
             <button type="button" class="lang-tab" data-lang="la" onclick="setPrayerLang('la')">Latijn</button>
+            <button type="button" class="lang-tab" data-lang="rosary" onclick="setPrayerLang('rosary')">Rozenkrans &amp; Getijden</button>
           </div>
           <div style="display:flex; gap:8px; align-items:center;">
-            <button type="button" class="mini-btn" onclick="copyActivePrayer(this)">Kopieer gebed</button>
+            <button type="button" class="mini-btn" onclick="copyActivePrayer(this)">Kopieer tekst</button>
             <button type="button" class="close-banner-btn" onclick="togglePrayerDrawer(false)">Sluiten</button>
           </div>
         </div>
@@ -1240,13 +1312,126 @@
       "feria": "Feria"
     };
 
+    const ROSARY_MYSTERIES = {
+      joyful: {
+        name: "De Blijde Geheimen (maandag & zaterdag)",
+        mysteries: [
+          "1. De engel Gabriël brengt de blijde boodschap aan Maria (Lc. 1, 26-38)",
+          "2. Maria bezoekt haar nicht Elisabeth (Lc. 1, 39-56)",
+          "3. Jezus wordt geboren in een stal te Betlehem (Lc. 2, 1-20)",
+          "4. Jezus wordt in de tempel opgedragen (Lc. 2, 22-40)",
+          "5. Jezus wordt in de tempel teruggevonden (Lc. 2, 41-52)"
+        ]
+      },
+      sorrowful: {
+        name: "De Droevige Geheimen (dinsdag & vrijdag)",
+        mysteries: [
+          "1. Jezus bidt in doodsangst in de hof van Olijven (Mt. 26, 36-46)",
+          "2. Jezus wordt gegeseld (Joh. 19, 1)",
+          "3. Jezus wordt met doornen gekroond (Mt. 27, 27-31)",
+          "4. Jezus draagt het kruis naar de berg Calvarië (Joh. 19, 17)",
+          "5. Jezus sterft aan het kruis (Lc. 23, 33-46)"
+        ]
+      },
+      glorious: {
+        name: "De Glorievolle Geheimen (woensdag & zondag)",
+        mysteries: [
+          "1. Jezus verrijst uit de doden (Mc. 16, 1-8)",
+          "2. Jezus stijgt op ten hemel (Hand. 1, 6-11)",
+          "3. De Heilige Geest daalt neer over de apostelen (Hand. 2, 1-13)",
+          "4. Maria wordt met ziel en lichaam in de hemel opgenomen (Openb. 12, 1)",
+          "5. Maria wordt in de hemel gekroond tot Koningin van hemel en aarde (Openb. 12, 1)"
+        ]
+      },
+      luminous: {
+        name: "De Geheimen van het Licht (donderdag)",
+        mysteries: [
+          "1. De doop van Jezus in de Jordaan (Mt. 3, 13-17)",
+          "2. De openbaring van Jezus op de bruiloft te Kana (Joh. 2, 1-12)",
+          "3. Jezus verkondigt het Rijk Gods en roept op tot bekering (Mc. 1, 14-15)",
+          "4. De gedaanteverandering van Jezus op de berg Tabor (Lc. 9, 28-36)",
+          "5. Jezus stelt de Eucharistie in tijdens het Laatste Avondmaal (Mt. 26, 26-29)"
+        ]
+      }
+    };
+
     const FIXED_FEASTS_NL = {
+      "01-01": {
+        date: "1 jan",
+        title: "H. Maria Moeder van God",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Octaafdag van Kerstmis en Wereldgebedsdag voor de Vrede."
+      },
+      "01-06": {
+        date: "6 jan",
+        title: "Openbaring des Heren – Driekoningen",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Feest van de verschijning van Christus aan de wijzen uit het Oosten."
+      },
+      "02-05": {
+        date: "5 feb",
+        title: "H. Agatha, maagd en martelares",
+        color: "red",
+        rank: "Verplichte gedachtenis",
+        note: "Patrones van de St. Agathakerk in Zandvoort en martelares uit Sicilië (3e eeuw)."
+      },
+      "03-19": {
+        date: "19 mrt",
+        title: "H. Jozef, bruidegom van de H. Maagd Maria",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Patroon van de Universele Kerk en van de St. Josephkerk in Haarlem."
+      },
+      "03-25": {
+        date: "25 mrt",
+        title: "Aankondiging van de Heer (Maria Boodschap)",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Gedachtenis van de boodschap van de engel Gabriël aan Maria te Nazaret."
+      },
+      "04-29": {
+        date: "29 apr",
+        title: "H. Catharina van Siena, maagd en kerklerares",
+        color: "white",
+        rank: "Feest",
+        note: "Medepatrones van Europa, mystica en kerklerares uit Italië (14e eeuw)."
+      },
+      "05-14": {
+        date: "14 mei",
+        title: "H. Matthias, apostel",
+        color: "red",
+        rank: "Feest",
+        note: "Door het lot gekozen om de plaats van Judas in het college van de twaalf apostelen in te nemen."
+      },
       "06-05": {
         date: "5 jun",
         title: "H. Bonifatius, bisschop en martelaar",
         color: "red",
         rank: "Feest",
         note: "Apostel van de Germanen, bij Dokkum gestorven als martelaar in 754."
+      },
+      "06-13": {
+        date: "13 jun",
+        title: "H. Antonius van Padua, priester en kerkleraar",
+        color: "white",
+        rank: "Verplichte gedachtenis",
+        note: "Patroon van de H. Antoniuskerken in Haarlem en Aerdenhout; franciscaan en volksprediker."
+      },
+      "06-24": {
+        date: "24 jun",
+        title: "Geboorte van de H. Johannes de Doper",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Voorloper van de Heer die Jezus doopte in de Jordaan."
+      },
+      "06-29": {
+        date: "29 jun",
+        title: "HH. Petrus en Paulus, apostelen",
+        color: "red",
+        rank: "Hoogfeest",
+        note: "Hoogfeest van de twee voornaamste apostelen en grondleggers van de Kerk van Rome."
       },
       "07-09": {
         date: "9 jul",
@@ -1255,6 +1440,27 @@
         rank: "Feest",
         note: "Negentien priesters en religieuzen die in 1572 stierven voor hun trouw aan het katholiek geloof en de paus."
       },
+      "07-22": {
+        date: "22 jul",
+        title: "H. Maria Magdalena",
+        color: "white",
+        rank: "Feest",
+        note: "Eerste getuige van de verrijzenis van Christus bij het lege graf."
+      },
+      "08-15": {
+        date: "15 aug",
+        title: "Maria Tenhemelopneming",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Hoogfeest van de opneming van de Maagd Maria met ziel en lichaam in de hemelse heerlijkheid."
+      },
+      "09-29": {
+        date: "29 sep",
+        title: "HH. Michaël, Gabriël en Rafaël, aartsengelen",
+        color: "white",
+        rank: "Feest",
+        note: "Feest van de drie in de Heilige Schrift bij naam genoemde aartsengelen."
+      },
       "10-01": {
         date: "1 okt",
         title: "H. Bavo, patroon van het bisdom",
@@ -1262,12 +1468,40 @@
         rank: "Hoogfeest",
         note: "Patroonheilige van het Bisdom Haarlem-Amsterdam en van de kathedrale basiliek."
       },
+      "10-04": {
+        date: "4 okt",
+        title: "H. Franciscus van Assisi, kloosterstichter",
+        color: "white",
+        rank: "Verplichte gedachtenis",
+        note: "Stichter van de minderbroeders (franciscanen), bekend om zijn eenvoud en liefde voor de schepping."
+      },
+      "11-01": {
+        date: "1 nov",
+        title: "Allerheiligen",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Feest van alle bekende en onbekende heiligen in de hemel."
+      },
       "11-07": {
         date: "7 nov",
         title: "H. Willibrord, bisschop",
         color: "white",
         rank: "Feest",
         note: "Geloofsverkondiger van onze streken en eerste bisschop van Utrecht."
+      },
+      "11-11": {
+        date: "11 nov",
+        title: "H. Martinus (Sint-Maarten), bisschop",
+        color: "white",
+        rank: "Verplichte gedachtenis",
+        note: "Bisschop van Tours, beroemd om het delen van zijn mantel met een bedelaar."
+      },
+      "11-17": {
+        date: "17 nov",
+        title: "H. Elisabeth van Hongarije, kloosterlinge",
+        color: "white",
+        rank: "Verplichte gedachtenis",
+        note: "Vorstin die haar leven wijdde aan de zorg voor zieken en armen."
       },
       "11-30": {
         date: "30 nov",
@@ -1352,30 +1586,22 @@
         color: "red",
         rank: "Feest",
         note: "Gedachtenis van de jonge kinderen van Betlehem die door koning Herodes werden gedood."
-      },
-      "01-01": {
-        date: "1 jan",
-        title: "H. Maria Moeder van God",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Octaafdag van Kerstmis en Wereldgebedsdag voor de Vrede."
-      },
-      "01-06": {
-        date: "6 jan",
-        title: "Openbaring des Heren – Driekoningen",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Feest van de verschijning van Christus aan de wijzen uit het Oosten."
       }
     };
 
     let timelineDays = [];
     let selectedSideIndex = null;
     let prayersConfig = null;
-    let liveDailyPrayers = {};
+    let liveOrdoDays = {};
     let allSaintsRegistry = [];
     let currentPrayerLang = "dual";
     let prayerDrawerOpen = false;
+
+    function formatIsoDate(d) {
+      return d.getFullYear() + "-" +
+        String(d.getMonth() + 1).padStart(2, "0") + "-" +
+        String(d.getDate()).padStart(2, "0");
+    }
 
     function formatLongDate(d) {
       const s = d.toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -1389,6 +1615,38 @@
       if (offset === -1) return "Gisteren (" + d.getDate() + " " + mon + ")";
       if (offset === 1) return "Morgen (" + d.getDate() + " " + mon + ")";
       return capWd + " " + d.getDate() + " " + mon;
+    }
+
+    function getRosaryForDate(d) {
+      const wd = d.getDay(); // 0=zo, 1=ma, 2=di, 3=wo, 4=do, 5=vr, 6=za
+      if (wd === 1 || wd === 6) return ROSARY_MYSTERIES.joyful;
+      if (wd === 2 || wd === 5) return ROSARY_MYSTERIES.sorrowful;
+      if (wd === 4) return ROSARY_MYSTERIES.luminous;
+      return ROSARY_MYSTERIES.glorious;
+    }
+
+    function computeLocalOrdo(d, seasonKey, rankStr, titleStr) {
+      const isSunday = d.getDay() === 0;
+      const isFriday = d.getDay() === 5;
+      const lowTitle = (titleStr || "").toLowerCase();
+      const lowRank = (rankStr || "").toLowerCase();
+
+      let fasting = "";
+      if (lowTitle.includes("aswoensdag") || lowTitle.includes("goede vrijdag")) {
+        fasting = "Strenge vasten- en onthoudingsdag";
+      } else if (isFriday && !lowRank.includes("hoogfeest")) {
+        fasting = "Wekelijkse onthoudingsdag (vrijdag)";
+      }
+
+      const isSolemnity = lowRank.includes("hoogfeest");
+      const isFeast = lowRank === "feest";
+      const isPenitentialSunday = isSunday && (seasonKey === "advent" || seasonKey === "lent");
+
+      return {
+        fasting: fasting,
+        gloria: isSolemnity || isFeast || (isSunday && !isPenitentialSunday),
+        credo: isSolemnity || isSunday
+      };
     }
 
     function computeFallbackForDate(d) {
@@ -1469,22 +1727,18 @@
       const todayItem = timelineDays[3];
       if (!todayItem) return null;
 
-      const y = todayItem.dateObj.getFullYear();
-      const m = String(todayItem.dateObj.getMonth() + 1).padStart(2, "0");
-      const d = String(todayItem.dateObj.getDate()).padStart(2, "0");
-      const isoKey = y + "-" + m + "-" + d;
-
+      const isoKey = formatIsoDate(todayItem.dateObj);
+      const liveOrdo = liveOrdoDays[isoKey] || {};
       const fallbackSeason = (prayersConfig && prayersConfig.seasons && prayersConfig.seasons[todayItem.seasonKey]) || {};
       const fallbackFeast = (prayersConfig && prayersConfig.feasts && prayersConfig.feasts[todayItem.mmdd]) || null;
 
-      if (liveDailyPrayers[isoKey] && liveDailyPrayers[isoKey].collect_la) {
-        const dp = liveDailyPrayers[isoKey];
+      if (liveOrdo.collect_la) {
         const nlSource = fallbackFeast || fallbackSeason;
         return {
           title_nl: nlSource.title_nl || "Gebed van de dag (" + todayItem.title + ")",
-          text_nl: nlSource.text_nl || "Zie het officiële Latijnse openingsgebed hiernaast of volg de dagelijkse getijden via getijden.kdoc.nl.",
-          title_la: "Oratio Collecta – " + (dp.title || todayItem.title),
-          text_la: dp.collect_la
+          text_nl: nlSource.text_nl || "Heer, open ons hart voor uw woord en begeleid ons op deze dag door Christus onze Heer. Amen.",
+          title_la: "Oratio Collecta – " + (liveOrdo.collect_title || todayItem.title),
+          text_la: liveOrdo.collect_la
         };
       }
 
@@ -1501,6 +1755,36 @@
 
     function renderPrayerDrawer() {
       const contentEl = document.getElementById("prayer-content");
+      const todayItem = timelineDays[3];
+      if (!todayItem) return;
+
+      if (currentPrayerLang === "rosary") {
+        const rosary = getRosaryForDate(todayItem.dateObj);
+        const mysteriesHtml = rosary.mysteries.map(function(m) {
+          return "<li>" + m + "</li>";
+        }).join("");
+
+        contentEl.innerHTML =
+          '<div class="prayer-dual-grid">' +
+            '<div>' +
+              '<span class="prayer-col-label">Rozenkransgebed van vandaag</span>' +
+              '<h3 class="prayer-heading">' + rosary.name + '</h3>' +
+              '<ol class="rosary-list">' + mysteriesHtml + '</ol>' +
+            '</div>' +
+            '<div>' +
+              '<span class="prayer-col-label">Getijdengebed van het uur (Liturgia Horarum)</span>' +
+              '<h3 class="prayer-heading">Dagindeling van het kerkelijk gebed</h3>' +
+              '<div class="hours-grid">' +
+                '<div class="hour-card"><strong>Lauden (Ochtendgebed)</strong>Lofzang bij het aanbreken van de dag met het Benedictus.</div>' +
+                '<div class="hour-card"><strong>Middaggebed (Terts / Sext / Noon)</strong>Korte bezinning met psalmen tijdens de werkdag.</div>' +
+                '<div class="hour-card"><strong>Vespers (Avondgebed)</strong>Dankgebed aan het einde van de dag met het Magnificat.</div>' +
+                '<div class="hour-card"><strong>Completen (Dagsluiting)</strong>Gebed voor het slapengaan met het Nunc Dimittis.</div>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        return;
+      }
+
       const entry = getTodayPrayerEntry();
       if (!entry) return;
 
@@ -1547,6 +1831,11 @@
     }
 
     function copyActivePrayer(btn) {
+      if (currentPrayerLang === "rosary" && timelineDays[3]) {
+        const rosary = getRosaryForDate(timelineDays[3].dateObj);
+        copyLink(rosary.name + "\n" + rosary.mysteries.join("\n"), btn);
+        return;
+      }
       const entry = getTodayPrayerEntry();
       if (!entry) return;
       const text = entry.title_nl + "\n" + entry.text_nl + "\n\n" + entry.title_la + "\n" + entry.text_la;
@@ -1592,7 +1881,7 @@
     function filterSaintsList(query) {
       const q = (query || "").trim().toLowerCase();
       if (!q) {
-        renderSaintsList(allSaintsRegistry.slice(0, 12));
+        renderSaintsList(allSaintsRegistry);
         return;
       }
       const filtered = allSaintsRegistry.filter(function(s) {
@@ -1610,13 +1899,41 @@
 
       container.innerHTML = timelineDays.map(function(item, idx) {
         const cInfo = COLOR_MAP[item.color] || COLOR_MAP.green;
+        const isoKey = formatIsoDate(item.dateObj);
+        const liveOrdo = liveOrdoDays[isoKey] || {};
+        const localOrdo = computeLocalOrdo(item.dateObj, item.seasonKey, item.rank, item.title);
+
+        const fastingText = liveOrdo.fasting || localOrdo.fasting;
+        const hasGloria = typeof liveOrdo.gloria === "boolean" ? liveOrdo.gloria : localOrdo.gloria;
+        const hasCredo = typeof liveOrdo.credo === "boolean" ? liveOrdo.credo : localOrdo.credo;
 
         if (idx === 3) {
           const topBorder = item.color === "white" ? "#b8924a" : cInfo.hex;
           const noteHtml = item.note ? '<div class="center-note">' + item.note + '</div>' : '';
           const secHtml = item.secondary
-            ? '<div class="center-secondary">Tevens gedachtenis: ' + item.secondary + '</div>'
+            ? '<div class="center-secondary">Commemoratio: ' + item.secondary + '</div>'
             : '';
+
+          let pillsHtml = '<div class="ordo-pills-row">';
+          pillsHtml += '<span class="ordo-pill">Gloria: ' + (hasGloria ? 'Ja' : 'Nee') + '</span>';
+          pillsHtml += '<span class="ordo-pill">Credo: ' + (hasCredo ? 'Ja' : 'Nee') + '</span>';
+          if (fastingText) {
+            pillsHtml += '<span class="ordo-pill fasting">' + fastingText + '</span>';
+          }
+          pillsHtml += '</div>';
+
+          let readingsHtml = '';
+          const rds = liveOrdo.readings || {};
+          const parts = [];
+          if (rds.first) parts.push("1e: " + rds.first);
+          if (rds.psalm) parts.push("Ps: " + rds.psalm);
+          if (rds.second) parts.push("2e: " + rds.second);
+          if (rds.gospel) parts.push("Ev: " + rds.gospel);
+          if (parts.length > 0) {
+            const bibleQuery = encodeURIComponent(rds.gospel || rds.first);
+            readingsHtml = '<div class="center-readings"><strong>Lezingen:</strong> ' + parts.join(" &bull; ") +
+              ' <a href="https://www.debijbel.nl/bijbel/NBV21/' + bibleQuery + '" target="_blank" rel="noopener">Lees &rarr;</a></div>';
+          }
 
           return '<div class="day-center-card" style="border-top-color:' + topBorder + ';">' +
             '<div class="center-top">' +
@@ -1631,8 +1948,10 @@
               '<div class="center-season">' + item.season + '</div>' +
               noteHtml +
             '</div>' +
+            pillsHtml +
+            readingsHtml +
             secHtml +
-            '<button type="button" class="prayer-toggle-btn" onclick="togglePrayerDrawer()">Gebed van de dag (NL / Latijn)</button>' +
+            '<button type="button" class="prayer-toggle-btn" onclick="togglePrayerDrawer()">Gebed, Rozenkrans &amp; Getijden</button>' +
           '</div>';
         }
 
@@ -1655,10 +1974,15 @@
       if (selectedSideIndex !== null && timelineDays[selectedSideIndex]) {
         const sel = timelineDays[selectedSideIndex];
         const sColor = COLOR_MAP[sel.color] || COLOR_MAP.green;
+        const selIso = formatIsoDate(sel.dateObj);
+        const selOrdo = liveOrdoDays[selIso] || computeLocalOrdo(sel.dateObj, sel.seasonKey, sel.rank, sel.title);
+        const rds = selOrdo.readings || {};
+        const rdText = rds.gospel ? " • Evangelie: " + rds.gospel : "";
+        const fastNote = selOrdo.fasting ? " • " + selOrdo.fasting : "";
         const extraNote = sel.note ? " — " + sel.note : "";
         bannerText.innerHTML =
           "<strong>" + sel.longDate + ":</strong> " + sel.title +
-          " (" + sel.season + ", kleur: " + sColor.label + ")" + extraNote;
+          " (" + sel.season + ", kleur: " + sColor.label + fastNote + rdText + ")" + extraNote;
         banner.style.display = "flex";
       } else {
         banner.style.display = "none";
@@ -1787,7 +2111,7 @@
       },
       {
         name: "Liturgische Jaarkalender (365 dagen)",
-        address: "Alle hoogfeesten, gedachtenissen, kerkelijke tijden & liturgische kleuren",
+        address: "Alle hoogfeesten, gedachtenissen, mislezingen, vastendagen & liturgische kleuren",
         file: "liturgische-kalender.ics",
         liturgyFeed: true
       }
@@ -1937,7 +2261,7 @@
     }
 
     allSaintsRegistry = buildDefaultSaintsList();
-    renderSaintsList(allSaintsRegistry.slice(0, 12));
+    renderSaintsList(allSaintsRegistry);
 
     try {
       loadLiturgicalTimeline();
@@ -1967,8 +2291,9 @@
           document.getElementById("footer-sync").textContent = "Laatste synchronisatie met rkhaarlem.nl: " + data.updated_at;
         }
 
-        if (data.daily_prayers) {
-          liveDailyPrayers = data.daily_prayers;
+        if (data.ordo_days) {
+          liveOrdoDays = data.ordo_days;
+          renderTimeline();
           if (prayerDrawerOpen) renderPrayerDrawer();
         }
 
