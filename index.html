@@ -137,7 +137,7 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 18px 22px 20px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
     }
 
@@ -814,6 +814,161 @@
       color: var(--diocese-red);
     }
 
+    /* VOLLE BREEDTE RAIL: De komende dagen (tussen jaarcirkel en onderste 2 blokken) */
+    .upcoming-days-rail {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px 18px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+
+    .rail-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .rail-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--diocese-red);
+    }
+
+    .rail-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .rail-arrow-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .rail-arrow-btn:hover {
+      border-color: var(--diocese-red);
+      color: var(--diocese-red);
+      background: var(--diocese-red-soft);
+    }
+
+    .rail-month-btn {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-main);
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .rail-month-btn:hover, .rail-month-btn.active {
+      border-color: var(--diocese-red);
+      color: var(--diocese-red);
+      background: var(--diocese-red-soft);
+    }
+
+    .rail-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .rail-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 5px solid #15803d;
+      border-radius: 8px;
+      padding: 11px 11px 10px;
+      min-height: 152px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: inherit;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease;
+    }
+
+    .rail-card:hover {
+      border-color: var(--diocese-red);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+      transform: translateY(-1px);
+    }
+
+    .rail-card.active-day {
+      border-color: var(--diocese-red);
+      background: var(--diocese-red-soft);
+      box-shadow: 0 2px 8px rgba(200, 16, 46, 0.12);
+    }
+
+    .rail-card-date {
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+    }
+
+    .rail-day-num {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--text-main);
+    }
+
+    .rail-card.sunday-red .rail-day-num {
+      color: var(--diocese-red);
+    }
+
+    .rail-weekday {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .rail-card-title {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 0.85rem;
+      line-height: 1.32;
+      color: var(--text-main);
+      font-weight: 400;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .rail-card-rank {
+      font-size: 0.73rem;
+      color: var(--text-muted);
+      line-height: 1.25;
+    }
+
+    /* 2-KOLOMS HOOFDINHOUD ONDER DE RAIL */
     .content-grid {
       display: grid;
       grid-template-columns: 350px 1fr;
@@ -1430,6 +1585,9 @@
       .saint-art-frame {
         height: 230px;
       }
+      .rail-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
       .content-grid {
         grid-template-columns: 1fr;
       }
@@ -1445,6 +1603,12 @@
       .page-wrap {
         margin: 16px auto 36px;
         padding: 0 14px;
+      }
+      .rail-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .rail-card {
+        min-height: 128px;
       }
       .prayer-dual-grid, .hours-grid {
         grid-template-columns: 1fr;
@@ -1481,7 +1645,7 @@
   </header>
 
   <div class="page-wrap">
-    <!-- VOLLE BREEDTE: Liturgische Jaarcirkel & Dagelijks Ordo -->
+    <!-- BOVENSTE BLOK: Liturgische Jaarcirkel & Dagelijks Ordo -->
     <section class="liturgy-full-section" aria-label="Liturgisch jaar en dagelijks Ordo">
       <div class="liturgy-bar-header">
         <span class="liturgy-bar-title">Liturgisch Jaar &bull; Romeinse kalender (Bisdom Haarlem-Amsterdam)</span>
@@ -1591,7 +1755,20 @@
       </div>
     </section>
 
-    <!-- 2-KOLOMS HOOFDINHOUD -->
+    <!-- TUSSENBLOK OVER VOLLE BREEDTE: De komende dagen (7-daagse of 28-daagse rail) -->
+    <section class="upcoming-days-rail" aria-label="De komende dagen in het kerkelijk jaar">
+      <div class="rail-header">
+        <span class="rail-title" id="rail-heading-label">De komende dagen</span>
+        <div class="rail-controls">
+          <button type="button" class="rail-arrow-btn" onclick="shiftRailWindow(-7)" aria-label="Vorige 7 dagen" title="Vorige 7 dagen">&lsaquo;</button>
+          <button type="button" class="rail-arrow-btn" onclick="shiftRailWindow(7)" aria-label="Volgende 7 dagen" title="Volgende 7 dagen">&rsaquo;</button>
+          <button type="button" class="rail-month-btn" id="rail-month-toggle" onclick="toggleRailMonthView()">Hele maand</button>
+        </div>
+      </div>
+      <div class="rail-grid" id="upcoming-days-grid"></div>
+    </section>
+
+    <!-- 2-KOLOMS HOOFDINHOUD ONDER DE RAIL -->
     <main class="content-grid">
       <div class="left-column">
         <section class="saints-box" aria-label="Heiligenoverzicht">
@@ -1803,12 +1980,12 @@
     }
 
     const COLOR_MAP = {
-      violet: { label: "Paars", hex: "#6b21a8", desc: "Kleur van bezinning en voorbereiding (Advent en Veertigdagentijd)" },
-      purple: { label: "Paars", hex: "#6b21a8", desc: "Kleur van bezinning en voorbereiding (Advent en Veertigdagentijd)" },
-      white:  { label: "Wit",   hex: "#f8fafc", desc: "Kleur van vreugde en feest (Kerstmis, Pasen en hoogfeesten)" },
-      green:  { label: "Groen", hex: "#15803d", desc: "Kleur van hoop en groei (Tijd door het jaar)" },
-      red:    { label: "Rood",  hex: "#c8102e", desc: "Kleur van de Heilige Geest, het lijden van Christus en martelaren" },
-      rose:   { label: "Roze",  hex: "#db2777", desc: "Kleur van getemperde vreugde op zondag Gaudete en Laetare" }
+      violet: { label: "Paars", hex: "#6b21a8", barHex: "#8264a8", desc: "Kleur van bezinning en voorbereiding (Advent en Veertigdagentijd)" },
+      purple: { label: "Paars", hex: "#6b21a8", barHex: "#8264a8", desc: "Kleur van bezinning en voorbereiding (Advent en Veertigdagentijd)" },
+      white:  { label: "Wit",   hex: "#f8fafc", barHex: "#d6cbb5", desc: "Kleur van vreugde en feest (Kerstmis, Pasen en hoogfeesten)" },
+      green:  { label: "Groen", hex: "#15803d", barHex: "#4d8b63", desc: "Kleur van hoop en groei (Tijd door het jaar)" },
+      red:    { label: "Rood",  hex: "#c8102e", barHex: "#d9535f", desc: "Kleur van de Heilige Geest, het lijden van Christus en martelaren" },
+      rose:   { label: "Roze",  hex: "#db2777", barHex: "#d977a6", desc: "Kleur van getemperde vreugde op zondag Gaudete en Laetare" }
     };
 
     const SEASON_MAP = {
@@ -1870,7 +2047,6 @@
       }
     };
 
-    // Uitgebreide katholieke heiligen- en naamdagenkalender (alle 12 maanden, incl. Nederlandse & diocesane heiligen)
     const FIXED_FEASTS_NL = {
       "01-01": { date: "1 jan", title: "H. Maria Moeder van God", wiki: "Theotokos", color: "white", rank: "Hoogfeest", note: "Octaafdag van Kerstmis en Wereldgebedsdag voor de Vrede." },
       "01-02": { date: "2 jan", title: "HH. Basilius de Grote en Gregorius van Nazianze", wiki: "Basil_of_Caesarea", color: "white", rank: "Verplichte gedachtenis", note: "Kerkvaders en bisschoppen uit Cappadocië (4e eeuw)." },
@@ -2051,6 +2227,8 @@
     const todayDate = new Date();
     todayDate.setHours(0, 0, 0, 0);
     let selectedDate = new Date(todayDate);
+    let railStartDate = new Date(todayDate);
+    let railMonthExpanded = false;
     let dayCache = {};
     let artCache = {};
     let prayersConfig = null;
@@ -2370,12 +2548,86 @@
           if (formatIsoDate(selectedDate) === iso) {
             renderSelectedDayView();
           }
+          renderUpcomingDaysRail();
         })
         .catch(function() {});
     }
 
+    /* Render de 7-daagse of 28-daagse horizontale rail tussen cirkel en onderste blokken */
+    function renderUpcomingDaysRail() {
+      const grid = document.getElementById("upcoming-days-grid");
+      const label = document.getElementById("rail-heading-label");
+      const monthBtn = document.getElementById("rail-month-toggle");
+      if (!grid) return;
+
+      const count = railMonthExpanded ? 28 : 7;
+      if (monthBtn) {
+        monthBtn.textContent = railMonthExpanded ? "7 dagen tonen" : "Hele maand";
+        monthBtn.classList.toggle("active", railMonthExpanded);
+      }
+
+      const monthTitle = railStartDate.toLocaleDateString("nl-NL", { month: "long", year: "numeric" });
+      if (label) {
+        label.textContent = railMonthExpanded
+          ? "Komende 4 weken (" + monthTitle + ")"
+          : "De komende dagen (" + monthTitle + ")";
+      }
+
+      const selectedIso = formatIsoDate(selectedDate);
+      let cardsHtml = "";
+
+      for (let i = 0; i < count; i++) {
+        const d = new Date(railStartDate);
+        d.setDate(railStartDate.getDate() + i);
+        const iso = formatIsoDate(d);
+        const info = getDayData(d);
+        fetchDayFromApi(d);
+
+        const cInfo = COLOR_MAP[info.color] || COLOR_MAP.green;
+        const isSundayOrSolemnity = d.getDay() === 0 || (info.rank || "").toLowerCase().includes("hoogfeest");
+        const isSelected = iso === selectedIso;
+        const shortWd = d.toLocaleDateString("nl-NL", { weekday: "short" }).replace(".", "").toUpperCase();
+
+        const classes = ["rail-card"];
+        if (isSundayOrSolemnity) classes.push("sunday-red");
+        if (isSelected) classes.push("active-day");
+
+        cardsHtml += '<button type="button" class="' + classes.join(" ") + '" style="border-top-color:' + cInfo.barHex + ';" onclick="selectDateFromRail(\'' + iso + '\')">' +
+          '<div>' +
+            '<div class="rail-card-date">' +
+              '<span class="rail-day-num">' + d.getDate() + '</span>' +
+              '<span class="rail-weekday">' + shortWd + '</span>' +
+            '</div>' +
+            '<div class="rail-card-title" style="margin-top:6px;">' + info.title + '</div>' +
+          '</div>' +
+          '<div class="rail-card-rank">' + (info.rank || "Feria") + '</div>' +
+        '</button>';
+      }
+
+      grid.innerHTML = cardsHtml;
+    }
+
+    function selectDateFromRail(isoStr) {
+      const parts = isoStr.split("-");
+      selectedDate = new Date(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+      fetchDayFromApi(selectedDate);
+      renderSelectedDayView();
+    }
+
+    function shiftRailWindow(deltaDays) {
+      railStartDate = new Date(railStartDate);
+      railStartDate.setDate(railStartDate.getDate() + deltaDays);
+      renderUpcomingDaysRail();
+    }
+
+    function toggleRailMonthView() {
+      railMonthExpanded = !railMonthExpanded;
+      renderUpcomingDaysRail();
+    }
+
     function renderSelectedDayView() {
       renderLiturgicalWheel();
+      renderUpcomingDaysRail();
 
       const iso = formatIsoDate(selectedDate);
       const info = getDayData(selectedDate);
@@ -2459,18 +2711,21 @@
     function stepSelectedDate(deltaDays) {
       selectedDate = new Date(selectedDate);
       selectedDate.setDate(selectedDate.getDate() + deltaDays);
+      railStartDate = new Date(selectedDate);
       fetchDayFromApi(selectedDate);
       renderSelectedDayView();
     }
 
     function jumpToSeason(monthIdx, dayNum) {
       selectedDate = new Date(todayDate.getFullYear(), monthIdx, dayNum);
+      railStartDate = new Date(selectedDate);
       fetchDayFromApi(selectedDate);
       renderSelectedDayView();
     }
 
     function resetToToday() {
       selectedDate = new Date(todayDate);
+      railStartDate = new Date(todayDate);
       renderSelectedDayView();
     }
 
