@@ -18,7 +18,7 @@
       --bg-page: #f7f7f7;
       --card-bg: #ffffff;
       --text-main: #222222;
-      --text-muted: #5f6368;
+      --text-muted: #525860;
       --border: #e2e2e2;
       --green-soft: #ecfdf5;
       --green-text: #065f46;
@@ -33,6 +33,7 @@
 
     html {
       -webkit-text-size-adjust: 100%;
+      font-size: 16px;
     }
 
     body {
@@ -73,7 +74,7 @@
 
     .diocese-label {
       font-family: 'Roboto', Arial, sans-serif;
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -94,7 +95,7 @@
       max-width: 660px;
       margin: 0 auto 12px;
       color: var(--text-muted);
-      font-size: 0.94rem;
+      font-size: 0.96rem;
     }
 
     .subtitle a {
@@ -110,7 +111,7 @@
       gap: 7px;
       background: var(--green-soft);
       color: var(--green-text);
-      font-size: 0.79rem;
+      font-size: 0.82rem;
       font-weight: 500;
       padding: 4px 12px;
       border-radius: 999px;
@@ -136,8 +137,8 @@
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 16px 18px 18px;
-      margin-bottom: 22px;
+      padding: 18px 20px 20px;
+      margin-bottom: 24px;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
     }
 
@@ -145,13 +146,13 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
       gap: 10px;
       flex-wrap: wrap;
     }
 
     .liturgy-bar-title {
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
@@ -167,9 +168,9 @@
 
     .mini-btn {
       font-family: 'Roboto', Arial, sans-serif;
-      font-size: 0.78rem;
+      font-size: 0.82rem;
       font-weight: 500;
-      padding: 5px 11px;
+      padding: 6px 12px;
       border-radius: 5px;
       text-decoration: none;
       cursor: pointer;
@@ -203,7 +204,7 @@
 
     .liturgy-timeline {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(280px, 2.4fr) repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(300px, 2.5fr) repeat(3, minmax(0, 1fr));
       gap: 10px;
       align-items: stretch;
     }
@@ -226,7 +227,7 @@
     }
 
     .day-side-card.past {
-      opacity: 0.86;
+      opacity: 0.88;
     }
 
     .day-side-card:hover {
@@ -249,7 +250,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 4px;
-      font-size: 0.73rem;
+      font-size: 0.78rem;
       font-weight: 700;
       color: var(--text-muted);
     }
@@ -264,16 +265,19 @@
     }
 
     .side-title {
-      font-size: 0.8rem;
-      line-height: 1.32;
+      font-size: 0.84rem;
+      line-height: 1.35;
       color: var(--text-main);
       font-weight: 500;
       text-align: center;
-      word-break: break-word;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
 
     .side-rank {
-      font-size: 0.69rem;
+      font-size: 0.74rem;
       color: var(--text-muted);
       margin-top: 4px;
     }
@@ -284,14 +288,14 @@
       border: 1.5px solid var(--diocese-red);
       border-top: 5px solid #6b21a8;
       border-radius: 9px;
-      padding: 14px 18px;
+      padding: 16px 20px;
       min-height: 175px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       align-items: center;
       text-align: center;
-      gap: 8px;
+      gap: 10px;
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
     }
 
@@ -305,7 +309,7 @@
     }
 
     .center-date {
-      font-size: 0.75rem;
+      font-size: 0.8rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
@@ -319,7 +323,7 @@
       justify-content: center;
       align-items: center;
       text-align: center;
-      gap: 4px;
+      gap: 5px;
       padding: 2px 0;
     }
 
@@ -329,7 +333,7 @@
       gap: 6px;
       padding: 3px 10px;
       border-radius: 999px;
-      font-size: 0.75rem;
+      font-size: 0.8rem;
       font-weight: 500;
       border: 1px solid var(--border);
       background: var(--bg-page);
@@ -348,39 +352,52 @@
 
     .center-feast {
       font-family: 'Droid Serif', Georgia, serif;
-      font-size: 1.24rem;
+      font-size: 1.3rem;
       font-weight: 700;
       color: var(--text-main);
       line-height: 1.3;
     }
 
     .center-season {
-      font-size: 0.83rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
       font-weight: 500;
     }
 
     .center-note {
-      font-size: 0.79rem;
+      font-size: 0.84rem;
       color: var(--text-muted);
-      line-height: 1.4;
-      max-width: 95%;
+      line-height: 1.45;
+      max-width: 96%;
+    }
+
+    .ordo-strip {
+      margin-top: 12px;
+      padding: 10px 14px;
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.86rem;
     }
 
     .ordo-pills-row {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
-      gap: 6px;
-      margin-top: 2px;
+      align-items: center;
+      gap: 7px;
     }
 
     .ordo-pill {
-      font-size: 0.73rem;
+      font-size: 0.8rem;
       font-weight: 500;
-      padding: 2px 9px;
+      padding: 3px 10px;
       border-radius: 999px;
-      background: var(--bg-page);
+      background: #ffffff;
       color: var(--text-main);
       border: 1px solid var(--border);
     }
@@ -391,25 +408,20 @@
       border-color: #ddd6fe;
     }
 
-    .center-readings {
-      font-size: 0.78rem;
+    .ordo-readings {
       color: var(--text-main);
-      background: var(--bg-page);
-      border: 1px solid var(--border);
-      padding: 4px 11px;
-      border-radius: 6px;
-      line-height: 1.4;
+      line-height: 1.45;
     }
 
-    .center-readings a {
+    .ordo-readings a {
       color: var(--diocese-red);
       font-weight: 500;
       text-decoration: none;
-      margin-left: 4px;
+      margin-left: 6px;
     }
 
     .center-secondary {
-      font-size: 0.77rem;
+      font-size: 0.82rem;
       color: var(--diocese-red);
       background: var(--diocese-red-soft);
       padding: 3px 10px;
@@ -418,13 +430,13 @@
 
     .prayer-toggle-btn {
       font-family: 'Roboto', Arial, sans-serif;
-      font-size: 0.78rem;
+      font-size: 0.83rem;
       font-weight: 500;
       color: var(--diocese-red);
       background: var(--diocese-red-soft);
       border: 1px solid rgba(200, 16, 46, 0.28);
       border-radius: 999px;
-      padding: 4px 13px;
+      padding: 5px 15px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -471,9 +483,9 @@
 
     .lang-tab {
       font-family: 'Roboto', Arial, sans-serif;
-      font-size: 0.78rem;
+      font-size: 0.82rem;
       font-weight: 500;
-      padding: 4px 12px;
+      padding: 5px 12px;
       border: none;
       border-radius: 4px;
       background: transparent;
@@ -488,7 +500,7 @@
 
     .prayer-heading {
       font-family: 'Droid Serif', Georgia, serif;
-      font-size: 1.04rem;
+      font-size: 1.06rem;
       font-weight: 700;
       color: var(--text-main);
       margin: 0 0 6px;
@@ -496,7 +508,7 @@
 
     .prayer-body {
       font-family: 'Droid Serif', Georgia, serif;
-      font-size: 0.94rem;
+      font-size: 0.96rem;
       line-height: 1.7;
       color: var(--text-main);
       white-space: pre-line;
@@ -515,7 +527,7 @@
 
     .prayer-col-label {
       font-family: 'Roboto', Arial, sans-serif;
-      font-size: 0.72rem;
+      font-size: 0.75rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
@@ -527,8 +539,8 @@
     .rosary-list {
       margin: 6px 0 0;
       padding-left: 18px;
-      font-size: 0.9rem;
-      line-height: 1.6;
+      font-size: 0.92rem;
+      line-height: 1.65;
     }
 
     .hours-grid {
@@ -542,8 +554,8 @@
       background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 6px;
-      padding: 8px 10px;
-      font-size: 0.82rem;
+      padding: 9px 11px;
+      font-size: 0.84rem;
     }
 
     .hour-card strong {
@@ -560,7 +572,7 @@
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-      font-size: 0.8rem;
+      font-size: 0.84rem;
       color: var(--text-muted);
     }
 
@@ -582,7 +594,7 @@
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
-      font-size: 0.85rem;
+      font-size: 0.88rem;
     }
 
     .selected-day-banner strong {
@@ -594,8 +606,8 @@
       border: 1px solid var(--border);
       color: var(--text-muted);
       border-radius: 999px;
-      padding: 3px 10px;
-      font-size: 0.76rem;
+      padding: 4px 11px;
+      font-size: 0.8rem;
       cursor: pointer;
       font-family: inherit;
     }
@@ -609,7 +621,7 @@
     .content-grid {
       display: grid;
       grid-template-columns: 350px 1fr;
-      gap: 22px;
+      gap: 24px;
       align-items: start;
     }
 
@@ -619,53 +631,28 @@
       gap: 18px;
     }
 
-    .guide-box, .saints-box {
+    /* Heiligenkalender & Naamdagen kaart (bovenaan in linkerkolom) */
+    .saints-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--diocese-red);
+      border-top: 4px solid #6b21a8;
       border-radius: 8px;
       padding: 18px;
     }
 
-    .saints-box {
-      border-left-color: #6b21a8;
-    }
-
     .guide-title {
       font-family: 'Droid Serif', Georgia, serif;
-      font-size: 1.04rem;
+      font-size: 1.08rem;
       font-weight: 700;
       color: var(--text-main);
       margin: 0 0 12px;
     }
 
-    .guide-item {
-      margin-bottom: 14px;
-      font-size: 0.88rem;
-    }
-
-    .guide-item:last-child {
-      margin-bottom: 0;
-    }
-
-    .guide-item strong {
-      display: block;
-      color: var(--text-main);
-      margin-bottom: 2px;
-    }
-
-    .guide-item span {
-      color: var(--text-muted);
-      display: block;
-      line-height: 1.5;
-    }
-
-    /* Heiligenkalender & Naamdagen kaart */
     .saints-search {
       width: 100%;
       font-family: 'Roboto', Arial, sans-serif;
-      font-size: 0.86rem;
-      padding: 8px 11px;
+      font-size: 0.9rem;
+      padding: 9px 12px;
       border: 1px solid #cccccc;
       border-radius: 6px;
       margin-bottom: 12px;
@@ -686,14 +673,18 @@
       display: flex;
       flex-direction: column;
       gap: 8px;
-      max-height: 410px;
+    }
+
+    .saints-list.searchable-expanded {
+      max-height: 440px;
       overflow-y: auto;
+      padding-right: 4px;
     }
 
     .saint-row {
       background: var(--bg-page);
       border-radius: 6px;
-      padding: 8px 10px;
+      padding: 9px 11px;
       display: flex;
       flex-direction: column;
       gap: 2px;
@@ -703,20 +694,27 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 0.74rem;
+      font-size: 0.78rem;
       font-weight: 700;
       color: var(--diocese-red);
     }
 
     .saint-row-name {
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       font-weight: 500;
       color: var(--text-main);
-      line-height: 1.35;
+      line-height: 1.38;
     }
 
     .saint-row-meta {
-      font-size: 0.74rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .saints-hint {
+      margin-top: 10px;
+      font-size: 0.8rem;
       color: var(--text-muted);
     }
 
@@ -724,17 +722,82 @@
       margin-top: 12px;
       padding-top: 10px;
       border-top: 1px dashed var(--border);
-      font-size: 0.78rem;
+      font-size: 0.82rem;
       color: var(--text-muted);
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 5px;
     }
 
     .saints-footer-links a {
       color: var(--diocese-red);
       text-decoration: none;
       font-weight: 500;
+    }
+
+    /* Inklapbare accordeon voor Hoe werkt het abonneren? */
+    details.guide-accordion {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+    }
+
+    details.guide-accordion summary {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    details.guide-accordion summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.guide-accordion summary::after {
+      content: "+";
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: var(--diocese-red);
+      line-height: 1;
+    }
+
+    details.guide-accordion[open] summary::after {
+      content: "−";
+    }
+
+    details.guide-accordion[open] summary {
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .guide-item {
+      margin-bottom: 14px;
+      font-size: 0.9rem;
+    }
+
+    .guide-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .guide-item strong {
+      display: block;
+      color: var(--text-main);
+      margin-bottom: 2px;
+    }
+
+    .guide-item span {
+      color: var(--text-muted);
+      display: block;
+      line-height: 1.5;
     }
 
     .right-column {
@@ -746,24 +809,23 @@
     .upcoming-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--diocese-red);
       border-radius: 8px;
-      padding: 15px 18px;
-      margin-bottom: 20px;
+      padding: 16px 18px;
+      margin-bottom: 22px;
     }
 
     .upcoming-title {
       font-family: 'Droid Serif', Georgia, serif;
-      font-size: 1.04rem;
+      font-size: 1.08rem;
       font-weight: 700;
       color: var(--text-main);
-      margin: 0 0 10px;
+      margin: 0 0 12px;
     }
 
     .upcoming-list {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 8px;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 10px;
       margin: 0;
       padding: 0;
       list-style: none;
@@ -771,38 +833,52 @@
 
     .upcoming-item {
       background: var(--bg-page);
+      border: 1px solid var(--border);
       border-radius: 6px;
-      padding: 9px 12px;
-      font-size: 0.84rem;
-      border-left: 3px solid var(--diocese-red);
+      padding: 10px 13px;
+      font-size: 0.88rem;
     }
 
     .upcoming-item strong {
       display: block;
       color: var(--diocese-red);
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
+      margin-bottom: 2px;
     }
 
-    .upcoming-item span {
+    .upcoming-item span.upcoming-church {
       display: block;
-      font-weight: 500;
+      font-weight: 700;
       color: var(--text-main);
+      font-size: 0.94rem;
+      line-height: 1.3;
     }
 
     .upcoming-item small {
+      display: block;
       color: var(--text-muted);
-      font-size: 0.78rem;
+      font-size: 0.82rem;
+      margin-top: 2px;
+      line-height: 1.35;
+    }
+
+    .feed-group {
+      margin-bottom: 22px;
+    }
+
+    .feed-group:last-child {
+      margin-bottom: 0;
     }
 
     .section-label {
       font-family: 'Roboto', Arial, sans-serif;
-      font-size: 0.76rem;
+      font-size: 0.8rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--text-muted);
-      margin: 0 0 12px 2px;
+      margin: 0 0 10px 2px;
     }
 
     .card {
@@ -841,13 +917,13 @@
     .church-name {
       font-family: 'Droid Serif', Georgia, serif;
       font-weight: 700;
-      font-size: 1.06rem;
+      font-size: 1.08rem;
       color: var(--text-main);
       line-height: 1.3;
     }
 
     .church-address {
-      font-size: 0.84rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
       margin-top: 2px;
     }
@@ -855,10 +931,10 @@
     .next-pill {
       display: inline-block;
       margin-top: 6px;
-      font-size: 0.79rem;
+      font-size: 0.83rem;
       color: var(--diocese-red);
       background: var(--diocese-red-soft);
-      padding: 2px 9px;
+      padding: 3px 10px;
       border-radius: 4px;
       width: fit-content;
       font-weight: 500;
@@ -886,7 +962,7 @@
       padding: 8px 14px;
       border-radius: 6px;
       text-decoration: none;
-      font-size: 0.84rem;
+      font-size: 0.86rem;
       font-weight: 500;
       cursor: pointer;
       display: inline-flex;
@@ -926,7 +1002,7 @@
     footer {
       text-align: center;
       padding: 22px 18px 40px;
-      font-size: 0.85rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
       border-top: 1px solid var(--border);
       max-width: 1180px;
@@ -954,7 +1030,7 @@
       margin-top: 12px;
       padding-top: 12px;
       border-top: 1px dashed var(--border);
-      font-size: 0.84rem;
+      font-size: 0.86rem;
     }
 
     dialog.feedback-modal {
@@ -1010,7 +1086,7 @@
     }
 
     .modal-body p {
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       color: var(--text-muted);
       margin: 0 0 14px;
     }
@@ -1021,7 +1097,7 @@
 
     .form-group label {
       display: block;
-      font-size: 0.83rem;
+      font-size: 0.86rem;
       font-weight: 500;
       margin-bottom: 4px;
       color: var(--text-main);
@@ -1031,7 +1107,7 @@
     .form-group textarea {
       width: 100%;
       font-family: 'Roboto', Arial, sans-serif;
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       padding: 10px 12px;
       border: 1px solid #cccccc;
       border-radius: 6px;
@@ -1059,7 +1135,7 @@
 
     .modal-status {
       margin-top: 10px;
-      font-size: 0.83rem;
+      font-size: 0.85rem;
       color: var(--green-text);
       display: none;
     }
@@ -1141,6 +1217,9 @@
 
       <div class="liturgy-timeline" id="liturgy-timeline"></div>
 
+      <!-- Rustige Ordo-balk voor Vandaag (Gloria/Credo, vasten & mislezingen) -->
+      <div class="ordo-strip" id="today-ordo-strip"></div>
+
       <!-- Uitklapbaar tweetalig gebedsblok + Rozenkrans & Getijden -->
       <div class="prayer-drawer" id="prayer-drawer">
         <div class="prayer-drawer-top">
@@ -1175,8 +1254,28 @@
     <!-- 2-KOLOMS HOOFDINHOUD -->
     <main class="content-grid">
       <div class="left-column">
-        <aside class="guide-box">
-          <div class="guide-title">Hoe werkt het abonneren?</div>
+        <!-- 1. Heiligenkalender & Naamdagen (bovenaan in linkerkolom) -->
+        <section class="saints-box" aria-label="Heiligenoverzicht">
+          <h2 class="guide-title">Heiligen &amp; Naamdagen</h2>
+          <input
+            type="search"
+            class="saints-search"
+            id="saints-search"
+            placeholder="Zoek heilige of doopnaam (bijv. Bavo, Nicolaas, Lucia)..."
+            oninput="filterSaintsList(this.value)"
+          >
+          <ul class="saints-list" id="saints-list"></ul>
+          <div class="saints-hint" id="saints-hint">Toont de 5 eerstvolgende heiligen. Typ hierboven om het hele jaar te doorzoeken.</div>
+          <div class="saints-footer-links">
+            <span>Meer over heiligenlevens &amp; kalenders:</span>
+            <a href="https://www.heiligen.net/" target="_blank" rel="noopener">Heiligen.net (Nederlands register) &rarr;</a>
+            <a href="https://ordo.fsspx.org/nl/saints?source=belgica" target="_blank" rel="noopener">Traditionele heiligenkalender (1962) &rarr;</a>
+          </div>
+        </section>
+
+        <!-- 2. Inklapbare instructies voor agenda-abonnementen -->
+        <details class="guide-accordion">
+          <summary>Hoe werkt het abonneren?</summary>
           <div class="guide-item">
             <strong>iPhone &amp; iPad (Apple Agenda)</strong>
             <span>Tik op <em>Kopieer link</em> en ga naar <em>Instellingen &rarr; Apps &rarr; Agenda &rarr; Agenda-accounts &rarr; Voeg account toe &rarr; Andere &rarr; Voeg agenda-abonnement toe</em>.</span>
@@ -1189,25 +1288,7 @@
             <strong>Google Agenda &amp; Outlook</strong>
             <span>Klik op <em>Kopieer link</em> en voeg de URL toe via <em>Andere agenda's (+) &rarr; Via URL</em> (Google) of <em>Abonneren vanaf internet</em> (Outlook).</span>
           </div>
-        </aside>
-
-        <!-- Heiligenkalender & Naamdagen overzicht -->
-        <section class="saints-box" aria-label="Heiligenoverzicht">
-          <h2 class="guide-title">Heiligen &amp; Naamdagen</h2>
-          <input
-            type="search"
-            class="saints-search"
-            id="saints-search"
-            placeholder="Zoek heilige of doopnaam (bijv. Bavo, Nicolaas, Lucia)..."
-            oninput="filterSaintsList(this.value)"
-          >
-          <ul class="saints-list" id="saints-list"></ul>
-          <div class="saints-footer-links">
-            <span>Meer over heiligenlevens &amp; kalenders:</span>
-            <a href="https://www.heiligen.net/" target="_blank" rel="noopener">Heiligen.net (Nederlands register) &rarr;</a>
-            <a href="https://ordo.fsspx.org/nl/saints?source=belgica" target="_blank" rel="noopener">Traditionele heiligenkalender (1962) &rarr;</a>
-          </div>
-        </section>
+        </details>
       </div>
 
       <div class="right-column">
@@ -1216,7 +1297,7 @@
           <ul class="upcoming-list" id="upcoming-list"></ul>
         </section>
 
-        <div class="section-label">Kies uw kerk, het totaaloverzicht of de liturgische jaarkalender</div>
+        <!-- Gegroepeerde kerkenlijst -->
         <div id="list"></div>
       </div>
     </main>
@@ -1226,7 +1307,7 @@
     <div>
       Katholieke Gemeenschappen van Haarlem en BOAZ &bull; <a href="https://rkhaarlem.nl/vieringen/" target="_blank" rel="noopener">rkhaarlem.nl</a>
     </div>
-    <div id="footer-sync" style="margin-top:4px; font-size:0.8rem;"></div>
+    <div id="footer-sync" style="margin-top:4px; font-size:0.82rem;"></div>
     <div class="footer-report-bar">
       Werkt een agendalijn niet of klopt een vieringstijd niet?
       <button type="button" class="report-link" onclick="openFeedbackModal()">Meld een probleem of suggestie</button>
@@ -1356,237 +1437,39 @@
     };
 
     const FIXED_FEASTS_NL = {
-      "01-01": {
-        date: "1 jan",
-        title: "H. Maria Moeder van God",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Octaafdag van Kerstmis en Wereldgebedsdag voor de Vrede."
-      },
-      "01-06": {
-        date: "6 jan",
-        title: "Openbaring des Heren – Driekoningen",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Feest van de verschijning van Christus aan de wijzen uit het Oosten."
-      },
-      "02-05": {
-        date: "5 feb",
-        title: "H. Agatha, maagd en martelares",
-        color: "red",
-        rank: "Verplichte gedachtenis",
-        note: "Patrones van de St. Agathakerk in Zandvoort en martelares uit Sicilië (3e eeuw)."
-      },
-      "03-19": {
-        date: "19 mrt",
-        title: "H. Jozef, bruidegom van de H. Maagd Maria",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Patroon van de Universele Kerk en van de St. Josephkerk in Haarlem."
-      },
-      "03-25": {
-        date: "25 mrt",
-        title: "Aankondiging van de Heer (Maria Boodschap)",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Gedachtenis van de boodschap van de engel Gabriël aan Maria te Nazaret."
-      },
-      "04-29": {
-        date: "29 apr",
-        title: "H. Catharina van Siena, maagd en kerklerares",
-        color: "white",
-        rank: "Feest",
-        note: "Medepatrones van Europa, mystica en kerklerares uit Italië (14e eeuw)."
-      },
-      "05-14": {
-        date: "14 mei",
-        title: "H. Matthias, apostel",
-        color: "red",
-        rank: "Feest",
-        note: "Door het lot gekozen om de plaats van Judas in het college van de twaalf apostelen in te nemen."
-      },
-      "06-05": {
-        date: "5 jun",
-        title: "H. Bonifatius, bisschop en martelaar",
-        color: "red",
-        rank: "Feest",
-        note: "Apostel van de Germanen, bij Dokkum gestorven als martelaar in 754."
-      },
-      "06-13": {
-        date: "13 jun",
-        title: "H. Antonius van Padua, priester en kerkleraar",
-        color: "white",
-        rank: "Verplichte gedachtenis",
-        note: "Patroon van de H. Antoniuskerken in Haarlem en Aerdenhout; franciscaan en volksprediker."
-      },
-      "06-24": {
-        date: "24 jun",
-        title: "Geboorte van de H. Johannes de Doper",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Voorloper van de Heer die Jezus doopte in de Jordaan."
-      },
-      "06-29": {
-        date: "29 jun",
-        title: "HH. Petrus en Paulus, apostelen",
-        color: "red",
-        rank: "Hoogfeest",
-        note: "Hoogfeest van de twee voornaamste apostelen en grondleggers van de Kerk van Rome."
-      },
-      "07-09": {
-        date: "9 jul",
-        title: "HH. Martelaren van Gorcum",
-        color: "red",
-        rank: "Feest",
-        note: "Negentien priesters en religieuzen die in 1572 stierven voor hun trouw aan het katholiek geloof en de paus."
-      },
-      "07-22": {
-        date: "22 jul",
-        title: "H. Maria Magdalena",
-        color: "white",
-        rank: "Feest",
-        note: "Eerste getuige van de verrijzenis van Christus bij het lege graf."
-      },
-      "08-15": {
-        date: "15 aug",
-        title: "Maria Tenhemelopneming",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Hoogfeest van de opneming van de Maagd Maria met ziel en lichaam in de hemelse heerlijkheid."
-      },
-      "09-29": {
-        date: "29 sep",
-        title: "HH. Michaël, Gabriël en Rafaël, aartsengelen",
-        color: "white",
-        rank: "Feest",
-        note: "Feest van de drie in de Heilige Schrift bij naam genoemde aartsengelen."
-      },
-      "10-01": {
-        date: "1 okt",
-        title: "H. Bavo, patroon van het bisdom",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Patroonheilige van het Bisdom Haarlem-Amsterdam en van de kathedrale basiliek."
-      },
-      "10-04": {
-        date: "4 okt",
-        title: "H. Franciscus van Assisi, kloosterstichter",
-        color: "white",
-        rank: "Verplichte gedachtenis",
-        note: "Stichter van de minderbroeders (franciscanen), bekend om zijn eenvoud en liefde voor de schepping."
-      },
-      "11-01": {
-        date: "1 nov",
-        title: "Allerheiligen",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Feest van alle bekende en onbekende heiligen in de hemel."
-      },
-      "11-07": {
-        date: "7 nov",
-        title: "H. Willibrord, bisschop",
-        color: "white",
-        rank: "Feest",
-        note: "Geloofsverkondiger van onze streken en eerste bisschop van Utrecht."
-      },
-      "11-11": {
-        date: "11 nov",
-        title: "H. Martinus (Sint-Maarten), bisschop",
-        color: "white",
-        rank: "Verplichte gedachtenis",
-        note: "Bisschop van Tours, beroemd om het delen van zijn mantel met een bedelaar."
-      },
-      "11-17": {
-        date: "17 nov",
-        title: "H. Elisabeth van Hongarije, kloosterlinge",
-        color: "white",
-        rank: "Verplichte gedachtenis",
-        note: "Vorstin die haar leven wijdde aan de zorg voor zieken en armen."
-      },
-      "11-30": {
-        date: "30 nov",
-        title: "H. Andreas, apostel",
-        color: "red",
-        rank: "Feest",
-        note: "Eerstgeroepen apostel van Jezus en broer van Simon Petrus."
-      },
-      "12-03": {
-        date: "3 dec",
-        title: "H. Franciscus Xaverius, priester",
-        color: "white",
-        rank: "Verplichte gedachtenis",
-        note: "Medestichter van de jezuïeten en groot missionaris in Azië (India en Japan)."
-      },
-      "12-04": {
-        date: "4 dec",
-        title: "H. Johannes van Damascus, priester en kerkleraar",
-        color: "violet",
-        rank: "Vrije gedachtenis",
-        note: "Syrische monnik en theoloog (8e eeuw), verdediger van de verering van heilige iconen."
-      },
-      "12-06": {
-        date: "6 dec",
-        title: "H. Nicolaas, bisschop",
-        color: "violet",
-        rank: "Vrije gedachtenis",
-        note: "Bisschop van Myra (4e eeuw), bekend om zijn naastenliefde en zorg voor kinderen en armen."
-      },
-      "12-07": {
-        date: "7 dec",
-        title: "H. Ambrosius, bisschop en kerkleraar",
-        color: "white",
-        rank: "Verplichte gedachtenis",
-        note: "Bisschop van Milaan (4e eeuw), kerkvader en leermeester die de H. Augustinus doopte."
-      },
-      "12-08": {
-        date: "8 dec",
-        title: "Onbevlekte Ontvangenis van de H. Maagd Maria",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Hoogfeest ter ere van Maria, die vanaf het eerste ogenblik van haar bestaan gevrijwaard bleef van de erfzonde."
-      },
-      "12-13": {
-        date: "13 dec",
-        title: "H. Lucia, maagd en martelares",
-        color: "red",
-        rank: "Verplichte gedachtenis",
-        note: "Martelares uit Syracuse (Sicilië, 304), wier naam 'licht' betekent."
-      },
-      "12-14": {
-        date: "14 dec",
-        title: "H. Johannes van het Kruis, priester en kerkleraar",
-        color: "white",
-        rank: "Verplichte gedachtenis",
-        note: "Spaanse karmeliet, mysticus en hervormer samen met de H. Teresia van Avila."
-      },
-      "12-25": {
-        date: "25 dec",
-        title: "Geboorte van de Heer – Kerstmis",
-        color: "white",
-        rank: "Hoogfeest",
-        note: "Hoogfeest van de menswording van Jezus Christus te Betlehem."
-      },
-      "12-26": {
-        date: "26 dec",
-        title: "H. Stefanus, eerste martelaar",
-        color: "red",
-        rank: "Feest",
-        note: "Een van de zeven eerste diakens van Jeruzalem en de eerste martelaar van de Kerk."
-      },
-      "12-27": {
-        date: "27 dec",
-        title: "H. Johannes, apostel en evangelist",
-        color: "white",
-        rank: "Feest",
-        note: "De leerling die Jezus liefhad, schrijver van het vierde evangelie."
-      },
-      "12-28": {
-        date: "28 dec",
-        title: "HH. Onnozele Kinderen, martelaren",
-        color: "red",
-        rank: "Feest",
-        note: "Gedachtenis van de jonge kinderen van Betlehem die door koning Herodes werden gedood."
-      }
+      "01-01": { date: "1 jan", title: "H. Maria Moeder van God", color: "white", rank: "Hoogfeest", note: "Octaafdag van Kerstmis en Wereldgebedsdag voor de Vrede." },
+      "01-06": { date: "6 jan", title: "Openbaring des Heren – Driekoningen", color: "white", rank: "Hoogfeest", note: "Feest van de verschijning van Christus aan de wijzen uit het Oosten." },
+      "02-05": { date: "5 feb", title: "H. Agatha, maagd en martelares", color: "red", rank: "Verplichte gedachtenis", note: "Patrones van de St. Agathakerk in Zandvoort en martelares uit Sicilië (3e eeuw)." },
+      "03-19": { date: "19 mrt", title: "H. Jozef, bruidegom van de H. Maagd Maria", color: "white", rank: "Hoogfeest", note: "Patroon van de Universele Kerk en van de St. Josephkerk in Haarlem." },
+      "03-25": { date: "25 mrt", title: "Aankondiging van de Heer (Maria Boodschap)", color: "white", rank: "Hoogfeest", note: "Gedachtenis van de boodschap van de engel Gabriël aan Maria te Nazaret." },
+      "04-29": { date: "29 apr", title: "H. Catharina van Siena, maagd en kerklerares", color: "white", rank: "Feest", note: "Medepatrones van Europa, mystica en kerklerares uit Italië (14e eeuw)." },
+      "05-14": { date: "14 mei", title: "H. Matthias, apostel", color: "red", rank: "Feest", note: "Door het lot gekozen om de plaats van Judas in het college van de twaalf apostelen in te nemen." },
+      "06-05": { date: "5 jun", title: "H. Bonifatius, bisschop en martelaar", color: "red", rank: "Feest", note: "Apostel van de Germanen, bij Dokkum gestorven als martelaar in 754." },
+      "06-13": { date: "13 jun", title: "H. Antonius van Padua, priester en kerkleraar", color: "white", rank: "Verplichte gedachtenis", note: "Patroon van de H. Antoniuskerken in Haarlem en Aerdenhout; franciscaan en volksprediker." },
+      "06-24": { date: "24 jun", title: "Geboorte van de H. Johannes de Doper", color: "white", rank: "Hoogfeest", note: "Voorloper van de Heer die Jezus doopte in de Jordaan." },
+      "06-29": { date: "29 jun", title: "HH. Petrus en Paulus, apostelen", color: "red", rank: "Hoogfeest", note: "Hoogfeest van de twee voornaamste apostelen en grondleggers van de Kerk van Rome." },
+      "07-09": { date: "9 jul", title: "HH. Martelaren van Gorcum", color: "red", rank: "Feest", note: "Negentien priesters en religieuzen die in 1572 stierven voor hun trouw aan het katholiek geloof en de paus." },
+      "07-22": { date: "22 jul", title: "H. Maria Magdalena", color: "white", rank: "Feest", note: "Eerste getuige van de verrijzenis van Christus bij het lege graf." },
+      "08-15": { date: "15 aug", title: "Maria Tenhemelopneming", color: "white", rank: "Hoogfeest", note: "Hoogfeest van de opneming van de Maagd Maria met ziel en lichaam in de hemelse heerlijkheid." },
+      "09-29": { date: "29 sep", title: "HH. Michaël, Gabriël en Rafaël, aartsengelen", color: "white", rank: "Feest", note: "Feest van de drie in de Heilige Schrift bij naam genoemde aartsengelen." },
+      "10-01": { date: "1 okt", title: "H. Bavo, patroon van het bisdom", color: "white", rank: "Hoogfeest", note: "Patroonheilige van het Bisdom Haarlem-Amsterdam en van de kathedrale basiliek." },
+      "10-04": { date: "4 okt", title: "H. Franciscus van Assisi, kloosterstichter", color: "white", rank: "Verplichte gedachtenis", note: "Stichter van de minderbroeders (franciscanen), bekend om zijn eenvoud en liefde voor de schepping." },
+      "11-01": { date: "1 nov", title: "Allerheiligen", color: "white", rank: "Hoogfeest", note: "Feest van alle bekende en onbekende heiligen in de hemel." },
+      "11-07": { date: "7 nov", title: "H. Willibrord, bisschop", color: "white", rank: "Feest", note: "Geloofsverkondiger van onze streken en eerste bisschop van Utrecht." },
+      "11-11": { date: "11 nov", title: "H. Martinus (Sint-Maarten), bisschop", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Tours, beroemd om het delen van zijn mantel met een bedelaar." },
+      "11-17": { date: "17 nov", title: "H. Elisabeth van Hongarije, kloosterlinge", color: "white", rank: "Verplichte gedachtenis", note: "Vorstin die haar leven wijdde aan de zorg voor zieken en armen." },
+      "11-30": { date: "30 nov", title: "H. Andreas, apostel", color: "red", rank: "Feest", note: "Eerstgeroepen apostel van Jezus en broer van Simon Petrus." },
+      "12-03": { date: "3 dec", title: "H. Franciscus Xaverius, priester", color: "white", rank: "Verplichte gedachtenis", note: "Medestichter van de jezuïeten en groot missionaris in Azië (India en Japan)." },
+      "12-04": { date: "4 dec", title: "H. Johannes van Damascus, priester en kerkleraar", color: "violet", rank: "Vrije gedachtenis", note: "Syrische monnik en theoloog (8e eeuw), verdediger van de verering van heilige iconen." },
+      "12-06": { date: "6 dec", title: "H. Nicolaas, bisschop", color: "violet", rank: "Vrije gedachtenis", note: "Bisschop van Myra (4e eeuw), bekend om zijn naastenliefde en zorg voor kinderen en armen." },
+      "12-07": { date: "7 dec", title: "H. Ambrosius, bisschop en kerkleraar", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Milaan (4e eeuw), kerkvader en leermeester die de H. Augustinus doopte." },
+      "12-08": { date: "8 dec", title: "Onbevlekte Ontvangenis van de H. Maagd Maria", color: "white", rank: "Hoogfeest", note: "Hoogfeest ter ere van Maria, die vanaf het eerste ogenblik van haar bestaan gevrijwaard bleef van de erfzonde." },
+      "12-13": { date: "13 dec", title: "H. Lucia, maagd en martelares", color: "red", rank: "Verplichte gedachtenis", note: "Martelares uit Syracuse (Sicilië, 304), wier naam 'licht' betekent." },
+      "12-14": { date: "14 dec", title: "H. Johannes van het Kruis, priester en kerkleraar", color: "white", rank: "Verplichte gedachtenis", note: "Spaanse karmeliet, mysticus en hervormer samen met de H. Teresia van Avila." },
+      "12-25": { date: "25 dec", title: "Geboorte van de Heer – Kerstmis", color: "white", rank: "Hoogfeest", note: "Hoogfeest van de menswording van Jezus Christus te Betlehem." },
+      "12-26": { date: "26 dec", title: "H. Stefanus, eerste martelaar", color: "red", rank: "Feest", note: "Een van de zeven eerste diakens van Jeruzalem en de eerste martelaar van de Kerk." },
+      "12-27": { date: "27 dec", title: "H. Johannes, apostel en evangelist", color: "white", rank: "Feest", note: "De leerling die Jezus liefhad, schrijver van het vierde evangelie." },
+      "12-28": { date: "28 dec", title: "HH. Onnozele Kinderen, martelaren", color: "red", rank: "Feest", note: "Gedachtenis van de jonge kinderen van Betlehem die door koning Herodes werden gedood." }
     };
 
     let timelineDays = [];
@@ -1618,7 +1501,7 @@
     }
 
     function getRosaryForDate(d) {
-      const wd = d.getDay(); // 0=zo, 1=ma, 2=di, 3=wo, 4=do, 5=vr, 6=za
+      const wd = d.getDay();
       if (wd === 1 || wd === 6) return ROSARY_MYSTERIES.joyful;
       if (wd === 2 || wd === 5) return ROSARY_MYSTERIES.sorrowful;
       if (wd === 4) return ROSARY_MYSTERIES.luminous;
@@ -1857,10 +1740,14 @@
       });
     }
 
-    function renderSaintsList(items) {
+    function renderSaintsList(items, isSearching) {
       const ul = document.getElementById("saints-list");
+      const hint = document.getElementById("saints-hint");
+      ul.classList.toggle("searchable-expanded", Boolean(isSearching));
+
       if (!items || items.length === 0) {
         ul.innerHTML = '<li class="saint-row"><span class="saint-row-meta">Geen heiligen gevonden voor deze zoekopdracht.</span></li>';
+        if (hint) hint.textContent = "Probeer een andere doopnaam of maand (bijv. Bavo, Maria, okt).";
         return;
       }
 
@@ -1876,12 +1763,18 @@
           noteHtml +
         '</li>';
       }).join("");
+
+      if (hint) {
+        hint.textContent = isSearching
+          ? items.length + " heilige(n) gevonden."
+          : "Toont de 5 eerstvolgende heiligen. Typ hierboven om het hele jaar te doorzoeken.";
+      }
     }
 
     function filterSaintsList(query) {
       const q = (query || "").trim().toLowerCase();
       if (!q) {
-        renderSaintsList(allSaintsRegistry);
+        renderSaintsList(allSaintsRegistry.slice(0, 5), false);
         return;
       }
       const filtered = allSaintsRegistry.filter(function(s) {
@@ -1889,23 +1782,17 @@
                (s.date && s.date.toLowerCase().includes(q)) ||
                (s.note && s.note.toLowerCase().includes(q));
       });
-      renderSaintsList(filtered);
+      renderSaintsList(filtered, true);
     }
 
     function renderTimeline() {
       const container = document.getElementById("liturgy-timeline");
+      const ordoStrip = document.getElementById("today-ordo-strip");
       const banner = document.getElementById("selected-day-banner");
       const bannerText = document.getElementById("selected-day-text");
 
       container.innerHTML = timelineDays.map(function(item, idx) {
         const cInfo = COLOR_MAP[item.color] || COLOR_MAP.green;
-        const isoKey = formatIsoDate(item.dateObj);
-        const liveOrdo = liveOrdoDays[isoKey] || {};
-        const localOrdo = computeLocalOrdo(item.dateObj, item.seasonKey, item.rank, item.title);
-
-        const fastingText = liveOrdo.fasting || localOrdo.fasting;
-        const hasGloria = typeof liveOrdo.gloria === "boolean" ? liveOrdo.gloria : localOrdo.gloria;
-        const hasCredo = typeof liveOrdo.credo === "boolean" ? liveOrdo.credo : localOrdo.credo;
 
         if (idx === 3) {
           const topBorder = item.color === "white" ? "#b8924a" : cInfo.hex;
@@ -1913,27 +1800,6 @@
           const secHtml = item.secondary
             ? '<div class="center-secondary">Commemoratio: ' + item.secondary + '</div>'
             : '';
-
-          let pillsHtml = '<div class="ordo-pills-row">';
-          pillsHtml += '<span class="ordo-pill">Gloria: ' + (hasGloria ? 'Ja' : 'Nee') + '</span>';
-          pillsHtml += '<span class="ordo-pill">Credo: ' + (hasCredo ? 'Ja' : 'Nee') + '</span>';
-          if (fastingText) {
-            pillsHtml += '<span class="ordo-pill fasting">' + fastingText + '</span>';
-          }
-          pillsHtml += '</div>';
-
-          let readingsHtml = '';
-          const rds = liveOrdo.readings || {};
-          const parts = [];
-          if (rds.first) parts.push("1e: " + rds.first);
-          if (rds.psalm) parts.push("Ps: " + rds.psalm);
-          if (rds.second) parts.push("2e: " + rds.second);
-          if (rds.gospel) parts.push("Ev: " + rds.gospel);
-          if (parts.length > 0) {
-            const bibleQuery = encodeURIComponent(rds.gospel || rds.first);
-            readingsHtml = '<div class="center-readings"><strong>Lezingen:</strong> ' + parts.join(" &bull; ") +
-              ' <a href="https://www.debijbel.nl/bijbel/NBV21/' + bibleQuery + '" target="_blank" rel="noopener">Lees &rarr;</a></div>';
-          }
 
           return '<div class="day-center-card" style="border-top-color:' + topBorder + ';">' +
             '<div class="center-top">' +
@@ -1948,8 +1814,6 @@
               '<div class="center-season">' + item.season + '</div>' +
               noteHtml +
             '</div>' +
-            pillsHtml +
-            readingsHtml +
             secHtml +
             '<button type="button" class="prayer-toggle-btn" onclick="togglePrayerDrawer()">Gebed, Rozenkrans &amp; Getijden</button>' +
           '</div>';
@@ -1970,6 +1834,43 @@
           '</div>' +
         '</button>';
       }).join("");
+
+      // Vul de overzichtelijke Ordo-balk direct onder de weekbalk voor Vandaag
+      const todayItem = timelineDays[3];
+      if (todayItem && ordoStrip) {
+        const isoKey = formatIsoDate(todayItem.dateObj);
+        const liveOrdo = liveOrdoDays[isoKey] || {};
+        const localOrdo = computeLocalOrdo(todayItem.dateObj, todayItem.seasonKey, todayItem.rank, todayItem.title);
+        const fastingText = liveOrdo.fasting || localOrdo.fasting;
+        const hasGloria = typeof liveOrdo.gloria === "boolean" ? liveOrdo.gloria : localOrdo.gloria;
+        const hasCredo = typeof liveOrdo.credo === "boolean" ? liveOrdo.credo : localOrdo.credo;
+
+        let pillsHtml = '<div class="ordo-pills-row">';
+        pillsHtml += '<span class="ordo-pill">Gloria: ' + (hasGloria ? 'Ja' : 'Nee') + '</span>';
+        pillsHtml += '<span class="ordo-pill">Credo: ' + (hasCredo ? 'Ja' : 'Nee') + '</span>';
+        if (fastingText) {
+          pillsHtml += '<span class="ordo-pill fasting">' + fastingText + '</span>';
+        }
+        pillsHtml += '</div>';
+
+        const rds = liveOrdo.readings || {};
+        const parts = [];
+        if (rds.first) parts.push("1e: " + rds.first);
+        if (rds.psalm) parts.push("Ps: " + rds.psalm);
+        if (rds.second) parts.push("2e: " + rds.second);
+        if (rds.gospel) parts.push("Ev: " + rds.gospel);
+
+        let readingsHtml = '';
+        if (parts.length > 0) {
+          const bibleQuery = encodeURIComponent(rds.gospel || rds.first);
+          readingsHtml = '<div class="ordo-readings"><strong>Mislezingen:</strong> ' + parts.join(" &bull; ") +
+            ' <a href="https://www.debijbel.nl/bijbel/NBV21/' + bibleQuery + '" target="_blank" rel="noopener">Lees in Bijbel &rarr;</a></div>';
+        } else {
+          readingsHtml = '<div class="ordo-readings"><a href="https://www.kerknet.be/liturgie-van-de-dag" target="_blank" rel="noopener">Bekijk de mislezingen van vandaag &rarr;</a></div>';
+        }
+
+        ordoStrip.innerHTML = pillsHtml + readingsHtml;
+      }
 
       if (selectedSideIndex !== null && timelineDays[selectedSideIndex]) {
         const sel = timelineDays[selectedSideIndex];
@@ -2062,58 +1963,68 @@
       });
     }
 
-    const feeds = [
+    const feedGroups = [
       {
-        name: "Alle kerken (compleet overzicht)",
-        address: "Haarlem, Bloemendaal, Overveen, Aerdenhout & Zandvoort",
-        file: "rkhaarlem.ics",
-        featured: true
+        label: "Totaaloverzicht & Liturgie",
+        items: [
+          {
+            name: "Alle kerken (compleet overzicht)",
+            address: "Haarlem, Bloemendaal, Overveen, Aerdenhout & Zandvoort",
+            file: "rkhaarlem.ics",
+            featured: true
+          },
+          {
+            name: "Liturgische Jaarkalender (365 dagen)",
+            address: "Alle hoogfeesten, gedachtenissen, mislezingen, vastendagen & liturgische kleuren",
+            file: "liturgische-kalender.ics",
+            liturgyFeed: true
+          },
+          {
+            name: "English Mass / Engelstalige vieringen",
+            address: "Alle Engelstalige vieringen binnen het parochieverband",
+            file: "english-mass.ics"
+          }
+        ]
       },
       {
-        name: "Kathedrale Basiliek St. Bavo",
-        address: "Leidsevaart 146, Haarlem • Incl. doordeweekse missen & Angelusgebed",
-        file: "st-bavo-kathedraal.ics"
-      },
-      {
-        name: "St. Josephkerk",
-        address: "Jansstraat 43, Haarlem Centrum",
-        file: "st-joseph.ics"
-      },
-      {
-        name: "Moeder van de Verlosser",
-        address: "Professor Eijkmanlaan 48, Haarlem Schalkwijk",
-        file: "moeder-van-de-verlosser.ics"
-      },
-      {
-        name: "H. Drie-Eenheid",
-        address: "Zomerzorgerlaan 32, Bloemendaal",
-        file: "drie-eenheid-bloemendaal.ics"
-      },
-      {
-        name: "O.L.V. Onbevlekt Ontvangen",
-        address: "Korte Zijlweg 7, Overveen",
-        file: "olv-overveen.ics"
-      },
-      {
-        name: "H. Antonius (Aerdenhout)",
-        address: "Sparrenlaan 9, Aerdenhout",
-        file: "antonius-aerdenhout.ics"
-      },
-      {
-        name: "St. Agatha",
-        address: "Grote Krocht 45, Zandvoort",
-        file: "st-agatha-zandvoort.ics"
-      },
-      {
-        name: "English Mass / Engelstalige vieringen",
-        address: "Alle Engelstalige vieringen binnen het parochieverband",
-        file: "english-mass.ics"
-      },
-      {
-        name: "Liturgische Jaarkalender (365 dagen)",
-        address: "Alle hoogfeesten, gedachtenissen, mislezingen, vastendagen & liturgische kleuren",
-        file: "liturgische-kalender.ics",
-        liturgyFeed: true
+        label: "Parochiekerken per locatie",
+        items: [
+          {
+            name: "Kathedrale Basiliek St. Bavo",
+            address: "Leidsevaart 146, Haarlem • Incl. doordeweekse missen & Angelusgebed",
+            file: "st-bavo-kathedraal.ics"
+          },
+          {
+            name: "St. Josephkerk",
+            address: "Jansstraat 43, Haarlem Centrum",
+            file: "st-joseph.ics"
+          },
+          {
+            name: "Moeder van de Verlosser",
+            address: "Professor Eijkmanlaan 48, Haarlem Schalkwijk",
+            file: "moeder-van-de-verlosser.ics"
+          },
+          {
+            name: "H. Drie-Eenheid",
+            address: "Zomerzorgerlaan 32, Bloemendaal",
+            file: "drie-eenheid-bloemendaal.ics"
+          },
+          {
+            name: "O.L.V. Onbevlekt Ontvangen",
+            address: "Korte Zijlweg 7, Overveen",
+            file: "olv-overveen.ics"
+          },
+          {
+            name: "H. Antonius (Aerdenhout)",
+            address: "Sparrenlaan 9, Aerdenhout",
+            file: "antonius-aerdenhout.ics"
+          },
+          {
+            name: "St. Agatha",
+            address: "Grote Krocht 45, Zandvoort",
+            file: "st-agatha-zandvoort.ics"
+          }
+        ]
       }
     ];
 
@@ -2230,38 +2141,50 @@
       const list = document.getElementById("list");
       list.innerHTML = "";
 
-      feeds.forEach(function(f) {
-        const httpsUrl = httpsBase + f.file;
-        const summary = liveData && liveData.feeds ? liveData.feeds[f.file] : null;
+      feedGroups.forEach(function(group) {
+        const groupSection = document.createElement("section");
+        groupSection.className = "feed-group";
 
-        let pillHtml = "";
-        if (summary) {
-          if (summary.next_time && summary.next_title) {
-            pillHtml = '<span class="next-pill">Eerstvolgende: ' + summary.next_time + ' — ' + summary.next_title + '</span>';
-          } else {
-            pillHtml = '<span class="next-pill empty">Momenteel geen reguliere vieringen op het rooster</span>';
+        const heading = document.createElement("div");
+        heading.className = "section-label";
+        heading.textContent = group.label;
+        groupSection.appendChild(heading);
+
+        group.items.forEach(function(f) {
+          const httpsUrl = httpsBase + f.file;
+          const summary = liveData && liveData.feeds ? liveData.feeds[f.file] : null;
+
+          let pillHtml = "";
+          if (summary) {
+            if (summary.next_time && summary.next_title) {
+              pillHtml = '<span class="next-pill">Eerstvolgende: ' + summary.next_time + ' — ' + summary.next_title + '</span>';
+            } else {
+              pillHtml = '<span class="next-pill empty">Momenteel geen reguliere vieringen op het rooster</span>';
+            }
           }
-        }
 
-        const extraClass = f.featured ? " featured" : (f.liturgyFeed ? " liturgy-feed" : "");
-        const div = document.createElement("div");
-        div.className = "card" + extraClass;
-        div.innerHTML =
-          '<div class="church-info">' +
-            '<span class="church-name">' + f.name + '</span>' +
-            '<span class="church-address">' + f.address + '</span>' +
-            pillHtml +
-          '</div>' +
-          '<div class="actions">' +
-            '<button type="button" class="btn-action secondary" onclick="copyLink(\'' + httpsUrl + '\', this)">Kopieer link</button>' +
-            '<a class="btn" href="' + httpsUrl + '" download="' + f.file + '">Download .ics</a>' +
-          '</div>';
-        list.appendChild(div);
+          const extraClass = f.featured ? " featured" : (f.liturgyFeed ? " liturgy-feed" : "");
+          const div = document.createElement("div");
+          div.className = "card" + extraClass;
+          div.innerHTML =
+            '<div class="church-info">' +
+              '<span class="church-name">' + f.name + '</span>' +
+              '<span class="church-address">' + f.address + '</span>' +
+              pillHtml +
+            '</div>' +
+            '<div class="actions">' +
+              '<button type="button" class="btn-action secondary" onclick="copyLink(\'' + httpsUrl + '\', this)">Kopieer link</button>' +
+              '<a class="btn" href="' + httpsUrl + '" download="' + f.file + '">Download .ics</a>' +
+            '</div>';
+          groupSection.appendChild(div);
+        });
+
+        list.appendChild(groupSection);
       });
     }
 
     allSaintsRegistry = buildDefaultSaintsList();
-    renderSaintsList(allSaintsRegistry);
+    renderSaintsList(allSaintsRegistry.slice(0, 5), false);
 
     try {
       loadLiturgicalTimeline();
@@ -2325,8 +2248,8 @@
           ul.innerHTML = data.upcoming.slice(0, 9).map(function(ev) {
             return '<li class="upcoming-item">' +
               '<strong>' + ev.time + '</strong>' +
-              '<span>' + ev.title + '</span>' +
-              '<small>' + ev.location + '</small>' +
+              '<span class="upcoming-church">' + ev.location + '</span>' +
+              '<small>' + ev.title + '</small>' +
             '</li>';
           }).join("");
           box.style.display = "block";
