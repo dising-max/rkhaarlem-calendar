@@ -3,20 +3,20 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270809
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Teresia Benedicta van het Kruis (Edith Stein)\, patrones van Europa\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Teresia Benedicta van het Kruis (Edith Stein)\, patrones van Europa (Rood)
 UID:liturgy-20270809@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270714
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Camillus de Lellis\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Camillus de Lellis\, priester (Wit)
 UID:liturgy-20270714@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270402
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Franciscus van Paola\, kluizenaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Franciscus van Paola\, kluizenaar (Wit)
 UID:liturgy-20270402@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -39,8 +39,8 @@ UID:liturgy-20270626@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270531
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Maria Visitatie (Maria Bezoek)\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Maria Visitatie (Maria Bezoek) (Wit)
 UID:liturgy-20270531@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -57,8 +57,8 @@ UID:liturgy-20270409@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271124
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Andreas Dung-Lac en gezellen\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Andreas Dung-Lac en gezellen\, martelaren (Rood)
 UID:liturgy-20271124@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -105,14 +105,14 @@ UID:liturgy-20271111@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270912
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Allerheiligste Naam van Maria\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Allerheiligste Naam van Maria (Wit)
 UID:liturgy-20270912@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270131
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johannes Bosco\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes Bosco\, priester (Wit)
 UID:liturgy-20270131@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -123,26 +123,26 @@ UID:liturgy-20270226@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261229
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Kersttijd (Wit)
+DESCRIPTION:Liturgische dag: H. Thomas Becket\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Thomas Becket\, bisschop en martelaar (Rood)
 UID:liturgy-20261229@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270525
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Beda de Eerbiedwaardige / H. Gregorius VII / H. Maria Magdalena de' Pazzi\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Beda de Eerbiedwaardige / H. Gregorius VII / H. Maria Magdalena de' Pazzi (Wit)
 UID:liturgy-20270525@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270430
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Pius V\, paus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Pius V\, paus (Wit)
 UID:liturgy-20270430@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270308
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johannes de Deo\, kloosterstichter\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes de Deo\, kloosterstichter (Wit)
 UID:liturgy-20270308@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -153,32 +153,32 @@ UID:liturgy-20270213@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271023
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johannes van Capestrano\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes van Capestrano\, priester (Wit)
 UID:liturgy-20271023@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271118
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Kerkwijding van de Basilieken van Sint-Pieter en Sint-Paulus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Kerkwijding van de Basilieken van Sint-Pieter en Sint-Paulus (Wit)
 UID:liturgy-20271118@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270919
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Januarius\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Januarius\, bisschop en martelaar (Rood)
 UID:liturgy-20270919@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261216
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van de Advent\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van de Advent\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 45\,6b-8.18.21b-25.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 7\,19-23.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria van de Advent (Paars)
 UID:liturgy-20261216@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270824
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Bartolomeüs\, apostel\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Bartolomeüs\, apostel (Rood)
 UID:liturgy-20270824@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -189,8 +189,8 @@ UID:liturgy-20270607@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270512
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Nereus en Achilleus / H. Pancratius\, martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Nereus en Achilleus / H. Pancratius\, martelaar (Rood)
 UID:liturgy-20270512@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -207,8 +207,8 @@ UID:liturgy-20271010@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270811
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Clara\, maagd\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Clara\, maagd (Wit)
 UID:liturgy-20270811@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -219,8 +219,8 @@ UID:liturgy-20270906@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270125
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Bekering van de H. apostel Paulus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Bekering van de H. apostel Paulus (Wit)
 UID:liturgy-20270125@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -231,8 +231,8 @@ UID:liturgy-20270519@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270424
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Fidelis van Sigmaringen\, priester en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Fidelis van Sigmaringen\, priester en martelaar (Rood)
 UID:liturgy-20270424@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -249,8 +249,8 @@ UID:liturgy-20270207@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271017
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Ignatius van Antiochië\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Ignatius van Antiochië\, bisschop en martelaar (Rood)
 UID:liturgy-20271017@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -261,8 +261,8 @@ UID:liturgy-20270818@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270723
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Birgitta van Zweden\, kloosterlinge\, patrones van Europa\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Birgitta van Zweden\, kloosterlinge\, patrones van Europa (Wit)
 UID:liturgy-20270723@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -273,8 +273,8 @@ UID:liturgy-20270506@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270411
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Stanislaus\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Stanislaus\, bisschop en martelaar (Rood)
 UID:liturgy-20270411@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -285,8 +285,8 @@ UID:liturgy-20271004@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270805
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Kerkwijding van de Basiliek van Santa Maria Maggiore\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Kerkwijding van de Basiliek van Santa Maria Maggiore (Wit)
 UID:liturgy-20270805@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -321,8 +321,8 @@ UID:liturgy-20270106@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261231
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Kersttijd (Wit)
+DESCRIPTION:Liturgische dag: H. Silvester I\, paus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Silvester I\, paus (Wit)
 UID:liturgy-20261231@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -333,8 +333,8 @@ UID:liturgy-20270717@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270622
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Paulinus van Nola / HH. John Fisher en Thomas More\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Paulinus van Nola / HH. John Fisher en Thomas More\, martelaren (Rood)
 UID:liturgy-20270622@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -357,14 +357,14 @@ UID:liturgy-20271120@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270921
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Matteüs\, apostel en evangelist\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Matteüs\, apostel en evangelist (Rood)
 UID:liturgy-20270921@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270704
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Elisabeth van Portugal\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Elisabeth van Portugal (Wit)
 UID:liturgy-20270704@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -381,14 +381,14 @@ UID:liturgy-20270629@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270317
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Patricius (Saint Patrick)\, bisschop\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Patricius (Saint Patrick)\, bisschop (Wit)
 UID:liturgy-20270317@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270222
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Sint-Petrus' Stoel\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Sint-Petrus' Stoel (Wit)
 UID:liturgy-20270222@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -399,8 +399,8 @@ UID:liturgy-20271127@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270928
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Wenceslaus / HH. Laurentius Ruiz en gezellen\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Wenceslaus / HH. Laurentius Ruiz en gezellen (Rood)
 UID:liturgy-20270928@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -423,8 +423,8 @@ UID:liturgy-20270521@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270304
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Casimir\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Casimir (Wit)
 UID:liturgy-20270304@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -435,26 +435,26 @@ UID:liturgy-20271114@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270820
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Bernardus\, abt en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Bernardus\, abt en kerkleraar (Wit)
 UID:liturgy-20270820@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Lezing uit het boek Jezus Sirach 48\,1-4.9-11.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 17\,10-13.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
+DESCRIPTION:Liturgische dag: O.L. Vrouw van Guadalupe\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Lezing uit het boek Jezus Sirach 48\,1-4.9-11.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 17\,10-13.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:O.L. Vrouw van Guadalupe (Wit)
 UID:liturgy-20261212@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270915
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van september\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: O.L. Vrouw van Smarten\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\nBoete / Onthouding: Quatertemperdag van september\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:O.L. Vrouw van Smarten (Wit)
 UID:liturgy-20270915@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270603
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Carolus Lwanga en gezellen\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Carolus Lwanga en gezellen\, martelaren (Rood)
 UID:liturgy-20270603@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -477,8 +477,8 @@ UID:liturgy-20270528@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270121
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Agnes\, maagd en martelares\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Agnes\, maagd en martelares (Rood)
 UID:liturgy-20270121@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -495,8 +495,8 @@ UID:liturgy-20271026@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270827
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Monica\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Monica (Wit)
 UID:liturgy-20270827@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -519,8 +519,8 @@ UID:liturgy-20270420@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270203
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Blasius\, bisschop en martelaar / H. Ansgarius\, bisschop\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Blasius\, bisschop en martelaar / H. Ansgarius\, bisschop (Rood)
 UID:liturgy-20270203@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -543,32 +543,32 @@ UID:liturgy-20261206@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270909
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Petrus Claver\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Petrus Claver\, priester (Wit)
 UID:liturgy-20270909@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270814
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Maximiliaan Maria Kolbe\, priester en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Maximiliaan Maria Kolbe\, priester en martelaar (Rood)
 UID:liturgy-20270814@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270502
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Athanasius\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Athanasius\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270502@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270128
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Thomas van Aquino\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Thomas van Aquino\, priester en kerkleraar (Wit)
 UID:liturgy-20270128@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270801
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Alfonsus van Liguori\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Alfonsus van Liguori\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270801@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -585,8 +585,8 @@ UID:liturgy-20270115@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270726
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Joachim en Anna\, ouders van de H. Maagd Maria\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Joachim en Anna\, ouders van de H. Maagd Maria (Wit)
 UID:liturgy-20270726@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -597,38 +597,38 @@ UID:liturgy-20270509@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270414
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Lidwina van Schiedam\, maagd\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Lidwina van Schiedam\, maagd (Wit)
 UID:liturgy-20270414@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270102
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Kersttijd (Wit)
+DESCRIPTION:Liturgische dag: HH. Basilius de Grote en Gregorius van Nazianze\, bisschoppen en kerkleraren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Basilius de Grote en Gregorius van Nazianze\, bisschoppen en kerkleraren (Wit)
 UID:liturgy-20270102@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270930
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Hiëronymus\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Hiëronymus\, priester en kerkleraar (Wit)
 UID:liturgy-20270930@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271007
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: O.L. Vrouw van de Rozenkrans\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:O.L. Vrouw van de Rozenkrans (Wit)
 UID:liturgy-20271007@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270808
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Dominicus\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Dominicus\, priester (Wit)
 UID:liturgy-20270808@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270713
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Hendrik\, keizer\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Hendrik\, keizer (Wit)
 UID:liturgy-20270713@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -675,14 +675,14 @@ UID:liturgy-20270408@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271123
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Clemens I\, paus / H. Columbanus\, abt\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Clemens I\, paus / H. Columbanus\, abt (Rood)
 UID:liturgy-20271123@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261221
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
+DESCRIPTION:Liturgische dag: H. Petrus Canisius\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Petrus Canisius\, priester en kerkleraar (Wit)
 UID:liturgy-20261221@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -705,8 +705,8 @@ UID:liturgy-20270612@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271110
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Leo de Grote\, paus en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Leo de Grote\, paus en kerkleraar (Wit)
 UID:liturgy-20271110@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -741,8 +741,8 @@ UID:liturgy-20270524@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270619
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Romualdus\, abt\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Romualdus\, abt (Wit)
 UID:liturgy-20270619@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -759,8 +759,8 @@ UID:liturgy-20270307@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271022
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johannes Paulus II\, paus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes Paulus II\, paus (Wit)
 UID:liturgy-20271022@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -771,7 +771,7 @@ UID:liturgy-20271117@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261215
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit de profeet Sefanja) 3\,1-2.9-13.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 21\,28-32.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria van de Advent (Paars)
 UID:liturgy-20261215@rkhaarlem.nl
 END:VEVENT
@@ -783,14 +783,14 @@ UID:liturgy-20270918@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270823
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Rosa van Lima\, maagd\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Rosa van Lima\, maagd (Wit)
 UID:liturgy-20270823@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270606
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Norbertus\, bisschop\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Norbertus\, bisschop (Wit)
 UID:liturgy-20270606@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -801,14 +801,14 @@ UID:liturgy-20270511@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271104
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Carolus Borromeus\, bisschop\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Carolus Borromeus\, bisschop (Wit)
 UID:liturgy-20271104@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270810
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Laurentius\, diaken en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Laurentius\, diaken en martelaar (Rood)
 UID:liturgy-20270810@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -825,8 +825,8 @@ UID:liturgy-20270219@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270124
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Franciscus van Sales\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Franciscus van Sales\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270124@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -837,20 +837,20 @@ UID:liturgy-20271029@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270518
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johannes I\, paus en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes I\, paus en martelaar (Rood)
 UID:liturgy-20270518@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270423
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Georgius (Sint-Joris)\, martelaar / H. Adalbert\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Georgius (Sint-Joris)\, martelaar / H. Adalbert (Rood)
 UID:liturgy-20270423@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270206
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Paulus Miki en gezellen\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Paulus Miki en gezellen\, martelaren (Rood)
 UID:liturgy-20270206@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -861,8 +861,8 @@ UID:liturgy-20270111@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271016
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Hedwig / H. Margareta Maria Alacoque\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Hedwig / H. Margareta Maria Alacoque (Wit)
 UID:liturgy-20271016@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -873,8 +873,8 @@ UID:liturgy-20270817@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261209
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 40\,25-31.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 11\,28-30.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
+DESCRIPTION:Liturgische dag: H. Juan Diego Cuauhtlatoatzin\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 40\,25-31.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 11\,28-30.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Juan Diego Cuauhtlatoatzin (Wit)
 UID:liturgy-20261209@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -903,8 +903,8 @@ UID:liturgy-20271003@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270804
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johannes Maria Vianney (Pastoor van Ars)\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes Maria Vianney (Pastoor van Ars)\, priester (Wit)
 UID:liturgy-20270804@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -915,8 +915,8 @@ UID:liturgy-20270118@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270729
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Marta\, Maria en Lazarus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Marta\, Maria en Lazarus (Wit)
 UID:liturgy-20270729@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -945,32 +945,32 @@ UID:liturgy-20261230@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270716
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: O.L. Vrouw van de berg Karmel\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:O.L. Vrouw van de berg Karmel (Wit)
 UID:liturgy-20270716@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270621
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Aloysius Gonzaga\, kloosterling\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Aloysius Gonzaga\, kloosterling (Wit)
 UID:liturgy-20270621@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270404
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Isidorus\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Isidorus\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270404@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270920
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Andreas Kim Taegon\, Paulus Chong Hasang en gezellen\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Andreas Kim Taegon\, Paulus Chong Hasang en gezellen\, martelaren (Rood)
 UID:liturgy-20270920@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270703
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Thomas\, apostel\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Thomas\, apostel (Rood)
 UID:liturgy-20270703@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -987,8 +987,8 @@ UID:liturgy-20271201@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270628
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Ireneüs\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Ireneüs\, bisschop en martelaar (Rood)
 UID:liturgy-20270628@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -999,8 +999,8 @@ UID:liturgy-20270316@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270221
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Petrus Damiani\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Petrus Damiani\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270221@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1017,8 +1017,8 @@ UID:liturgy-20271126@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270927
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Vincentius a Paulo\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Vincentius a Paulo\, priester (Wit)
 UID:liturgy-20270927@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1035,8 +1035,8 @@ UID:liturgy-20270615@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270520
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Bernardinus van Siena\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Bernardinus van Siena\, priester (Wit)
 UID:liturgy-20270520@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1053,20 +1053,20 @@ UID:liturgy-20271113@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261211
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 48\,17-19.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 11\,16-19.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
+DESCRIPTION:Liturgische dag: H. Damasus I\, paus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 48\,17-19.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 11\,16-19.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Damasus I\, paus (Wit)
 UID:liturgy-20261211@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270914
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Kruisverheffing\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Kruisverheffing (Rood)
 UID:liturgy-20270914@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270602
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Marcellinus en Petrus\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Marcellinus en Petrus\, martelaren (Rood)
 UID:liturgy-20270602@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1083,14 +1083,14 @@ UID:liturgy-20270901@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270527
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Augustinus van Canterbury\, bisschop\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Augustinus van Canterbury\, bisschop (Wit)
 UID:liturgy-20270527@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270120
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Fabianus\, paus\, en Sebastianus\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Fabianus\, paus\, en Sebastianus\, martelaren (Rood)
 UID:liturgy-20270120@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1113,14 +1113,14 @@ UID:liturgy-20270826@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261218
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag) • Quatertemperdag van de Advent\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag) • Quatertemperdag van de Advent\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jeremia 23\,5-8.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 1\,18-24.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria van de Advent (Paars)
 UID:liturgy-20261218@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270731
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Ignatius van Loyola\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Ignatius van Loyola\, priester (Wit)
 UID:liturgy-20270731@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1131,14 +1131,14 @@ UID:liturgy-20270514@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270609
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Efrem de Syriër\, diaken en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Efrem de Syriër\, diaken en kerkleraar (Wit)
 UID:liturgy-20270609@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270202
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Opdracht van de Heer (Maria Lichtmis)\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Opdracht van de Heer (Maria Lichtmis) (Wit)
 UID:liturgy-20270202@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1161,26 +1161,26 @@ UID:liturgy-20261205@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270908
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Maria Geboorte\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Maria Geboorte (Wit)
 UID:liturgy-20270908@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270813
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Pontianus\, paus\, en Hippolytus\, priester\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Pontianus\, paus\, en Hippolytus\, priester\, martelaren (Rood)
 UID:liturgy-20270813@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270127
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Angela Merici\, maagd\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Angela Merici\, maagd (Wit)
 UID:liturgy-20270127@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270501
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Jozef\, arbeider\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Jozef\, arbeider (Wit)
 UID:liturgy-20270501@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1209,26 +1209,26 @@ UID:liturgy-20270114@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271019
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Johannes de Brébeuf\, Isaak Jogues en gezellen / H. Paulus van het Kruis\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Johannes de Brébeuf\, Isaak Jogues en gezellen / H. Paulus van het Kruis (Rood)
 UID:liturgy-20271019@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270725
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Jakobus\, apostel\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Ja\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Jakobus\, apostel (Rood)
 UID:liturgy-20270725@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270630
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Eerste martelaren van de Kerk van Rome\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Eerste martelaren van de Kerk van Rome (Rood)
 UID:liturgy-20270630@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270413
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Martinus I\, paus en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Martinus I\, paus en martelaar (Rood)
 UID:liturgy-20270413@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1245,14 +1245,14 @@ UID:liturgy-20270101@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271006
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Bruno\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Bruno\, priester (Wit)
 UID:liturgy-20271006@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270807
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Sixtus II en gezellen / H. Cajetanus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Sixtus II en gezellen / H. Cajetanus (Rood)
 UID:liturgy-20270807@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1287,8 +1287,8 @@ UID:liturgy-20270624@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270407
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johannes Baptist de la Salle\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes Baptist de la Salle\, priester (Wit)
 UID:liturgy-20270407@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1299,8 +1299,8 @@ UID:liturgy-20270312@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271122
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Cecilia\, maagd en martelares\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Cecilia\, maagd en martelares (Rood)
 UID:liturgy-20271122@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1311,20 +1311,20 @@ UID:liturgy-20261220@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270923
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Pius van Pietrelcina (Pater Pio)\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Pius van Pietrelcina (Pater Pio)\, priester (Wit)
 UID:liturgy-20270923@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270706
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Maria Goretti\, maagd en martelares\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Maria Goretti\, maagd en martelares (Rood)
 UID:liturgy-20270706@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270611
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Barnabas\, apostel\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Barnabas\, apostel (Rood)
 UID:liturgy-20270611@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1371,8 +1371,8 @@ UID:liturgy-20270618@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270211
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: O.L. Vrouw van Lourdes\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:O.L. Vrouw van Lourdes (Wit)
 UID:liturgy-20270211@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1389,26 +1389,26 @@ UID:liturgy-20271021@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271116
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Margareta van Schotland / H. Gertrudis\, maagd\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Margareta van Schotland / H. Gertrudis\, maagd (Wit)
 UID:liturgy-20271116@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261214
-DESCRIPTION:Liturgische dag: H. Johannes van het Kruis\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Lezing uit het boek Numeri 24\,2-7.15-17a.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: H. Johannes van het Kruis\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Lezing uit het boek Numeri 24\,2-7.15-17a.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 21\,23-27.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Johannes van het Kruis\, priester en kerkleraar (Wit)
 UID:liturgy-20261214@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270917
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag) • Quatertemperdag van september\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Robertus Bellarminus / H. Hildegard van Bingen / H. Lambertus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag) • Quatertemperdag van september\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Robertus Bellarminus / H. Hildegard van Bingen / H. Lambertus (Wit)
 UID:liturgy-20270917@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270822
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Maria Koningin\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Maria Koningin (Wit)
 UID:liturgy-20270822@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1425,8 +1425,8 @@ UID:liturgy-20270510@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271103
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Martinus de Porres\, kloosterling / H. Hubertus\, bisschop\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Martinus de Porres\, kloosterling / H. Hubertus\, bisschop (Wit)
 UID:liturgy-20271103@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1449,14 +1449,14 @@ UID:liturgy-20270123@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271028
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Simon en Judas\, apostelen\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Simon en Judas\, apostelen (Rood)
 UID:liturgy-20271028@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270829
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Marteldood van de H. Johannes de Doper\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Marteldood van de H. Johannes de Doper (Rood)
 UID:liturgy-20270829@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1485,8 +1485,8 @@ UID:liturgy-20270110@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271015
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Teresia van Avila\, maagd en kerklerares\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Teresia van Avila\, maagd en kerklerares (Wit)
 UID:liturgy-20271015@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1497,14 +1497,14 @@ UID:liturgy-20261208@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270816
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Stefanus van Hongarije\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Stefanus van Hongarije (Wit)
 UID:liturgy-20270816@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270721
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Laurentius van Brindisi\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Laurentius van Brindisi\, priester en kerkleraar (Wit)
 UID:liturgy-20270721@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1515,8 +1515,8 @@ UID:liturgy-20270504@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271002
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Engelbewaarders\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Engelbewaarders (Wit)
 UID:liturgy-20271002@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1533,8 +1533,8 @@ UID:liturgy-20270429@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270117
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Antonius\, abt\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Antonius\, abt (Wit)
 UID:liturgy-20270117@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1563,14 +1563,14 @@ UID:liturgy-20270104@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271009
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Dionysius en gezellen / H. Johannes Leonardi\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Dionysius en gezellen / H. Johannes Leonardi (Rood)
 UID:liturgy-20271009@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270715
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Bonaventura\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Bonaventura\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270715@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1599,8 +1599,8 @@ UID:liturgy-20270702@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270627
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Cyrillus van Alexandrië\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Cyrillus van Alexandrië\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270627@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1623,20 +1623,20 @@ UID:liturgy-20271030@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271125
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Catharina van Alexandrië\, maagd en martelares\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Catharina van Alexandrië\, maagd en martelares (Rood)
 UID:liturgy-20271125@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270926
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Cosmas en Damianus\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Cosmas en Damianus\, martelaren (Rood)
 UID:liturgy-20270926@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261223
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van de Advent\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
+DESCRIPTION:Liturgische dag: H. Johannes van Kenty\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Quatertemperdag van de Advent\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes van Kenty\, priester (Wit)
 UID:liturgy-20261223@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1665,26 +1665,26 @@ UID:liturgy-20270302@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271112
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Josafat\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Josafat\, bisschop en martelaar (Rood)
 UID:liturgy-20271112@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261210
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 41\,13-20.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 11\,11-15.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
+DESCRIPTION:Liturgische dag: O.L. Vrouw van Loreto\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 41\,13-20.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 11\,11-15.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:O.L. Vrouw van Loreto (Wit)
 UID:liturgy-20261210@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270913
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johannes Chrysostomus\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes Chrysostomus\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270913@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270601
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Justinus\, martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Justinus\, martelaar (Rood)
 UID:liturgy-20270601@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1695,20 +1695,20 @@ UID:liturgy-20270227@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270526
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Filippus Neri\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Filippus Neri\, priester (Wit)
 UID:liturgy-20270526@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270309
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Francisca van Rome\, kloosterlinge\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Francisca van Rome\, kloosterlinge (Wit)
 UID:liturgy-20270309@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270214
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Cyrillus en Methodius\, patronen van Europa\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Cyrillus en Methodius\, patronen van Europa (Wit)
 UID:liturgy-20270214@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1719,32 +1719,32 @@ UID:liturgy-20271119@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271024
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Antonius Maria Claret\, bisschop\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Antonius Maria Claret\, bisschop (Wit)
 UID:liturgy-20271024@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270825
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Lodewijk / H. Jozef van Calasanz\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Lodewijk / H. Jozef van Calasanz (Wit)
 UID:liturgy-20270825@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261217
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit het boek Genesis 49\,2.8-10.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 1\,1-17.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria van de Advent (Paars)
 UID:liturgy-20261217@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270730
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Petrus Chrysologus\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Petrus Chrysologus\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270730@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270513
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: O.L. Vrouw van Fatima / H. Servatius\, bisschop\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:O.L. Vrouw van Fatima / H. Servatius\, bisschop (Wit)
 UID:liturgy-20270513@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1761,8 +1761,8 @@ UID:liturgy-20270201@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271011
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johannes XXIII\, paus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes XXIII\, paus (Wit)
 UID:liturgy-20271011@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1773,8 +1773,8 @@ UID:liturgy-20271106@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
-DESCRIPTION:Liturgische dag: H. Johannes van Damascus\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 29\,17-24.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 9\,27-31.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:H. Johannes van Damascus\, priester en kerkleraar (Paars)
+DESCRIPTION:Liturgische dag: H. Johannes van Damascus\, priester en kerkleraar / H. Barbara\, martelares\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 29\,17-24.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 9\,27-31.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes van Damascus\, priester en kerkleraar / H. Barbara\, martelares (Paars)
 UID:liturgy-20261204@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1785,14 +1785,14 @@ UID:liturgy-20270907@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270812
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johanna Francisca de Chantal\, kloosterlinge\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johanna Francisca de Chantal\, kloosterlinge (Wit)
 UID:liturgy-20270812@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270126
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Timoteüs en Titus\, bisschoppen\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Timoteüs en Titus\, bisschoppen (Wit)
 UID:liturgy-20270126@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1803,38 +1803,38 @@ UID:liturgy-20270330@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270425
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Marcus\, evangelist\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Ja\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Marcus\, evangelist (Rood)
 UID:liturgy-20270425@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270208
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Hiëronymus Emiliani / H. Jozefina Bakhita\, maagd\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Hiëronymus Emiliani / H. Jozefina Bakhita\, maagd (Wit)
 UID:liturgy-20270208@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270113
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Hilarius\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Hilarius\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270113@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271018
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Lucas\, evangelist\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Lucas\, evangelist (Rood)
 UID:liturgy-20271018@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270724
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Sharbel Makhlouf\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Sharbel Makhlouf\, priester (Wit)
 UID:liturgy-20270724@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270819
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Johannes Eudes\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes Eudes\, priester (Wit)
 UID:liturgy-20270819@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1851,20 +1851,20 @@ UID:liturgy-20270507@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271005
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Faustina Kowalska\, maagd\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Faustina Kowalska\, maagd (Wit)
 UID:liturgy-20271005@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270806
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Gedaanteverandering van de Heer\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Gedaanteverandering van de Heer (Wit)
 UID:liturgy-20270806@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270711
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Benedictus\, abt\, patroon van Europa\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Benedictus\, abt\, patroon van Europa (Wit)
 UID:liturgy-20270711@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1881,8 +1881,8 @@ UID:liturgy-20270324@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270107
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Kersttijd (Wit)
+DESCRIPTION:Liturgische dag: H. Raymundus van Peñafort\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Raymundus van Peñafort\, priester (Wit)
 UID:liturgy-20270107@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1911,8 +1911,8 @@ UID:liturgy-20270311@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271121
-DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Opdracht van de H. Maagd Maria\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Opdracht van de H. Maagd Maria (Wit)
 UID:liturgy-20271121@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1923,8 +1923,8 @@ UID:liturgy-20270922@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270705
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Antonius Maria Zaccaria\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Antonius Maria Zaccaria\, priester (Wit)
 UID:liturgy-20270705@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1941,14 +1941,14 @@ UID:liturgy-20271203@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270318
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Cyrillus van Jeruzalem\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Cyrillus van Jeruzalem\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270318@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270223
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Polycarpus\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Polycarpus\, bisschop en martelaar (Rood)
 UID:liturgy-20270223@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1971,8 +1971,8 @@ UID:liturgy-20261226@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270522
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Rita van Cascia\, kloosterlinge\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Rita van Cascia\, kloosterlinge (Wit)
 UID:liturgy-20270522@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -1983,8 +1983,8 @@ UID:liturgy-20270617@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270210
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Scholastica\, maagd\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Scholastica\, maagd (Wit)
 UID:liturgy-20270210@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -2001,26 +2001,26 @@ UID:liturgy-20271020@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271115
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Albertus de Grote\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Albertus de Grote\, bisschop en kerkleraar (Wit)
 UID:liturgy-20271115@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261213
-DESCRIPTION:Liturgische dag: Zondag van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Ja\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 61\,1-2a.10-11.\n- Tweede lezing: Uit de 1e brief van de heilige apostel Paulus aan de christenen van Tessalonica 5\,16-24.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Zondag van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Ja\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 61\,1-2a.10-11.\n- Tweede lezing: Uit de 1e brief van de heilige apostel Paulus aan de christenen van Tessalonica 5\,16-24.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 1\,6-8.19-28.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Zondag van de Advent (Paars)
 UID:liturgy-20261213@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270916
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Cornelius\, paus\, en Cyprianus\, bisschop\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Cornelius\, paus\, en Cyprianus\, bisschop\, martelaren (Rood)
 UID:liturgy-20270916@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270821
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Pius X\, paus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Pius X\, paus (Wit)
 UID:liturgy-20270821@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -2031,14 +2031,14 @@ UID:liturgy-20270604@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271102
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Allerzielen\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nRang: Gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Allerzielen (Paars)
 UID:liturgy-20271102@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270903
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Gregorius de Grote\, paus en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Gregorius de Grote\, paus en kerkleraar (Wit)
 UID:liturgy-20270903@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -2055,8 +2055,8 @@ UID:liturgy-20270217@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270122
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Vincentius\, diaken en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Vincentius\, diaken en martelaar (Rood)
 UID:liturgy-20270122@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -2067,8 +2067,8 @@ UID:liturgy-20271027@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270828
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Augustinus\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Augustinus\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270828@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -2079,8 +2079,8 @@ UID:liturgy-20270516@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270421
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Anselmus\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Anselmus\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270421@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -2091,14 +2091,14 @@ UID:liturgy-20270204@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271109
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: Kerkwijding van de Basiliek van Lateranen\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Kerkwijding van de Basiliek van Lateranen (Wit)
 UID:liturgy-20271109@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271014
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Callistus I\, paus en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Callistus I\, paus en martelaar (Rood)
 UID:liturgy-20271014@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -2115,14 +2115,14 @@ UID:liturgy-20261207@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270720
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Apollinaris\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Apollinaris\, bisschop en martelaar (Rood)
 UID:liturgy-20270720@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270503
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: HH. Filippus en Jakobus\, apostelen\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:HH. Filippus en Jakobus\, apostelen (Rood)
 UID:liturgy-20270503@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -2133,20 +2133,20 @@ UID:liturgy-20270129@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271001
-DESCRIPTION:Liturgische dag: H. Bavo\, patroon van het Bisdom Haarlem-Amsterdam\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Hoogfeest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:H. Bavo\, patroon van het Bisdom Haarlem-Amsterdam (Wit)
+DESCRIPTION:Liturgische dag: H. Bavo\, patroon van het Bisdom Haarlem-Amsterdam / H. Teresia van het Kind Jezus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Hoogfeest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Bavo\, patroon van het Bisdom Haarlem-Amsterdam / H. Teresia van het Kind Jezus (Wit)
 UID:liturgy-20271001@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270802
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Eusebius van Vercelli / H. Petrus Julianus Eymard\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Eusebius van Vercelli / H. Petrus Julianus Eymard (Wit)
 UID:liturgy-20270802@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270428
-DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria door het jaar (Groen)
+DESCRIPTION:Liturgische dag: H. Petrus Chanel / H. Louis-Marie Grignion de Montfort\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Petrus Chanel / H. Louis-Marie Grignion de Montfort (Wit)
 UID:liturgy-20270428@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
@@ -2181,8 +2181,8 @@ UID:liturgy-20271130@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270103
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Kersttijd (Wit)
+DESCRIPTION:Liturgische dag: Allerheiligste Naam van Jezus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Allerheiligste Naam van Jezus (Wit)
 UID:liturgy-20270103@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
