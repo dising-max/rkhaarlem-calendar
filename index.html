@@ -1763,7 +1763,7 @@
         if (data.upcoming && data.upcoming.length > 0) {
           const box = document.getElementById("upcoming-box");
           const ul = document.getElementById("upcoming-list");
-          ul.innerHTML = data.upcoming.slice(0, 4).map(function(ev) {
+          ul.innerHTML = data.upcoming.slice(0, 9).map(function(ev) {
             return '<li class="upcoming-item">' +
               '<strong>' + ev.time + '</strong>' +
               '<span>' + ev.title + '</span>' +
