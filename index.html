@@ -207,7 +207,7 @@
     /* 3-koloms Ordo-opzet rond de Liturgische Jaarcirkel */
     .wheel-layout {
       display: grid;
-      grid-template-columns: 230px minmax(340px, 430px) 1fr;
+      grid-template-columns: 240px minmax(340px, 430px) 1fr;
       gap: 24px;
       align-items: center;
     }
@@ -216,6 +216,50 @@
       display: flex;
       flex-direction: column;
       gap: 12px;
+    }
+
+    /* Kunstkaart voor Heilige / Feestdag (links naast de cirkel) */
+    .saint-art-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .saint-art-frame {
+      width: 100%;
+      height: 195px;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #eceae4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #dcd8ce;
+    }
+
+    .saint-art-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .saint-art-caption {
+      margin-top: 7px;
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 0.78rem;
+      line-height: 1.35;
+      color: var(--text-muted);
+    }
+
+    .saint-art-caption strong {
+      display: block;
+      color: var(--text-main);
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.79rem;
     }
 
     .side-section-header {
@@ -235,23 +279,29 @@
       margin: 0;
     }
 
-    .ordo-help-btn {
-      font-family: 'Roboto', Arial, sans-serif;
-      font-size: 0.76rem;
-      font-weight: 500;
-      color: var(--diocese-red);
+    /* Subtiel rond info-icoontje naast Ordo */
+    .info-icon-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid #cbd5e1;
       background: #ffffff;
-      border: 1px solid rgba(200, 16, 46, 0.35);
-      border-radius: 999px;
-      padding: 2px 9px;
+      color: var(--text-muted);
+      font-family: 'Droid Serif', Georgia, serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 0.8rem;
+      line-height: 1;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 4px;
-      transition: background 0.15s ease, color 0.15s ease;
+      justify-content: center;
+      padding: 0;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
     }
 
-    .ordo-help-btn:hover, .ordo-help-btn.active {
+    .info-icon-btn:hover, .info-icon-btn.active {
+      border-color: var(--diocese-red);
       background: var(--diocese-red);
       color: #ffffff;
     }
@@ -283,20 +333,20 @@
       margin: 0;
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      font-size: 0.84rem;
+      gap: 5px;
+      font-size: 0.8rem;
     }
 
     .season-legend-item {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       color: var(--text-main);
     }
 
     .season-dot {
-      width: 11px;
-      height: 11px;
+      width: 10px;
+      height: 10px;
       border-radius: 3px;
       flex-shrink: 0;
       border: 1px solid rgba(0, 0, 0, 0.18);
@@ -509,7 +559,7 @@
       margin: 4px 0 0;
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 6px;
       font-size: 0.86rem;
     }
 
@@ -522,7 +572,11 @@
       color: var(--diocese-red);
       text-decoration: none;
       font-weight: 500;
-      border-bottom: 1px solid rgba(200, 16, 46, 0.3);
+      border-bottom: 1px solid rgba(200, 16, 46, 0.35);
+    }
+
+    .readings-preview-list a:hover {
+      border-bottom-color: var(--diocese-red);
     }
 
     .drawer-action-row {
@@ -1347,8 +1401,8 @@
       .wheel-layout {
         grid-template-columns: 1fr;
       }
-      .wheel-side-info {
-        order: 2;
+      .saint-art-frame {
+        height: 220px;
       }
       .content-grid {
         grid-template-columns: 1fr;
@@ -1412,21 +1466,28 @@
       </div>
 
       <div class="wheel-layout">
-        <!-- Linker kolom: Kerkelijke tijden legenda & toelichting -->
+        <!-- Linker kolom: Afbeelding van de Heilige / Feestdag + seizoenslegenda -->
         <div class="wheel-side-info">
+          <div class="saint-art-card">
+            <div class="saint-art-frame">
+              <img id="saint-art-img" src="Bisdom_logo.png" alt="Liturgische afbeelding">
+            </div>
+            <div class="saint-art-caption" id="saint-art-caption">
+              <strong>H. Johannes van Damascus</strong>
+              <span>Kerkelijke afbeelding &bull; Romeinse kalender</span>
+            </div>
+          </div>
+
           <div class="detail-card-block">
-            <div class="side-section-label">Kerkelijke tijden in het jaar</div>
+            <div class="side-section-label" style="margin-bottom:6px;">Kerkelijke tijden</div>
             <ul class="season-legend-list">
-              <li class="season-legend-item"><span class="season-dot" style="background:#6b4c9a;"></span>Advent (4 weken voor Kerstmis)</li>
-              <li class="season-legend-item"><span class="season-dot" style="background:#e5e0d3;"></span>Kersttijd (Kerstmis t/m Epifanie)</li>
+              <li class="season-legend-item"><span class="season-dot" style="background:#6b4c9a;"></span>Advent (voor Kerstmis)</li>
+              <li class="season-legend-item"><span class="season-dot" style="background:#e5e0d3;"></span>Kersttijd (Kerstmis – Epifanie)</li>
               <li class="season-legend-item"><span class="season-dot" style="background:#c5d1c3;"></span>Tijd door het jaar I</li>
               <li class="season-legend-item"><span class="season-dot" style="background:#8a72a8;"></span>Veertigdagentijd (voor Pasen)</li>
-              <li class="season-legend-item"><span class="season-dot" style="background:#e8dfbe;"></span>Paastijd (Pasen t/m Pinksteren)</li>
+              <li class="season-legend-item"><span class="season-dot" style="background:#e8dfbe;"></span>Paastijd (Pasen – Pinksteren)</li>
               <li class="season-legend-item"><span class="season-dot" style="background:#b9c9b7;"></span>Tijd door het jaar II</li>
             </ul>
-          </div>
-          <div class="detail-card-block" id="wheel-note-box" style="font-size:0.84rem; color:var(--text-muted);">
-            Klik op <strong>&lsaquo;</strong> of <strong>&rsaquo;</strong> in de cirkel (of op een segment van de ring) om door het liturgisch jaar te bladeren.
           </div>
         </div>
 
@@ -1452,7 +1513,7 @@
           <div class="detail-card-block">
             <div class="side-section-header">
               <span class="side-section-label">Liturgische voorschriften (Ordo)</span>
-              <button type="button" class="ordo-help-btn" id="ordo-help-btn" onclick="toggleOrdoHelp()">? Wat betekent dit</button>
+              <button type="button" class="info-icon-btn" id="ordo-help-btn" onclick="toggleOrdoHelp()" title="Uitleg over kleur, Gloria en Credo" aria-label="Uitleg over liturgische voorschriften">i</button>
             </div>
             <div class="ordo-pills-row" id="wheel-ordo-pills"></div>
             <div class="ordo-help-box" id="ordo-help-box">
@@ -1461,6 +1522,7 @@
               <p><strong>Credo (Geloofsbelijdenis):</strong> Wordt samen gebeden of gezongen na de preek op alle zondagen en hoogfeesten.</p>
             </div>
             <div id="wheel-secondary-text" style="margin-top:8px; font-size:0.82rem; color:var(--diocese-red); display:none;"></div>
+            <div id="wheel-note-text" style="margin-top:8px; font-size:0.82rem; color:var(--text-muted); display:none;"></div>
           </div>
 
           <div class="detail-card-block">
@@ -1783,45 +1845,54 @@
     };
 
     const FIXED_FEASTS_NL = {
-      "01-01": { date: "1 jan", title: "H. Maria Moeder van God", color: "white", rank: "Hoogfeest", note: "Octaafdag van Kerstmis en Wereldgebedsdag voor de Vrede." },
-      "01-06": { date: "6 jan", title: "Openbaring des Heren – Driekoningen", color: "white", rank: "Hoogfeest", note: "Feest van de verschijning van Christus aan de wijzen uit het Oosten." },
-      "02-05": { date: "5 feb", title: "H. Agatha, maagd en martelares", color: "red", rank: "Verplichte gedachtenis", note: "Patrones van de St. Agathakerk in Zandvoort en martelares uit Sicilië (3e eeuw)." },
-      "03-19": { date: "19 mrt", title: "H. Jozef, bruidegom van de H. Maagd Maria", color: "white", rank: "Hoogfeest", note: "Patroon van de Universele Kerk en van de St. Josephkerk in Haarlem." },
-      "03-25": { date: "25 mrt", title: "Aankondiging van de Heer (Maria Boodschap)", color: "white", rank: "Hoogfeest", note: "Gedachtenis van de boodschap van de engel Gabriël aan Maria te Nazaret." },
-      "04-29": { date: "29 apr", title: "H. Catharina van Siena, maagd en kerklerares", color: "white", rank: "Feest", note: "Medepatrones van Europa, mystica en kerklerares uit Italië (14e eeuw)." },
-      "05-14": { date: "14 mei", title: "H. Matthias, apostel", color: "red", rank: "Feest", note: "Door het lot gekozen om de plaats van Judas in het college van de twaalf apostelen in te nemen." },
-      "06-05": { date: "5 jun", title: "H. Bonifatius, bisschop en martelaar", color: "red", rank: "Feest", note: "Apostel van de Germanen, bij Dokkum gestorven als martelaar in 754." },
-      "06-13": { date: "13 jun", title: "H. Antonius van Padua, priester en kerkleraar", color: "white", rank: "Verplichte gedachtenis", note: "Patroon van de H. Antoniuskerken in Haarlem en Aerdenhout; franciscaan en volksprediker." },
-      "06-24": { date: "24 jun", title: "Geboorte van de H. Johannes de Doper", color: "white", rank: "Hoogfeest", note: "Voorloper van de Heer die Jezus doopte in de Jordaan." },
-      "06-29": { date: "29 jun", title: "HH. Petrus en Paulus, apostelen", color: "red", rank: "Hoogfeest", note: "Hoogfeest van de twee voornaamste apostelen en grondleggers van de Kerk van Rome." },
-      "07-09": { date: "9 jul", title: "HH. Martelaren van Gorcum", color: "red", rank: "Feest", note: "Negentien priesters en religieuzen die in 1572 stierven voor hun trouw aan het katholiek geloof en de paus." },
-      "07-22": { date: "22 jul", title: "H. Maria Magdalena", color: "white", rank: "Feest", note: "Eerste getuige van de verrijzenis van Christus bij het lege graf." },
-      "08-15": { date: "15 aug", title: "Maria Tenhemelopneming", color: "white", rank: "Hoogfeest", note: "Hoogfeest van de opneming van de Maagd Maria met ziel en lichaam in de hemelse heerlijkheid." },
-      "09-29": { date: "29 sep", title: "HH. Michaël, Gabriël en Rafaël, aartsengelen", color: "white", rank: "Feest", note: "Feest van de drie in de Heilige Schrift bij naam genoemde aartsengelen." },
-      "10-01": { date: "1 okt", title: "H. Bavo, patroon van het bisdom", color: "white", rank: "Hoogfeest", note: "Patroonheilige van het Bisdom Haarlem-Amsterdam en van de kathedrale basiliek." },
-      "10-04": { date: "4 okt", title: "H. Franciscus van Assisi, kloosterstichter", color: "white", rank: "Verplichte gedachtenis", note: "Stichter van de minderbroeders (franciscanen), bekend om zijn eenvoud en liefde voor de schepping." },
-      "11-01": { date: "1 nov", title: "Allerheiligen", color: "white", rank: "Hoogfeest", note: "Feest van alle bekende en onbekende heiligen in de hemel." },
-      "11-07": { date: "7 nov", title: "H. Willibrord, bisschop", color: "white", rank: "Feest", note: "Geloofsverkondiger van onze streken en eerste bisschop van Utrecht." },
-      "11-11": { date: "11 nov", title: "H. Martinus (Sint-Maarten), bisschop", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Tours, beroemd om het delen van zijn mantel met een bedelaar." },
-      "11-17": { date: "17 nov", title: "H. Elisabeth van Hongarije, kloosterlinge", color: "white", rank: "Verplichte gedachtenis", note: "Vorstin die haar leven wijdde aan de zorg voor zieken en armen." },
-      "11-30": { date: "30 nov", title: "H. Andreas, apostel", color: "red", rank: "Feest", note: "Eerstgeroepen apostel van Jezus en broer van Simon Petrus." },
-      "12-03": { date: "3 dec", title: "H. Franciscus Xaverius, priester", color: "white", rank: "Verplichte gedachtenis", note: "Medestichter van de jezuïeten en groot missionaris in Azië (India en Japan)." },
-      "12-04": { date: "4 dec", title: "H. Johannes van Damascus, priester en kerkleraar", color: "violet", rank: "Vrije gedachtenis", note: "Syrische monnik en theoloog (8e eeuw), verdediger van de verering van heilige iconen." },
-      "12-06": { date: "6 dec", title: "H. Nicolaas, bisschop", color: "violet", rank: "Vrije gedachtenis", note: "Bisschop van Myra (4e eeuw), bekend om zijn naastenliefde en zorg voor kinderen en armen." },
-      "12-07": { date: "7 dec", title: "H. Ambrosius, bisschop en kerkleraar", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Milaan (4e eeuw), kerkvader en leermeester die de H. Augustinus doopte." },
-      "12-08": { date: "8 dec", title: "Onbevlekte Ontvangenis van de H. Maagd Maria", color: "white", rank: "Hoogfeest", note: "Hoogfeest ter ere van Maria, die vanaf het eerste ogenblik van haar bestaan gevrijwaard bleef van de erfzonde." },
-      "12-13": { date: "13 dec", title: "H. Lucia, maagd en martelares", color: "red", rank: "Verplichte gedachtenis", note: "Martelares uit Syracuse (Sicilië, 304), wier naam 'licht' betekent." },
-      "12-14": { date: "14 dec", title: "H. Johannes van het Kruis, priester en kerkleraar", color: "white", rank: "Verplichte gedachtenis", note: "Spaanse karmeliet, mysticus en hervormer samen met de H. Teresia van Avila." },
-      "12-25": { date: "25 dec", title: "Geboorte van de Heer – Kerstmis", color: "white", rank: "Hoogfeest", note: "Hoogfeest van de menswording van Jezus Christus te Betlehem." },
-      "12-26": { date: "26 dec", title: "H. Stefanus, eerste martelaar", color: "red", rank: "Feest", note: "Een van de zeven eerste diakens van Jeruzalem en de eerste martelaar van de Kerk." },
-      "12-27": { date: "27 dec", title: "H. Johannes, apostel en evangelist", color: "white", rank: "Feest", note: "De leerling die Jezus liefhad, schrijver van het vierde evangelie." },
-      "12-28": { date: "28 dec", title: "HH. Onnozele Kinderen, martelaren", color: "red", rank: "Feest", note: "Gedachtenis van de jonge kinderen van Betlehem die door koning Herodes werden gedood." }
+      "01-01": { date: "1 jan", title: "H. Maria Moeder van God", wiki: "Theotokos", color: "white", rank: "Hoogfeest", note: "Octaafdag van Kerstmis en Wereldgebedsdag voor de Vrede." },
+      "01-06": { date: "6 jan", title: "Openbaring des Heren – Driekoningen", wiki: "Adoration_of_the_Magi", color: "white", rank: "Hoogfeest", note: "Feest van de verschijning van Christus aan de wijzen uit het Oosten." },
+      "02-05": { date: "5 feb", title: "H. Agatha, maagd en martelares", wiki: "Agatha_of_Sicily", color: "red", rank: "Verplichte gedachtenis", note: "Patrones van de St. Agathakerk in Zandvoort en martelares uit Sicilië (3e eeuw)." },
+      "03-19": { date: "19 mrt", title: "H. Jozef, bruidegom van de H. Maagd Maria", wiki: "Saint_Joseph", color: "white", rank: "Hoogfeest", note: "Patroon van de Universele Kerk en van de St. Josephkerk in Haarlem." },
+      "03-25": { date: "25 mrt", title: "Aankondiging van de Heer (Maria Boodschap)", wiki: "Annunciation", color: "white", rank: "Hoogfeest", note: "Gedachtenis van de boodschap van de engel Gabriël aan Maria te Nazaret." },
+      "04-29": { date: "29 apr", title: "H. Catharina van Siena, maagd en kerklerares", wiki: "Catherine_of_Siena", color: "white", rank: "Feest", note: "Medepatrones van Europa, mystica en kerklerares uit Italië (14e eeuw)." },
+      "05-14": { date: "14 mei", title: "H. Matthias, apostel", wiki: "Matthias_the_Apostle", color: "red", rank: "Feest", note: "Door het lot gekozen om de plaats van Judas in het college van de twaalf apostelen in te nemen." },
+      "06-05": { date: "5 jun", title: "H. Bonifatius, bisschop en martelaar", wiki: "Saint_Boniface", color: "red", rank: "Feest", note: "Apostel van de Germanen, bij Dokkum gestorven als martelaar in 754." },
+      "06-13": { date: "13 jun", title: "H. Antonius van Padua, priester en kerkleraar", wiki: "Anthony_of_Padua", color: "white", rank: "Verplichte gedachtenis", note: "Patroon van de H. Antoniuskerken in Haarlem en Aerdenhout; franciscaan en volksprediker." },
+      "06-24": { date: "24 jun", title: "Geboorte van de H. Johannes de Doper", wiki: "John_the_Baptist", color: "white", rank: "Hoogfeest", note: "Voorloper van de Heer die Jezus doopte in de Jordaan." },
+      "06-29": { date: "29 jun", title: "HH. Petrus en Paulus, apostelen", wiki: "Saint_Peter", color: "red", rank: "Hoogfeest", note: "Hoogfeest van de twee voornaamste apostelen en grondleggers van de Kerk van Rome." },
+      "07-09": { date: "9 jul", title: "HH. Martelaren van Gorcum", wiki: "Martyrs_of_Gorkum", color: "red", rank: "Feest", note: "Negentien priesters en religieuzen die in 1572 stierven voor hun trouw aan het katholiek geloof en de paus." },
+      "07-22": { date: "22 jul", title: "H. Maria Magdalena", wiki: "Mary_Magdalene", color: "white", rank: "Feest", note: "Eerste getuige van de verrijzenis van Christus bij het lege graf." },
+      "08-15": { date: "15 aug", title: "Maria Tenhemelopneming", wiki: "Assumption_of_Mary", color: "white", rank: "Hoogfeest", note: "Hoogfeest van de opneming van de Maagd Maria met ziel en lichaam in de hemelse heerlijkheid." },
+      "09-29": { date: "29 sep", title: "HH. Michaël, Gabriël en Rafaël, aartsengelen", wiki: "Michael_(archangel)", color: "white", rank: "Feest", note: "Feest van de drie in de Heilige Schrift bij naam genoemde aartsengelen." },
+      "10-01": { date: "1 okt", title: "H. Bavo, patroon van het bisdom", wiki: "Saint_Bavo", color: "white", rank: "Hoogfeest", note: "Patroonheilige van het Bisdom Haarlem-Amsterdam en van de kathedrale basiliek." },
+      "10-04": { date: "4 okt", title: "H. Franciscus van Assisi, kloosterstichter", wiki: "Francis_of_Assisi", color: "white", rank: "Verplichte gedachtenis", note: "Stichter van de minderbroeders (franciscanen), bekend om zijn eenvoud en liefde voor de schepping." },
+      "11-01": { date: "1 nov", title: "Allerheiligen", wiki: "All_Saints%27_Day", color: "white", rank: "Hoogfeest", note: "Feest van alle bekende en onbekende heiligen in de hemel." },
+      "11-07": { date: "7 nov", title: "H. Willibrord, bisschop", wiki: "Willibrord", color: "white", rank: "Feest", note: "Geloofsverkondiger van onze streken en eerste bisschop van Utrecht." },
+      "11-11": { date: "11 nov", title: "H. Martinus (Sint-Maarten), bisschop", wiki: "Martin_of_Tours", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Tours, beroemd om het delen van zijn mantel met een bedelaar." },
+      "11-17": { date: "17 nov", title: "H. Elisabeth van Hongarije, kloosterlinge", wiki: "Elizabeth_of_Hungary", color: "white", rank: "Verplichte gedachtenis", note: "Vorstin die haar leven wijdde aan de zorg voor zieken en armen." },
+      "11-30": { date: "30 nov", title: "H. Andreas, apostel", wiki: "Andrew_the_Apostle", color: "red", rank: "Feest", note: "Eerstgeroepen apostel van Jezus en broer van Simon Petrus." },
+      "12-03": { date: "3 dec", title: "H. Franciscus Xaverius, priester", wiki: "Francis_Xavier", color: "white", rank: "Verplichte gedachtenis", note: "Medestichter van de jezuïeten en groot missionaris in Azië (India en Japan)." },
+      "12-04": { date: "4 dec", title: "H. Johannes van Damascus, priester en kerkleraar", wiki: "John_of_Damascus", color: "violet", rank: "Vrije gedachtenis", note: "Syrische monnik en theoloog (8e eeuw), verdediger van de verering van heilige iconen." },
+      "12-06": { date: "6 dec", title: "H. Nicolaas, bisschop", wiki: "Saint_Nicholas", color: "violet", rank: "Vrije gedachtenis", note: "Bisschop van Myra (4e eeuw), bekend om zijn naastenliefde en zorg voor kinderen en armen." },
+      "12-07": { date: "7 dec", title: "H. Ambrosius, bisschop en kerkleraar", wiki: "Ambrose", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Milaan (4e eeuw), kerkvader en leermeester die de H. Augustinus doopte." },
+      "12-08": { date: "8 dec", title: "Onbevlekte Ontvangenis van de H. Maagd Maria", wiki: "Immaculate_Conception", color: "white", rank: "Hoogfeest", note: "Hoogfeest ter ere van Maria, die vanaf het eerste ogenblik van haar bestaan gevrijwaard bleef van de erfzonde." },
+      "12-13": { date: "13 dec", title: "H. Lucia, maagd en martelares", wiki: "Saint_Lucy", color: "red", rank: "Verplichte gedachtenis", note: "Martelares uit Syracuse (Sicilië, 304), wier naam 'licht' betekent." },
+      "12-14": { date: "14 dec", title: "H. Johannes van het Kruis, priester en kerkleraar", wiki: "John_of_the_Cross", color: "white", rank: "Verplichte gedachtenis", note: "Spaanse karmeliet, mysticus en hervormer samen met de H. Teresia van Avila." },
+      "12-25": { date: "25 dec", title: "Geboorte van de Heer – Kerstmis", wiki: "Nativity_of_Jesus", color: "white", rank: "Hoogfeest", note: "Hoogfeest van de menswording van Jezus Christus te Betlehem." },
+      "12-26": { date: "26 dec", title: "H. Stefanus, eerste martelaar", wiki: "Saint_Stephen", color: "red", rank: "Feest", note: "Een van de zeven eerste diakens van Jeruzalem en de eerste martelaar van de Kerk." },
+      "12-27": { date: "27 dec", title: "H. Johannes, apostel en evangelist", wiki: "John_the_Apostle", color: "white", rank: "Feest", note: "De leerling die Jezus liefhad, schrijver van het vierde evangelie." },
+      "12-28": { date: "28 dec", title: "HH. Onnozele Kinderen, martelaren", wiki: "Massacre_of_the_Innocents", color: "red", rank: "Feest", note: "Gedachtenis van de jonge kinderen van Betlehem die door koning Herodes werden gedood." }
+    };
+
+    const SEASON_WIKI_FALLBACK = {
+      advent: { wiki: "Annunciation", label: "De Boodschap aan Maria (Advent)" },
+      christmas: { wiki: "Nativity_of_Jesus", label: "Geboorte van Christus (Kersttijd)" },
+      lent: { wiki: "Crucifixion_of_Jesus", label: "Veertigdagentijd" },
+      easter: { wiki: "Resurrection_of_Jesus", label: "Verrijzenis van Christus (Paastijd)" },
+      ordinary: { wiki: "Christ_Pantocrator", label: "Christus Pantocrator (Tijd door het jaar)" }
     };
 
     const todayDate = new Date();
     todayDate.setHours(0, 0, 0, 0);
     let selectedDate = new Date(todayDate);
     let dayCache = {};
+    let artCache = {};
     let prayersConfig = null;
     let liveOrdoDays = {};
     let allSaintsRegistry = [];
@@ -1832,6 +1903,77 @@
       return d.getFullYear() + "-" +
         String(d.getMonth() + 1).padStart(2, "0") + "-" +
         String(d.getDate()).padStart(2, "0");
+    }
+
+    function extractBibleRef(rawStr) {
+      if (!rawStr) return "";
+      let s = rawStr
+        .replace(/^Uit\s+(de\s+|het\s+)?(profeet\s+|brief\s+van\s+de\s+heilige\s+apostel\s+|eerste\s+brief\s+van\s+|tweede\s+brief\s+van\s+|boek\s+|heilig\s+Evangelie\s+van\s+onze\s+Heer\s+Jezus\s+Christus\s+volgens\s+|Handelingen\s+van\s+de\s+)/i, "")
+        .replace(/^Uit\s+/i, "")
+        .replace(/\.+$/, "")
+        .trim();
+      return s || rawStr.replace(/\.+$/, "").trim();
+    }
+
+    function buildBibleLookupUrl(rawStr) {
+      const cleanRef = extractBibleRef(rawStr);
+      return "https://www.debijbel.nl/bijbel/zoeken?q=" + encodeURIComponent(cleanRef);
+    }
+
+    function updateSaintArtwork(d, info) {
+      const imgEl = document.getElementById("saint-art-img");
+      const capEl = document.getElementById("saint-art-caption");
+      if (!imgEl || !capEl) return;
+
+      const mmdd = String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+      const fixed = FIXED_FEASTS_NL[mmdd];
+      const seasonFb = SEASON_WIKI_FALLBACK[info.seasonKey] || SEASON_WIKI_FALLBACK.ordinary;
+
+      let wikiSlug = fixed && fixed.wiki ? fixed.wiki : null;
+      let displayTitle = fixed ? fixed.title : info.title;
+      let subLabel = info.seasonLabel;
+
+      if (!wikiSlug) {
+        // Probeer eerst op de Engelse heiligennaam uit de API te zoeken (bijv. "Saint Nicholas")
+        const rawTitle = (info.title || "").split(",")[0].trim();
+        if (rawTitle && !/^(feria|sunday|monday|tuesday|wednesday|thursday|friday|saturday|zondag)/i.test(rawTitle)) {
+          wikiSlug = rawTitle.replace(/\s+/g, "_");
+        } else {
+          wikiSlug = seasonFb.wiki;
+          displayTitle = seasonFb.label;
+        }
+      }
+
+      capEl.innerHTML = '<strong>' + displayTitle + '</strong><span>' + subLabel + '</span>';
+
+      if (artCache[wikiSlug]) {
+        imgEl.src = artCache[wikiSlug];
+        return;
+      }
+
+      fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(wikiSlug))
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(data) {
+          if (data && data.thumbnail && data.thumbnail.source) {
+            // Gebruik een scherpere versie van de thumbnail (480px)
+            const sharpUrl = data.thumbnail.source.replace(/\/\d+px-/, "/480px-");
+            artCache[wikiSlug] = sharpUrl;
+            imgEl.src = sharpUrl;
+          } else if (wikiSlug !== seasonFb.wiki) {
+            // Val terug op de seizoensafbeelding
+            fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(seasonFb.wiki))
+              .then(function(r2) { return r2.ok ? r2.json() : null; })
+              .then(function(d2) {
+                if (d2 && d2.thumbnail && d2.thumbnail.source) {
+                  const sharpUrl2 = d2.thumbnail.source.replace(/\/\d+px-/, "/480px-");
+                  artCache[wikiSlug] = sharpUrl2;
+                  imgEl.src = sharpUrl2;
+                }
+              })
+              .catch(function() {});
+          }
+        })
+        .catch(function() {});
     }
 
     function getRosaryForDate(d) {
@@ -2071,10 +2213,6 @@
         .catch(function() {});
     }
 
-    function buildBibleLookupUrl(refText) {
-      return "https://www.debijbel.nl/bijbel/zoeken?q=" + encodeURIComponent(refText);
-    }
-
     function renderSelectedDayView() {
       renderLiturgicalWheel();
 
@@ -2083,6 +2221,8 @@
       const liveOrdo = liveOrdoDays[iso] || {};
       const localOrdo = computeLocalOrdo(selectedDate, info.seasonKey, info.rank, info.title);
       const cInfo = COLOR_MAP[info.color] || COLOR_MAP.green;
+
+      updateSaintArtwork(selectedDate, info);
 
       const weekdayFull = selectedDate.toLocaleDateString("nl-NL", { weekday: "long" }).toUpperCase();
       const monthYear = selectedDate.toLocaleDateString("nl-NL", { month: "long", year: "numeric" });
@@ -2096,13 +2236,6 @@
 
       const isToday = iso === formatIsoDate(todayDate);
       document.getElementById("wheel-reset-btn").style.display = isToday ? "none" : "inline-block";
-
-      const noteBox = document.getElementById("wheel-note-box");
-      if (info.note) {
-        noteBox.innerHTML = "<strong>Toelichting:</strong> " + info.note;
-      } else {
-        noteBox.innerHTML = "Klik op <strong>&lsaquo;</strong> of <strong>&rsaquo;</strong> in de cirkel (of op een segment van de ring) om door het liturgisch jaar te bladeren.";
-      }
 
       const fastingText = liveOrdo.fasting || localOrdo.fasting;
       const hasGloria = typeof liveOrdo.gloria === "boolean" ? liveOrdo.gloria : localOrdo.gloria;
@@ -2131,20 +2264,32 @@
         secEl.style.display = "none";
       }
 
+      const noteEl = document.getElementById("wheel-note-text");
+      if (info.note) {
+        noteEl.textContent = info.note;
+        noteEl.style.display = "block";
+      } else {
+        noteEl.style.display = "none";
+      }
+
       const rds = liveOrdo.readings || {};
       const readingsUl = document.getElementById("wheel-readings-list");
       const rows = [];
       if (rds.first) {
-        rows.push('<li><strong>Eerste lezing:</strong> <a href="' + buildBibleLookupUrl(rds.first) + '" target="_blank" rel="noopener">' + rds.first + '</a></li>');
+        const clean1 = extractBibleRef(rds.first);
+        rows.push('<li><strong>Eerste lezing:</strong> <a href="' + buildBibleLookupUrl(clean1) + '" target="_blank" rel="noopener">' + clean1 + ' &rarr;</a></li>');
       }
       if (rds.psalm) {
-        rows.push('<li><strong>Antwoordpsalm:</strong> <a href="' + buildBibleLookupUrl(rds.psalm) + '" target="_blank" rel="noopener">' + rds.psalm + '</a></li>');
+        const cleanPs = extractBibleRef(rds.psalm);
+        rows.push('<li><strong>Antwoordpsalm:</strong> <a href="' + buildBibleLookupUrl(cleanPs) + '" target="_blank" rel="noopener">' + cleanPs + ' &rarr;</a></li>');
       }
       if (rds.second) {
-        rows.push('<li><strong>Tweede lezing:</strong> <a href="' + buildBibleLookupUrl(rds.second) + '" target="_blank" rel="noopener">' + rds.second + '</a></li>');
+        const clean2 = extractBibleRef(rds.second);
+        rows.push('<li><strong>Tweede lezing:</strong> <a href="' + buildBibleLookupUrl(clean2) + '" target="_blank" rel="noopener">' + clean2 + ' &rarr;</a></li>');
       }
       if (rds.gospel) {
-        rows.push('<li><strong>Evangelie:</strong> <a href="' + buildBibleLookupUrl(rds.gospel) + '" target="_blank" rel="noopener">' + rds.gospel + '</a></li>');
+        const cleanEv = extractBibleRef(rds.gospel);
+        rows.push('<li><strong>Evangelie:</strong> <a href="' + buildBibleLookupUrl(cleanEv) + '" target="_blank" rel="noopener">' + cleanEv + ' &rarr;</a></li>');
       }
 
       if (rows.length > 0) {
@@ -2206,12 +2351,13 @@
     }
 
     function renderReadingBlock(label, refStr, fullText) {
-      const title = refStr || label;
+      const cleanRef = extractBibleRef(refStr);
+      const title = cleanRef || label;
       const bodyHtml = fullText
         ? '<p class="prayer-body">' + fullText + '</p>'
-        : '<p class="prayer-body" style="color:var(--text-muted); font-size:0.9rem;">Lees deze Nederlandse Bijbelpassage direct in de NBV21-vertaling:</p>';
-      const linkHtml = refStr
-        ? '<a class="bible-lookup-btn" href="' + buildBibleLookupUrl(refStr) + '" target="_blank" rel="noopener">Open ' + refStr + ' in de Bijbel (NL) &rarr;</a>'
+        : '<p class="prayer-body" style="color:var(--text-muted); font-size:0.92rem;">Open deze Bijbelpassage direct in de Nederlandse NBV21-vertaling:</p>';
+      const linkHtml = cleanRef
+        ? '<a class="bible-lookup-btn" href="' + buildBibleLookupUrl(cleanRef) + '" target="_blank" rel="noopener">Open ' + cleanRef + ' in de Bijbel (NL) &rarr;</a>'
         : '';
 
       return '<div class="reading-section">' +
@@ -2252,7 +2398,7 @@
             '<div class="reading-section">' +
               '<span class="prayer-col-label">Nederlandse Liturgie</span>' +
               '<h3 class="prayer-heading">Mislezingen van deze dag</h3>' +
-              '<p class="prayer-body">Voor deze datum zijn de lezingreferenties nog niet lokaal opgeslagen. Open de volledige Nederlandse lezingen en het getijdengebed direct bij de Katholieke Kerk in Nederland:</p>' +
+              '<p class="prayer-body">Open de volledige Nederlandse lezingen en het getijdengebed van deze dag bij de Katholieke Kerk in Nederland:</p>' +
               '<a class="bible-lookup-btn" href="https://getijden.kdoc.nl/" target="_blank" rel="noopener">Open Nederlandse lezingen &amp; getijden (kdoc.nl) &rarr;</a>' +
             '</div>';
         }
