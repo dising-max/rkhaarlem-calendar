@@ -58,7 +58,7 @@
     }
 
     .header-inner {
-      max-width: 1040px;
+      max-width: 1120px;
       margin: 0 auto;
     }
 
@@ -123,23 +123,27 @@
       display: inline-block;
     }
 
+    /* Hoofdindeling: 2 kolommen (Links: Liturgie + Uitleg | Rechts: Eerstvolgende + Kerken) */
     main {
-      max-width: 1040px;
-      margin: 22px auto 48px;
+      max-width: 1120px;
+      margin: 24px auto 48px;
       padding: 0 18px;
-    }
-
-    /* Bovenste overzicht: naast elkaar op desktop/iPad om stapeling te voorkomen */
-    .top-dashboard {
       display: grid;
-      grid-template-columns: 1.25fr 1fr;
-      gap: 16px;
-      margin-bottom: 16px;
-      align-items: stretch;
+      grid-template-columns: 390px 1fr;
+      gap: 22px;
+      align-items: start;
     }
 
-    .top-dashboard.single-col {
-      grid-template-columns: 1fr;
+    .left-column {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .right-column {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
     }
 
     /* Liturgische Weekkaart */
@@ -148,53 +152,64 @@
       border: 1px solid var(--border);
       border-top: 4px solid #6b21a8;
       border-radius: 8px;
-      padding: 16px 18px;
+      padding: 18px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
     }
 
-    .liturgy-today-row {
+    .liturgy-today-header {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .liturgy-top-meta {
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
+      align-items: center;
+      gap: 8px;
       flex-wrap: wrap;
     }
 
     .liturgy-kicker {
-      font-size: 0.72rem;
+      font-size: 0.73rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.06em;
       color: var(--text-muted);
-      display: block;
     }
 
     .liturgy-feast {
       font-family: 'Droid Serif', Georgia, serif;
-      font-size: 1.12rem;
+      font-size: 1.15rem;
       font-weight: 700;
       color: var(--text-main);
-      margin-top: 2px;
-      display: block;
+      line-height: 1.32;
     }
 
     .liturgy-season {
-      font-size: 0.83rem;
+      font-size: 0.84rem;
       color: var(--text-muted);
+    }
+
+    .liturgy-secondary {
+      font-size: 0.82rem;
+      color: var(--diocese-red);
+      background: var(--diocese-red-soft);
+      padding: 5px 10px;
+      border-radius: 5px;
       margin-top: 2px;
-      display: block;
+      display: none;
     }
 
     .liturgy-color-pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 4px 10px;
+      padding: 3px 10px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 500;
       border: 1px solid var(--border);
       background: var(--bg-page);
@@ -207,39 +222,46 @@
       height: 10px;
       border-radius: 50%;
       display: inline-block;
-      border: 1px solid rgba(0, 0, 0, 0.22);
+      border: 1px solid rgba(0, 0, 0, 0.25);
       flex-shrink: 0;
     }
 
-    /* 7-daagse weekstrip */
+    /* Ruimere 7-daagse weekstrip */
     .week-strip-label {
       font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--text-muted);
-      margin-bottom: 6px;
+      margin-bottom: 8px;
       display: block;
     }
 
     .week-strip {
       display: grid;
-      grid-template-columns: repeat(7, 1fr);
-      gap: 6px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
     }
 
     .day-chip {
       background: var(--bg-page);
       border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 7px 6px;
+      border-radius: 7px;
+      padding: 10px 11px;
+      min-height: 78px;
       text-align: left;
       cursor: pointer;
       display: flex;
       flex-direction: column;
-      gap: 3px;
-      transition: border-color 0.15s ease, background 0.15s ease;
+      justify-content: space-between;
+      gap: 5px;
+      transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
       font-family: inherit;
+    }
+
+    .day-chip:first-child {
+      grid-column: 1 / -1;
+      min-height: 64px;
     }
 
     .day-chip:hover {
@@ -250,14 +272,14 @@
     .day-chip.active {
       background: #ffffff;
       border-color: var(--diocese-red);
-      box-shadow: 0 2px 6px rgba(200, 16, 46, 0.12);
+      box-shadow: 0 2px 8px rgba(200, 16, 46, 0.12);
     }
 
     .day-chip-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 0.72rem;
+      font-size: 0.75rem;
       font-weight: 700;
       color: var(--text-muted);
     }
@@ -267,37 +289,72 @@
     }
 
     .day-chip-title {
-      font-size: 0.74rem;
-      line-height: 1.25;
+      font-size: 0.81rem;
+      line-height: 1.32;
       color: var(--text-main);
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+      font-weight: 500;
+      word-break: break-word;
     }
 
-    /* Eerstvolgende vieringen blok */
+    /* Abonnementsuitleg in linker kolom */
+    .guide-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--diocese-red);
+      border-radius: 8px;
+      padding: 16px 18px;
+    }
+
+    .guide-title {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 10px;
+    }
+
+    .guide-item {
+      margin-bottom: 12px;
+      font-size: 0.88rem;
+    }
+
+    .guide-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .guide-item strong {
+      display: block;
+      color: var(--text-main);
+      margin-bottom: 2px;
+    }
+
+    .guide-item span {
+      color: var(--text-muted);
+      display: block;
+      line-height: 1.5;
+    }
+
+    /* Eerstvolgende vieringen in rechter kolom */
     .upcoming-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
-      border-top: 4px solid var(--diocese-red);
+      border-left: 4px solid var(--diocese-red);
       border-radius: 8px;
-      padding: 16px 18px;
-      display: flex;
-      flex-direction: column;
+      padding: 15px 18px;
+      margin-bottom: 20px;
     }
 
     .upcoming-title {
       font-family: 'Droid Serif', Georgia, serif;
-      font-size: 1.05rem;
+      font-size: 1.04rem;
       font-weight: 700;
       color: var(--text-main);
       margin: 0 0 10px;
     }
 
     .upcoming-list {
-      display: flex;
-      flex-direction: column;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
       gap: 8px;
       margin: 0;
       padding: 0;
@@ -307,24 +364,20 @@
     .upcoming-item {
       background: var(--bg-page);
       border-radius: 6px;
-      padding: 8px 11px;
+      padding: 9px 12px;
       font-size: 0.84rem;
       border-left: 3px solid var(--diocese-red);
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 8px;
-      flex-wrap: wrap;
     }
 
     .upcoming-item strong {
+      display: block;
       color: var(--diocese-red);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       text-transform: uppercase;
-      white-space: nowrap;
     }
 
     .upcoming-item span {
+      display: block;
       font-weight: 500;
       color: var(--text-main);
     }
@@ -332,32 +385,6 @@
     .upcoming-item small {
       color: var(--text-muted);
       font-size: 0.78rem;
-    }
-
-    /* Compacte horizontale instructiebalk */
-    .guide-bar {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--diocese-red);
-      border-radius: 8px;
-      padding: 13px 18px;
-      margin-bottom: 22px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-      font-size: 0.88rem;
-    }
-
-    .guide-col strong {
-      font-family: 'Droid Serif', Georgia, serif;
-      display: block;
-      color: var(--text-main);
-      margin-bottom: 2px;
-      font-size: 0.94rem;
-    }
-
-    .guide-col span {
-      color: var(--text-muted);
     }
 
     .section-label {
@@ -444,10 +471,10 @@
       color: #ffffff;
       border: 1px solid var(--diocese-red);
       min-height: 42px;
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 6px;
       text-decoration: none;
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       font-weight: 500;
       cursor: pointer;
       display: inline-flex;
@@ -490,7 +517,7 @@
       font-size: 0.85rem;
       color: var(--text-muted);
       border-top: 1px solid var(--border);
-      max-width: 1040px;
+      max-width: 1120px;
       margin: 0 auto;
     }
 
@@ -626,25 +653,21 @@
       display: none;
     }
 
-    /* Tablet & iPad */
-    @media (max-width: 920px) {
-      .top-dashboard {
+    /* iPad Portrait & Smaller Screens */
+    @media (max-width: 960px) {
+      main {
         grid-template-columns: 1fr;
       }
-      .card {
-        flex-direction: column;
-        align-items: stretch;
+      .week-strip {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
       }
-      .actions {
-        width: 100%;
-      }
-      .actions > * {
-        flex: 1;
+      .day-chip:first-child {
+        grid-column: auto;
       }
     }
 
     /* iPhone & Mobile Phones */
-    @media (max-width: 640px) {
+    @media (max-width: 600px) {
       header {
         padding: 20px 16px 18px;
       }
@@ -655,17 +678,18 @@
         margin: 16px auto 36px;
         padding: 0 14px;
       }
-      .guide-bar {
-        grid-template-columns: 1fr;
-        gap: 10px;
-      }
       .week-strip {
-        grid-template-columns: repeat(7, minmax(96px, 1fr));
-        overflow-x: auto;
-        padding-bottom: 4px;
-        -webkit-overflow-scrolling: touch;
+        grid-template-columns: 1fr 1fr;
+      }
+      .day-chip:first-child {
+        grid-column: 1 / -1;
+      }
+      .card {
+        flex-direction: column;
+        align-items: stretch;
       }
       .actions {
+        width: 100%;
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 8px;
@@ -695,19 +719,20 @@
   </header>
 
   <main>
-    <!-- Bovenste 2-koloms overzicht: Liturgische weekkaart + Eerstvolgende vieringen naast elkaar -->
-    <div class="top-dashboard single-col" id="top-dashboard">
+    <!-- LINKER KOLOM: Liturgische weekkalender + Abonnementsinstructies -->
+    <div class="left-column">
       <section class="liturgy-card" id="liturgy-card" aria-label="Liturgische weekkalender">
-        <div class="liturgy-today-row">
-          <div>
+        <div class="liturgy-today-header">
+          <div class="liturgy-top-meta">
             <span class="liturgy-kicker" id="liturgy-date">Liturgische kalender</span>
-            <span class="liturgy-feast" id="liturgy-title">Kerkelijk jaar wordt geladen…</span>
-            <span class="liturgy-season" id="liturgy-season">Romeinse kalender</span>
+            <div class="liturgy-color-pill">
+              <span class="liturgy-swatch" id="liturgy-swatch" style="background:#6b21a8;"></span>
+              <span id="liturgy-color-name">Paars</span>
+            </div>
           </div>
-          <div class="liturgy-color-pill">
-            <span class="liturgy-swatch" id="liturgy-swatch" style="background:#6b21a8;"></span>
-            <span id="liturgy-color-name">Paars</span>
-          </div>
+          <span class="liturgy-feast" id="liturgy-title">Kerkelijk jaar wordt geladen…</span>
+          <span class="liturgy-season" id="liturgy-season">Romeinse kalender</span>
+          <span class="liturgy-secondary" id="liturgy-secondary"></span>
         </div>
 
         <div>
@@ -716,26 +741,29 @@
         </div>
       </section>
 
+      <aside class="guide-box">
+        <div class="guide-title">Hoe werkt het abonneren?</div>
+        <div class="guide-item">
+          <strong>iPhone, iPad &amp; Mac (Apple Agenda)</strong>
+          <span>Tik op <em>Abonneer (Apple)</em> en bevestig in het pop-upvenster. Wijzigingen lopen voortaan automatisch mee.</span>
+        </div>
+        <div class="guide-item">
+          <strong>Google Agenda &amp; Outlook</strong>
+          <span>Tik op <em>Kopieer link</em> en voeg de URL toe via <em>Andere agenda's (+) &rarr; Via URL</em> (Google) of <em>Abonneren vanaf internet</em> (Outlook).</span>
+        </div>
+      </aside>
+    </div>
+
+    <!-- RECHTER KOLOM: Eerstvolgende vieringen + Kerkenlijst -->
+    <div class="right-column">
       <section class="upcoming-box" id="upcoming-box" style="display:none;">
         <h2 class="upcoming-title">Eerstvolgende vieringen</h2>
         <ul class="upcoming-list" id="upcoming-list"></ul>
       </section>
-    </div>
 
-    <!-- Compacte 2-koloms instructiebalk -->
-    <div class="guide-bar">
-      <div class="guide-col">
-        <strong>iPhone, iPad &amp; Mac (Apple Agenda)</strong>
-        <span>Tik op <em>Abonneer (Apple)</em> en bevestig in het pop-upvenster. Wijzigingen lopen voortaan automatisch mee.</span>
-      </div>
-      <div class="guide-col">
-        <strong>Google Agenda &amp; Outlook</strong>
-        <span>Tik op <em>Kopieer link</em> en voeg de URL toe via <em>Andere agenda's (+) &rarr; Via URL</em> of <em>Abonneren vanaf internet</em>.</span>
-      </div>
+      <div class="section-label">Kies uw kerk, het totaaloverzicht of Engelstalige vieringen</div>
+      <div id="list"></div>
     </div>
-
-    <div class="section-label">Kies uw kerk, het totaaloverzicht of Engelstalige vieringen</div>
-    <div id="list"></div>
   </main>
 
   <footer>
@@ -809,12 +837,12 @@
 
     /* --- 7-daagse Liturgische Weekkaart (Romeinse Kalender / Novus Ordo) --- */
     const COLOR_MAP = {
-      violet: { label: "Liturgische kleur: Paars", hex: "#6b21a8" },
-      purple: { label: "Liturgische kleur: Paars", hex: "#6b21a8" },
-      white:  { label: "Liturgische kleur: Wit",   hex: "#f8fafc" },
-      green:  { label: "Liturgische kleur: Groen", hex: "#15803d" },
-      red:    { label: "Liturgische kleur: Rood",  hex: "#c8102e" },
-      rose:   { label: "Liturgische kleur: Roze",  hex: "#db2777" }
+      violet: { label: "Paars", hex: "#6b21a8" },
+      purple: { label: "Paars", hex: "#6b21a8" },
+      white:  { label: "Wit",   hex: "#f8fafc" },
+      green:  { label: "Groen", hex: "#15803d" },
+      red:    { label: "Rood",  hex: "#c8102e" },
+      rose:   { label: "Roze",  hex: "#db2777" }
     };
 
     const SEASON_MAP = {
@@ -825,18 +853,30 @@
       ordinary: "Tijd door het jaar"
     };
 
+    const RANK_MAP = {
+      "solemnity": "Hoogfeest",
+      "feast": "Feest",
+      "memorial": "Verplichte gedachtenis",
+      "optional memorial": "Vrije gedachtenis",
+      "feria": "Feria"
+    };
+
+    // Nederlandse heiligen- en diocesane kalender (incl. Bisdom Haarlem-Amsterdam)
     const FIXED_FEASTS_NL = {
-      "12-06": { title: "H. Nicolaas, bisschop", color: "white" },
-      "12-07": { title: "H. Ambrosius, bisschop en kerkleraar", color: "white" },
-      "12-08": { title: "Onbevlekte Ontvangenis van de H. Maagd Maria (Hoogfeest)", color: "white" },
-      "12-13": { title: "H. Lucia, maagd en martelares", color: "red" },
-      "12-14": { title: "H. Johannes van het Kruis, priester en kerkleraar", color: "white" },
-      "12-25": { title: "Geboorte van de Heer – Kerstmis (Hoogfeest)", color: "white" },
-      "12-26": { title: "H. Stefanus, eerste martelaar", color: "red" },
-      "12-27": { title: "H. Johannes, apostel en evangelist", color: "white" },
-      "12-28": { title: "HH. Onnozele Kinderen, martelaren", color: "red" },
-      "01-01": { title: "H. Maria Moeder van God (Hoogfeest)", color: "white" },
-      "01-06": { title: "Openbaring des Heren – Driekoningen (Hoogfeest)", color: "white" }
+      "07-09": { title: "HH. Martelaren van Gorcum", color: "red", rank: "Feest" },
+      "10-01": { title: "H. Bavo, patroon van het bisdom (Hoogfeest in Haarlem)", color: "white", rank: "Hoogfeest" },
+      "12-04": { title: "H. Johannes van Damascus, priester en kerkleraar", color: "violet", rank: "Vrije gedachtenis" },
+      "12-06": { title: "H. Nicolaas, bisschop", color: "violet", rank: "Vrije gedachtenis" },
+      "12-07": { title: "H. Ambrosius, bisschop en kerkleraar", color: "white", rank: "Verplichte gedachtenis" },
+      "12-08": { title: "Onbevlekte Ontvangenis van de H. Maagd Maria", color: "white", rank: "Hoogfeest" },
+      "12-13": { title: "H. Lucia, maagd en martelares", color: "red", rank: "Verplichte gedachtenis" },
+      "12-14": { title: "H. Johannes van het Kruis, priester en kerkleraar", color: "white", rank: "Verplichte gedachtenis" },
+      "12-25": { title: "Geboorte van de Heer – Kerstmis", color: "white", rank: "Hoogfeest" },
+      "12-26": { title: "H. Stefanus, eerste martelaar", color: "red", rank: "Feest" },
+      "12-27": { title: "H. Johannes, apostel en evangelist", color: "white", rank: "Feest" },
+      "12-28": { title: "HH. Onnozele Kinderen, martelaren", color: "red", rank: "Feest" },
+      "01-01": { title: "H. Maria Moeder van God", color: "white", rank: "Hoogfeest" },
+      "01-06": { title: "Openbaring des Heren – Driekoningen", color: "white", rank: "Hoogfeest" }
     };
 
     let weekDaysData = [];
@@ -848,9 +888,9 @@
     }
 
     function formatShortChipDate(d, idx) {
-      if (idx === 0) return "Vandaag";
       const wd = d.toLocaleDateString("nl-NL", { weekday: "short" }).replace(".", "");
-      return `${wd.charAt(0).toUpperCase() + wd.slice(1)} ${d.getDate()}`;
+      const capWd = wd.charAt(0).toUpperCase() + wd.slice(1);
+      return idx === 0 ? `Vandaag (${capWd} ${d.getDate()})` : `${capWd} ${d.getDate()} dec`.replace("dec", d.toLocaleDateString("nl-NL", { month: "short" }).replace(".", ""));
     }
 
     function computeFallbackForDate(d) {
@@ -860,10 +900,12 @@
       const isSunday = d.getDay() === 0;
 
       if (FIXED_FEASTS_NL[mmdd] && !(isSunday && (m === 12 || m === 3))) {
+        const f = FIXED_FEASTS_NL[mmdd];
         return {
-          title: FIXED_FEASTS_NL[mmdd].title,
-          season: "Romeinse kalender • Kerkelijk jaar",
-          color: FIXED_FEASTS_NL[mmdd].color
+          title: f.title,
+          season: `${f.rank} • Romeinse kalender`,
+          color: f.color,
+          secondary: ""
         };
       }
 
@@ -871,344 +913,42 @@
         return {
           title: isSunday ? "Zondag van de Advent" : "Feria van de Advent",
           season: "Advent • Kerkelijk jaar",
-          color: "violet"
+          color: "violet",
+          secondary: ""
         };
       }
       if ((m === 12 && day >= 25) || (m === 1 && day <= 12)) {
         return {
           title: isSunday ? "Zondag in de Kersttijd" : "Dag in de Kersttijd",
           season: "Kersttijd • Kerkelijk jaar",
-          color: "white"
+          color: "white",
+          secondary: ""
         };
       }
       if (m === 3 || (m === 4 && day <= 10)) {
         return {
           title: isSunday ? "Zondag in de Veertigdagentijd" : "Feria in de Veertigdagentijd",
           season: "Veertigdagentijd • Kerkelijk jaar",
-          color: "violet"
+          color: "violet",
+          secondary: ""
         };
       }
       if ((m === 4 && day > 10) || m === 5) {
         return {
           title: isSunday ? "Zondag van Pasen" : "Dag in de Paastijd",
           season: "Paastijd • Kerkelijk jaar",
-          color: "white"
+          color: "white",
+          secondary: ""
         };
       }
       return {
         title: isSunday ? "Zondag door het jaar" : "Feria door het jaar",
         season: "Romeinse kalender",
-        color: "green"
+        color: "green",
+        secondary: ""
       };
     }
 
     function renderLiturgicalWeek() {
       const active = weekDaysData[selectedDayIdx];
       if (!active) return;
-
-      const colorInfo = COLOR_MAP[active.color] || COLOR_MAP.green;
-      document.getElementById("liturgy-date").textContent = active.longDate;
-      document.getElementById("liturgy-title").textContent = active.title;
-      document.getElementById("liturgy-season").textContent = active.season;
-      document.getElementById("liturgy-color-name").textContent = colorInfo.label;
-      document.getElementById("liturgy-swatch").style.background = colorInfo.hex;
-      document.getElementById("liturgy-card").style.borderTopColor =
-        active.color === "white" ? "#b8924a" : colorInfo.hex;
-
-      const strip = document.getElementById("week-strip");
-      strip.innerHTML = weekDaysData.map((item, idx) => {
-        const cInfo = COLOR_MAP[item.color] || COLOR_MAP.green;
-        return `
-          <button type="button" class="day-chip ${idx === selectedDayIdx ? "active" : ""}" onclick="selectLiturgicalDay(${idx})">
-            <div class="day-chip-top">
-              <span>${item.shortDate}</span>
-              <span class="liturgy-swatch" style="background:${cInfo.hex};"></span>
-            </div>
-            <span class="day-chip-title">${item.title}</span>
-          </button>
-        `;
-      }).join("");
-    }
-
-    function selectLiturgicalDay(idx) {
-      selectedDayIdx = idx;
-      renderLiturgicalWeek();
-    }
-
-    function loadLiturgicalWeek() {
-      const baseDate = new Date();
-      weekDaysData = [];
-
-      for (let i = 0; i < 7; i++) {
-        const d = new Date(baseDate);
-        d.setDate(baseDate.getDate() + i);
-        const fb = computeFallbackForDate(d);
-        weekDaysData.push({
-          dateObj: d,
-          longDate: formatLongDate(d),
-          shortDate: formatShortChipDate(d, i),
-          title: fb.title,
-          season: fb.season,
-          color: fb.color
-        });
-      }
-
-      renderLiturgicalWeek();
-
-      // Verrijk alle 7 dagen parallel met live data van de Romeinse kalender API
-      weekDaysData.forEach((item, idx) => {
-        const y = item.dateObj.getFullYear();
-        const m = item.dateObj.getMonth() + 1;
-        const day = item.dateObj.getDate();
-        fetch(`https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en/${y}/${m}/${day}`)
-          .then(r => r.ok ? r.json() : null)
-          .then(data => {
-            if (!data || !data.celebrations || data.celebrations.length === 0) return;
-            const mainCel = data.celebrations[0];
-            const colorKey = (mainCel.colour || data.season || item.color).toLowerCase();
-            const seasonNl = SEASON_MAP[(data.season || "").toLowerCase()] || "Romeinse kalender";
-            const rank = mainCel.rank ? ` (${mainCel.rank})` : "";
-            weekDaysData[idx].title = mainCel.title;
-            weekDaysData[idx].season = `${seasonNl}${rank} • Officiële Romeinse kalender`;
-            weekDaysData[idx].color = colorKey;
-            renderLiturgicalWeek();
-          })
-          .catch(() => {});
-      });
-    }
-
-    loadLiturgicalWeek();
-
-    const feeds = [
-      {
-        name: "Alle kerken (compleet overzicht)",
-        address: "Haarlem, Bloemendaal, Overveen, Aerdenhout & Zandvoort",
-        file: "rkhaarlem.ics",
-        featured: true
-      },
-      {
-        name: "Kathedrale Basiliek St. Bavo",
-        address: "Leidsevaart 146, Haarlem • Incl. doordeweekse missen & Angelusgebed",
-        file: "st-bavo-kathedraal.ics"
-      },
-      {
-        name: "St. Josephkerk",
-        address: "Jansstraat 43, Haarlem Centrum",
-        file: "st-joseph.ics"
-      },
-      {
-        name: "Moeder van de Verlosser",
-        address: "Professor Eijkmanlaan 48, Haarlem Schalkwijk",
-        file: "moeder-van-de-verlosser.ics"
-      },
-      {
-        name: "H. Antonius (Groenmarkt)",
-        address: "Groenmarkt 13, Haarlem",
-        file: "antonius-groenmarkt.ics"
-      },
-      {
-        name: "H. Drie-Eenheid",
-        address: "Zomerzorgerlaan 32, Bloemendaal",
-        file: "drie-eenheid-bloemendaal.ics"
-      },
-      {
-        name: "O.L.V. Onbevlekt Ontvangen",
-        address: "Korte Zijlweg 7, Overveen",
-        file: "olv-overveen.ics"
-      },
-      {
-        name: "H. Antonius (Aerdenhout)",
-        address: "Sparrenlaan 9, Aerdenhout",
-        file: "antonius-aerdenhout.ics"
-      },
-      {
-        name: "St. Agatha",
-        address: "Grote Krocht 45, Zandvoort",
-        file: "st-agatha-zandvoort.ics"
-      },
-      {
-        name: "English Mass / Engelstalige vieringen",
-        address: "Alle Engelstalige vieringen binnen het parochieverband",
-        file: "english-mass.ics"
-      }
-    ];
-
-    function copyTextToClipboard(text, onSuccess) {
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(onSuccess).catch(() => fallbackCopy(text, onSuccess));
-      } else {
-        fallbackCopy(text, onSuccess);
-      }
-    }
-
-    function fallbackCopy(text, callback) {
-      const ta = document.createElement("textarea");
-      ta.value = text;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.focus();
-      ta.select();
-      try {
-        document.execCommand("copy");
-        callback();
-      } catch (e) {
-        prompt("Kopieer deze tekst:", text);
-      }
-      document.body.removeChild(ta);
-    }
-
-    function copyLink(url, btn) {
-      copyTextToClipboard(url, () => {
-        btn.textContent = "Gekopieerd!";
-        btn.classList.add("copied");
-        setTimeout(() => {
-          btn.textContent = "Kopieer link";
-          btn.classList.remove("copied");
-        }, 2500);
-      });
-    }
-
-    /* Dialoogbox functies */
-    const modal = document.getElementById("feedback-modal");
-
-    function openFeedbackModal() {
-      document.getElementById("modal-status").style.display = "none";
-      if (typeof modal.showModal === "function") {
-        modal.showModal();
-      } else {
-        modal.setAttribute("open", "");
-      }
-    }
-
-    function closeFeedbackModal() {
-      if (typeof modal.close === "function") {
-        modal.close();
-      } else {
-        modal.removeAttribute("open");
-      }
-    }
-
-    modal.addEventListener("click", (e) => {
-      const rect = modal.getBoundingClientRect();
-      const clickedOutside =
-        e.clientX < rect.left || e.clientX > rect.right ||
-        e.clientY < rect.top || e.clientY > rect.bottom;
-      if (clickedOutside) closeFeedbackModal();
-    });
-
-    function buildFeedbackPayload() {
-      const category = document.getElementById("fb-category").value;
-      const church = document.getElementById("fb-church").value;
-      const message = document.getElementById("fb-message").value.trim() || "(Geen extra toelichting ingevuld)";
-      const deviceInfo = navigator.userAgent;
-
-      const subject = `Melding Vieringen Agenda: ${category}`;
-      const body = [
-        `Onderwerp: ${category}`,
-        `Kerk: ${church}`,
-        ``,
-        `Toelichting:`,
-        message,
-        ``,
-        `--- Technische gegevens ---`,
-        `Laatste agenda-sync: ${lastSyncTimestamp}`,
-        `Pagina: ${window.location.href}`,
-        `Toestel/Browser: ${deviceInfo}`
-      ].join("\n");
-
-      return { subject, body };
-    }
-
-    function sendFeedbackEmail() {
-      const { subject, body } = buildFeedbackPayload();
-      const mailtoUrl = `mailto:${encodeURIComponent(SUPPORT_EMAIL)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      window.location.href = mailtoUrl;
-
-      const status = document.getElementById("modal-status");
-      status.textContent = "Uw e-mailprogramma wordt geopend met de ingevulde melding.";
-      status.style.display = "block";
-    }
-
-    function copyFeedbackText() {
-      const { subject, body } = buildFeedbackPayload();
-      const fullText = `${subject}\n\n${body}`;
-      copyTextToClipboard(fullText, () => {
-        const status = document.getElementById("modal-status");
-        status.textContent = `Melding gekopieerd! U kunt deze nu plakken in een e-mail naar ${SUPPORT_EMAIL}.`;
-        status.style.display = "block";
-      });
-    }
-
-    function renderCards(liveData) {
-      const list = document.getElementById("list");
-      list.innerHTML = "";
-
-      feeds.forEach(f => {
-        const httpsUrl = httpsBase + f.file;
-        const webcalUrl = webcalBase + f.file;
-        const summary = liveData && liveData.feeds ? liveData.feeds[f.file] : null;
-
-        let pillHtml = "";
-        if (summary) {
-          if (summary.next_time && summary.next_title) {
-            pillHtml = `<span class="next-pill">Eerstvolgende: ${summary.next_time} — ${summary.next_title}</span>`;
-          } else {
-            pillHtml = `<span class="next-pill empty">Momenteel geen reguliere vieringen op het rooster</span>`;
-          }
-        }
-
-        const div = document.createElement("div");
-        div.className = "card" + (f.featured ? " featured" : "");
-        div.innerHTML = `
-          <div class="church-info">
-            <span class="church-name">${f.name}</span>
-            <span class="church-address">${f.address}</span>
-            ${pillHtml}
-          </div>
-          <div class="actions">
-            <a class="btn primary-sub" href="${webcalUrl}">Abonneer (Apple)</a>
-            <button type="button" class="btn-action secondary" onclick="copyLink('${httpsUrl}', this)">Kopieer link</button>
-            <a class="btn outline" href="${httpsUrl}" download="${f.file}">Download .ics</a>
-          </div>
-        `;
-        list.appendChild(div);
-      });
-    }
-
-    renderCards(null);
-
-    fetch("events.json?t=" + Date.now())
-      .then(r => r.ok ? r.json() : null)
-      .then(data => {
-        if (!data) return;
-
-        if (data.updated_at) {
-          lastSyncTimestamp = data.updated_at;
-          document.getElementById("sync-text").textContent = "Laatst bijgewerkt: " + data.updated_at;
-          document.getElementById("footer-sync").textContent = "Laatste synchronisatie met rkhaarlem.nl: " + data.updated_at;
-        }
-
-        if (data.upcoming && data.upcoming.length > 0) {
-          const dashboard = document.getElementById("top-dashboard");
-          const box = document.getElementById("upcoming-box");
-          const ul = document.getElementById("upcoming-list");
-          ul.innerHTML = data.upcoming.slice(0, 4).map(ev => `
-            <li class="upcoming-item">
-              <div>
-                <strong>${ev.time}</strong>
-                <span>${ev.title}</span>
-              </div>
-              <small>${ev.location}</small>
-            </li>
-          `).join("");
-          box.style.display = "flex";
-          dashboard.classList.remove("single-col");
-        }
-
-        renderCards(data);
-      })
-      .catch(() => {});
-  </script>
-</body>
-</html>
