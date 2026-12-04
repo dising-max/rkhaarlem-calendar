@@ -8,7 +8,8 @@ from ics import Calendar, Event
 
 URL = "https://rkhaarlem.nl/vieringen/"
 CAL_API_BASE = "https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/2.1)"}
+UNIVERSALIS_LATIN_BASE = "https://universalis.com/L"
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/2.2)"}
 
 DUTCH_MONTHS = {
     "januari": 1, "februari": 2, "maart": 3, "april": 4,
@@ -113,10 +114,12 @@ CHURCH_FEEDS = {
     ),
 }
 
+
 def make_stable_uid(start_dt: datetime, location: str, title: str) -> str:
     loc_slug = re.sub(r"[^a-z0-9]+", "", location.lower())[:25]
     title_slug = re.sub(r"[^a-z0-9]+", "", title.lower())[:20]
     return f"{start_dt.strftime('%Y%m%d-%H%M')}-{loc_slug}-{title_slug}@rkhaarlem.nl"
+
 
 def match_church_feed(text: str):
     t = text.lower()
@@ -125,14 +128,17 @@ def match_church_feed(text: str):
             return filename, full_location
     return None, None
 
+
 def is_english_celebration(title: str, description: str = "") -> bool:
     combined = f"{title} {description}".lower()
     return any(kw in combined for kw in ["english", "engels", "international mass"])
+
 
 def format_dutch_dt(dt: datetime) -> str:
     day_name = DUTCH_DAYS_SHORT[dt.weekday()]
     month_name = DUTCH_MONTHS_SHORT[dt.month]
     return f"{day_name} {dt.day} {month_name}, {dt.strftime('%H:%M')} uur"
+
 
 def save_calendar(events: list, filename: str):
     cal = Calendar(events=sorted(events, key=lambda e: e.begin))
@@ -140,13 +146,46 @@ def save_calendar(events: list, filename: str):
         f.writelines(cal.serialize_iter())
     print(f"Saved {len(events)} events to {filename}")
 
-def generate_liturgical_calendar(today: date, filename: str = "liturgische-kalender.ics"):
+
+def fetch_daily_liturgical_prayers(start_date: date, days_back: int = 3, days_ahead: int = 14) -> dict:
+    """Haalt voor elke dag het officiële Romeinse Openingsgebed (Collecta) op via Universalis (Latijn)."""
+    prayers_by_date = {}
+    for offset in range(-days_back, days_ahead + 1):
+        target = start_date + timedelta(days=offset)
+        date_str = target.strftime("%Y%m%d")
+        iso_key = target.strftime("%Y-%m-%d")
+        url = f"{UNIVERSALIS_LATIN_BASE}/{date_str}/jsonpmass.js"
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=10)
+            if not r.ok:
+                continue
+            raw = r.text.strip()
+            json_str = re.sub(r"^[^(]+\(|\);?\s*$", "", raw)
+            data = json.loads(json_str)
+
+            collect_html = data.get("Mass_C", "")
+            collect_text = BeautifulSoup(collect_html, "html.parser").get_text("\n", strip=True)
+
+            if collect_text:
+                prayers_by_date[iso_key] = {
+                    "title": data.get("day", "Oratio Collecta"),
+                    "collect_la": collect_text,
+                    "source": "Missale Romanum / Universalis"
+                }
+        except Exception:
+            continue
+    print(f"Fetched {len(prayers_by_date)} daily liturgical prayers")
+    return prayers_by_date
+
+
+def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str = "liturgische-kalender.ics"):
     """Genereert een heel jaar (365 dagen) aan liturgische dagen als hele-dag-afspraken."""
     liturgical_events = []
 
     for offset in range(365):
         target = today + timedelta(days=offset)
         mmdd = f"{target.month:02d}-{target.day:02d}"
+        iso_key = target.strftime("%Y-%m-%d")
 
         title = None
         color_nl = "Groen"
@@ -205,6 +244,14 @@ def generate_liturgical_calendar(today: date, filename: str = "liturgische-kalen
             desc_lines.append(f"Rang: {rank_nl}")
         if secondary_note:
             desc_lines.append(secondary_note)
+
+        # Voeg het Latijnse openingsgebed toe als het voor deze dag is opgehaald
+        if iso_key in daily_prayers and daily_prayers[iso_key].get("collect_la"):
+            desc_lines.append("")
+            desc_lines.append("Oratio Collecta (Latijn):")
+            desc_lines.append(daily_prayers[iso_key]["collect_la"])
+
+        desc_lines.append("")
         desc_lines.append("Bron: Romeinse kalender • Bisdom Haarlem-Amsterdam")
 
         ev = Event()
@@ -217,6 +264,7 @@ def generate_liturgical_calendar(today: date, filename: str = "liturgische-kalen
 
     save_calendar(liturgical_events, filename)
     return liturgical_events
+
 
 def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, existing_slots: set):
     """Leest het vaste weekrooster onderaan /vieringen/ (Maandag t/m Zaterdag) en genereert 12 weken vooruit."""
@@ -294,6 +342,7 @@ def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, exis
 
     return generated
 
+
 def scrape_celebrations():
     resp = requests.get(URL, headers=HEADERS, timeout=15)
     resp.raise_for_status()
@@ -367,10 +416,11 @@ def scrape_celebrations():
     for filename, events in church_events.items():
         save_calendar(events, filename)
 
-    # 4. Genereer de volledige liturgische kalender (365 dagen vooruit)
-    liturgical_events = generate_liturgical_calendar(now.date(), "liturgische-kalender.ics")
+    # 4. Haal het daggebed op (-3 tot +14 dagen) en genereer de liturgische jaarkalender (365 dagen)
+    daily_prayers = fetch_daily_liturgical_prayers(now.date(), days_back=3, days_ahead=14)
+    liturgical_events = generate_liturgical_calendar(now.date(), daily_prayers, "liturgische-kalender.ics")
 
-    # 5. Schrijf events.json weg voor de live weergave en status-badge op index.html
+    # 5. Schrijf events.json weg voor de live weergave, status-badge en daggebeden op index.html
     upcoming_all = sorted(
         [e for e in all_events if e.begin.datetime >= now],
         key=lambda e: e.begin
@@ -411,11 +461,13 @@ def scrape_celebrations():
             for e in upcoming_all[:6]
         ],
         "feeds": feed_summaries,
+        "daily_prayers": daily_prayers,
     }
 
     with open("events.json", "w", encoding="utf-8") as jf:
         json.dump(status_payload, jf, ensure_ascii=False, indent=2)
-    print("Saved live summary to events.json")
+    print("Saved live summary and daily prayers to events.json")
+
 
 if __name__ == "__main__":
     scrape_celebrations()
