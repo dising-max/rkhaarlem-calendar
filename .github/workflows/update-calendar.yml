@@ -2,15 +2,18 @@ name: Update RK Haarlem Calendar
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    # Draait elke ochtend automatisch om 06:15 UTC (07:15 wintertijd / 08:15 zomertijd)
+    - cron: '15 6 * * *'
   workflow_dispatch:
+    # Maakt het mogelijk om de workflow handmatig te starten via Actions -> Run workflow
 
 permissions:
   contents: write
 
 jobs:
-  build-ics:
+  build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -18,19 +21,24 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install requests beautifulsoup4 ics
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 ics
 
-      - name: Run scraper
+      - name: Run RKCalender.py
         run: python RKCalender.py
 
-      - name: Commit and push updated .ics files
+      - name: Commit and push updated calendars and events.json
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add *.ics
-          git diff --staged --quiet || git commit -m "Update calendar feeds"
-          git pull --rebase
-          git push
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add *.ics events.json
+          if git diff --staged --quiet; then
+            echo "Geen wijzigingen in kalenders of events.json"
+          else
+            git commit -m "Automatische update vieringen, liturgische kalender & events.json"
+            git push
+          fi
