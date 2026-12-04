@@ -499,7 +499,6 @@
       font-weight: 500;
     }
 
-    /* Compacte detailbalk onderaan de weekstrip wanneer op een andere dag wordt geklikt */
     .selected-day-banner {
       margin-top: 12px;
       background: var(--bg-page);
@@ -538,17 +537,27 @@
     /* 2-koloms hoofdgedeelte onder de weekbalk */
     .content-grid {
       display: grid;
-      grid-template-columns: 330px 1fr;
+      grid-template-columns: 350px 1fr;
       gap: 22px;
       align-items: start;
     }
 
-    .guide-box {
+    .left-column {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .guide-box, .saints-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-left: 4px solid var(--diocese-red);
       border-radius: 8px;
       padding: 18px;
+    }
+
+    .saints-box {
+      border-left-color: #6b21a8;
     }
 
     .guide-title {
@@ -578,6 +587,83 @@
       color: var(--text-muted);
       display: block;
       line-height: 1.5;
+    }
+
+    /* Heiligenkalender & Naamdagen kaart */
+    .saints-search {
+      width: 100%;
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.86rem;
+      padding: 8px 11px;
+      border: 1px solid #cccccc;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      background: var(--bg-page);
+      color: var(--text-main);
+    }
+
+    .saints-search:focus {
+      outline: none;
+      background: #ffffff;
+      border-color: var(--diocese-red);
+    }
+
+    .saints-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+
+    .saint-row {
+      background: var(--bg-page);
+      border-radius: 6px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .saint-row-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--diocese-red);
+    }
+
+    .saint-row-name {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-main);
+      line-height: 1.35;
+    }
+
+    .saint-row-meta {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    .saints-footer-links {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .saints-footer-links a {
+      color: var(--diocese-red);
+      text-decoration: none;
+      font-weight: 500;
     }
 
     .right-column {
@@ -907,7 +993,6 @@
       display: none;
     }
 
-    /* Tablet & iPad */
     @media (max-width: 1040px) {
       .liturgy-timeline {
         grid-template-columns: repeat(3, 1fr);
@@ -921,7 +1006,6 @@
       }
     }
 
-    /* iPhone & Mobile Phones */
     @media (max-width: 640px) {
       header {
         padding: 20px 16px 18px;
@@ -1001,7 +1085,12 @@
         </div>
         <div id="prayer-content"></div>
         <div class="prayer-footer-bar">
-          <a href="https://www.rkk.nl/" target="_blank" rel="noopener">Dagelijkse lezingen &amp; getijden &rarr;</a>
+          <span><strong>Officiële bronnen:</strong></span>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="https://getijden.kdoc.nl/" target="_blank" rel="noopener">Getijdengebed (NL) &rarr;</a>
+            <a href="https://www.kerknet.be/liturgie-van-de-dag" target="_blank" rel="noopener">Lezingen van de dag (NL) &rarr;</a>
+            <a href="https://universalis.com/la/" target="_blank" rel="noopener">Liturgia Horarum (Latijn) &rarr;</a>
+          </div>
         </div>
       </div>
 
@@ -1013,21 +1102,41 @@
 
     <!-- 2-KOLOMS HOOFDINHOUD -->
     <main class="content-grid">
-      <aside class="guide-box">
-        <div class="guide-title">Hoe werkt het abonneren?</div>
-        <div class="guide-item">
-          <strong>iPhone &amp; iPad (Apple Agenda)</strong>
-          <span>Tik op <em>Kopieer link</em> en ga naar <em>Instellingen &rarr; Apps &rarr; Agenda &rarr; Agenda-accounts &rarr; Voeg account toe &rarr; Andere &rarr; Voeg agenda-abonnement toe</em>.</span>
-        </div>
-        <div class="guide-item">
-          <strong>Mac (Apple Agenda)</strong>
-          <span>Klik op <em>Kopieer link</em>, open Apple Agenda en kies in de menubalk <em>Archief &rarr; Nieuw agenda-abonnement&hellip;</em> (<code>&#8997;&#8984;S</code>).</span>
-        </div>
-        <div class="guide-item">
-          <strong>Google Agenda &amp; Outlook</strong>
-          <span>Klik op <em>Kopieer link</em> en voeg de URL toe via <em>Andere agenda's (+) &rarr; Via URL</em> (Google) of <em>Abonneren vanaf internet</em> (Outlook).</span>
-        </div>
-      </aside>
+      <div class="left-column">
+        <aside class="guide-box">
+          <div class="guide-title">Hoe werkt het abonneren?</div>
+          <div class="guide-item">
+            <strong>iPhone &amp; iPad (Apple Agenda)</strong>
+            <span>Tik op <em>Kopieer link</em> en ga naar <em>Instellingen &rarr; Apps &rarr; Agenda &rarr; Agenda-accounts &rarr; Voeg account toe &rarr; Andere &rarr; Voeg agenda-abonnement toe</em>.</span>
+          </div>
+          <div class="guide-item">
+            <strong>Mac (Apple Agenda)</strong>
+            <span>Klik op <em>Kopieer link</em>, open Apple Agenda en kies in de menubalk <em>Archief &rarr; Nieuw agenda-abonnement&hellip;</em> (<code>&#8997;&#8984;S</code>).</span>
+          </div>
+          <div class="guide-item">
+            <strong>Google Agenda &amp; Outlook</strong>
+            <span>Klik op <em>Kopieer link</em> en voeg de URL toe via <em>Andere agenda's (+) &rarr; Via URL</em> (Google) of <em>Abonneren vanaf internet</em> (Outlook).</span>
+          </div>
+        </aside>
+
+        <!-- Heiligenkalender & Naamdagen overzicht -->
+        <section class="saints-box" aria-label="Heiligenoverzicht">
+          <h2 class="guide-title">Heiligen &amp; Naamdagen</h2>
+          <input
+            type="search"
+            class="saints-search"
+            id="saints-search"
+            placeholder="Zoek heilige of doopnaam (bijv. Bavo, Nicolaas, Lucia)..."
+            oninput="filterSaintsList(this.value)"
+          >
+          <ul class="saints-list" id="saints-list"></ul>
+          <div class="saints-footer-links">
+            <span>Meer over heiligenlevens &amp; kalenders:</span>
+            <a href="https://www.heiligen.net/" target="_blank" rel="noopener">Heiligen.net (Nederlands register) &rarr;</a>
+            <a href="https://ordo.fsspx.org/nl/saints?source=belgica" target="_blank" rel="noopener">Traditionele heiligenkalender (1962) &rarr;</a>
+          </div>
+        </section>
+      </div>
 
       <div class="right-column">
         <section class="upcoming-box" id="upcoming-box" style="display:none;">
@@ -1132,97 +1241,127 @@
     };
 
     const FIXED_FEASTS_NL = {
+      "06-05": {
+        date: "5 jun",
+        title: "H. Bonifatius, bisschop en martelaar",
+        color: "red",
+        rank: "Feest",
+        note: "Apostel van de Germanen, bij Dokkum gestorven als martelaar in 754."
+      },
       "07-09": {
+        date: "9 jul",
         title: "HH. Martelaren van Gorcum",
         color: "red",
         rank: "Feest",
         note: "Negentien priesters en religieuzen die in 1572 stierven voor hun trouw aan het katholiek geloof en de paus."
       },
       "10-01": {
+        date: "1 okt",
         title: "H. Bavo, patroon van het bisdom",
         color: "white",
         rank: "Hoogfeest",
         note: "Patroonheilige van het Bisdom Haarlem-Amsterdam en van de kathedrale basiliek."
       },
+      "11-07": {
+        date: "7 nov",
+        title: "H. Willibrord, bisschop",
+        color: "white",
+        rank: "Feest",
+        note: "Geloofsverkondiger van onze streken en eerste bisschop van Utrecht."
+      },
       "11-30": {
+        date: "30 nov",
         title: "H. Andreas, apostel",
         color: "red",
         rank: "Feest",
         note: "Eerstgeroepen apostel van Jezus en broer van Simon Petrus."
       },
       "12-03": {
+        date: "3 dec",
         title: "H. Franciscus Xaverius, priester",
         color: "white",
         rank: "Verplichte gedachtenis",
         note: "Medestichter van de jezuïeten en groot missionaris in Azië (India en Japan)."
       },
       "12-04": {
+        date: "4 dec",
         title: "H. Johannes van Damascus, priester en kerkleraar",
         color: "violet",
         rank: "Vrije gedachtenis",
         note: "Syrische monnik en theoloog (8e eeuw), verdediger van de verering van heilige iconen."
       },
       "12-06": {
+        date: "6 dec",
         title: "H. Nicolaas, bisschop",
         color: "violet",
         rank: "Vrije gedachtenis",
         note: "Bisschop van Myra (4e eeuw), bekend om zijn naastenliefde en zorg voor kinderen en armen."
       },
       "12-07": {
+        date: "7 dec",
         title: "H. Ambrosius, bisschop en kerkleraar",
         color: "white",
         rank: "Verplichte gedachtenis",
         note: "Bisschop van Milaan (4e eeuw), kerkvader en leermeester die de H. Augustinus doopte."
       },
       "12-08": {
+        date: "8 dec",
         title: "Onbevlekte Ontvangenis van de H. Maagd Maria",
         color: "white",
         rank: "Hoogfeest",
         note: "Hoogfeest ter ere van Maria, die vanaf het eerste ogenblik van haar bestaan gevrijwaard bleef van de erfzonde."
       },
       "12-13": {
+        date: "13 dec",
         title: "H. Lucia, maagd en martelares",
         color: "red",
         rank: "Verplichte gedachtenis",
         note: "Martelares uit Syracuse (Sicilië, 304), wier naam 'licht' betekent."
       },
       "12-14": {
+        date: "14 dec",
         title: "H. Johannes van het Kruis, priester en kerkleraar",
         color: "white",
         rank: "Verplichte gedachtenis",
         note: "Spaanse karmeliet, mysticus en hervormer samen met de H. Teresia van Avila."
       },
       "12-25": {
+        date: "25 dec",
         title: "Geboorte van de Heer – Kerstmis",
         color: "white",
         rank: "Hoogfeest",
         note: "Hoogfeest van de menswording van Jezus Christus te Betlehem."
       },
       "12-26": {
+        date: "26 dec",
         title: "H. Stefanus, eerste martelaar",
         color: "red",
         rank: "Feest",
         note: "Een van de zeven eerste diakens van Jeruzalem en de eerste martelaar van de Kerk."
       },
       "12-27": {
+        date: "27 dec",
         title: "H. Johannes, apostel en evangelist",
         color: "white",
         rank: "Feest",
         note: "De leerling die Jezus liefhad, schrijver van het vierde evangelie."
       },
       "12-28": {
+        date: "28 dec",
         title: "HH. Onnozele Kinderen, martelaren",
         color: "red",
         rank: "Feest",
         note: "Gedachtenis van de jonge kinderen van Betlehem die door koning Herodes werden gedood."
       },
       "01-01": {
+        date: "1 jan",
         title: "H. Maria Moeder van God",
         color: "white",
         rank: "Hoogfeest",
         note: "Octaafdag van Kerstmis en Wereldgebedsdag voor de Vrede."
       },
       "01-06": {
+        date: "6 jan",
         title: "Openbaring des Heren – Driekoningen",
         color: "white",
         rank: "Hoogfeest",
@@ -1233,6 +1372,8 @@
     let timelineDays = [];
     let selectedSideIndex = null;
     let prayersConfig = null;
+    let liveDailyPrayers = {};
+    let allSaintsRegistry = [];
     let currentPrayerLang = "dual";
     let prayerDrawerOpen = false;
 
@@ -1327,21 +1468,35 @@
     function getTodayPrayerEntry() {
       const todayItem = timelineDays[3];
       if (!todayItem) return null;
-      const defaultEntry = {
-        title_nl: "Gebed van de dag (" + todayItem.title + ")",
-        text_nl: "Voeg uw Nederlandse gebedstekst toe in gebeden.json onder '" + todayItem.seasonKey + "' of '" + todayItem.mmdd + "'.",
-        title_la: "Oratio Diei (" + todayItem.title + ")",
-        text_la: "Adde textum Latinum in gebeden.json sub '" + todayItem.seasonKey + "' vel '" + todayItem.mmdd + "'."
-      };
 
-      if (!prayersConfig) return defaultEntry;
-      if (prayersConfig.feasts && prayersConfig.feasts[todayItem.mmdd]) {
-        return prayersConfig.feasts[todayItem.mmdd];
+      const y = todayItem.dateObj.getFullYear();
+      const m = String(todayItem.dateObj.getMonth() + 1).padStart(2, "0");
+      const d = String(todayItem.dateObj.getDate()).padStart(2, "0");
+      const isoKey = y + "-" + m + "-" + d;
+
+      const fallbackSeason = (prayersConfig && prayersConfig.seasons && prayersConfig.seasons[todayItem.seasonKey]) || {};
+      const fallbackFeast = (prayersConfig && prayersConfig.feasts && prayersConfig.feasts[todayItem.mmdd]) || null;
+
+      if (liveDailyPrayers[isoKey] && liveDailyPrayers[isoKey].collect_la) {
+        const dp = liveDailyPrayers[isoKey];
+        const nlSource = fallbackFeast || fallbackSeason;
+        return {
+          title_nl: nlSource.title_nl || "Gebed van de dag (" + todayItem.title + ")",
+          text_nl: nlSource.text_nl || "Zie het officiële Latijnse openingsgebed hiernaast of volg de dagelijkse getijden via getijden.kdoc.nl.",
+          title_la: "Oratio Collecta – " + (dp.title || todayItem.title),
+          text_la: dp.collect_la
+        };
       }
-      if (prayersConfig.seasons && prayersConfig.seasons[todayItem.seasonKey]) {
-        return prayersConfig.seasons[todayItem.seasonKey];
-      }
-      return defaultEntry;
+
+      if (fallbackFeast) return fallbackFeast;
+      if (fallbackSeason.title_nl) return fallbackSeason;
+
+      return {
+        title_nl: "Gebed van de dag (" + todayItem.title + ")",
+        text_nl: "Heer, open ons hart voor uw woord en begeleid ons op deze dag door Christus onze Heer. Amen.",
+        title_la: "Oratio Diei (" + todayItem.title + ")",
+        text_la: "Domine, aperi cor nostrum ad verbum tuum, et dirige nos in pace per Christum Dominum nostrum. Amen."
+      };
     }
 
     function renderPrayerDrawer() {
@@ -1396,6 +1551,56 @@
       if (!entry) return;
       const text = entry.title_nl + "\n" + entry.text_nl + "\n\n" + entry.title_la + "\n" + entry.text_la;
       copyLink(text, btn);
+    }
+
+    function buildDefaultSaintsList() {
+      return Object.keys(FIXED_FEASTS_NL).map(function(mmdd) {
+        const item = FIXED_FEASTS_NL[mmdd];
+        return {
+          date: item.date,
+          mmdd: mmdd,
+          name: item.title,
+          rank: item.rank,
+          color: item.color,
+          color_nl: (COLOR_MAP[item.color] || COLOR_MAP.green).label,
+          note: item.note || ""
+        };
+      });
+    }
+
+    function renderSaintsList(items) {
+      const ul = document.getElementById("saints-list");
+      if (!items || items.length === 0) {
+        ul.innerHTML = '<li class="saint-row"><span class="saint-row-meta">Geen heiligen gevonden voor deze zoekopdracht.</span></li>';
+        return;
+      }
+
+      ul.innerHTML = items.map(function(s) {
+        const cInfo = COLOR_MAP[s.color] || COLOR_MAP.green;
+        const noteHtml = s.note ? '<span class="saint-row-meta">' + s.note + '</span>' : '';
+        return '<li class="saint-row">' +
+          '<div class="saint-row-top">' +
+            '<span>' + s.date + ' &bull; ' + s.rank + '</span>' +
+            '<span class="liturgy-swatch" style="background:' + cInfo.hex + ';" title="Kleur: ' + cInfo.label + '"></span>' +
+          '</div>' +
+          '<span class="saint-row-name">' + s.name + '</span>' +
+          noteHtml +
+        '</li>';
+      }).join("");
+    }
+
+    function filterSaintsList(query) {
+      const q = (query || "").trim().toLowerCase();
+      if (!q) {
+        renderSaintsList(allSaintsRegistry.slice(0, 12));
+        return;
+      }
+      const filtered = allSaintsRegistry.filter(function(s) {
+        return (s.name && s.name.toLowerCase().includes(q)) ||
+               (s.date && s.date.toLowerCase().includes(q)) ||
+               (s.note && s.note.toLowerCase().includes(q));
+      });
+      renderSaintsList(filtered);
     }
 
     function renderTimeline() {
@@ -1731,6 +1936,9 @@
       });
     }
 
+    allSaintsRegistry = buildDefaultSaintsList();
+    renderSaintsList(allSaintsRegistry.slice(0, 12));
+
     try {
       loadLiturgicalTimeline();
     } catch (e) {}
@@ -1757,6 +1965,33 @@
           lastSyncTimestamp = data.updated_at;
           document.getElementById("sync-text").textContent = "Laatst bijgewerkt: " + data.updated_at;
           document.getElementById("footer-sync").textContent = "Laatste synchronisatie met rkhaarlem.nl: " + data.updated_at;
+        }
+
+        if (data.daily_prayers) {
+          liveDailyPrayers = data.daily_prayers;
+          if (prayerDrawerOpen) renderPrayerDrawer();
+        }
+
+        if (data.upcoming_saints && data.upcoming_saints.length > 0) {
+          const merged = data.upcoming_saints.map(function(s) {
+            const fixed = FIXED_FEASTS_NL[s.mmdd];
+            return {
+              date: s.date,
+              mmdd: s.mmdd,
+              name: s.name,
+              rank: s.rank,
+              color: s.color,
+              color_nl: s.color_nl,
+              note: fixed ? fixed.note : ""
+            };
+          });
+          buildDefaultSaintsList().forEach(function(def) {
+            if (!merged.some(function(m) { return m.mmdd === def.mmdd; })) {
+              merged.push(def);
+            }
+          });
+          allSaintsRegistry = merged;
+          filterSaintsList(document.getElementById("saints-search").value);
         }
 
         if (data.upcoming && data.upcoming.length > 0) {
