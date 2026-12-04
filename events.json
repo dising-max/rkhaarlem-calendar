@@ -1,5 +1,5 @@
 {
-  "updated_at": "04-12-2026 om 16:51 uur",
+  "updated_at": "04-12-2026 om 18:40 uur",
   "upcoming": [
     {
       "title": "H. Mis St. Josephkerk, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid",
@@ -30,31 +30,61 @@
       "title": "Heilige Mis Tweede zondag van de advent",
       "time": "zo 6 dec, 10:00 uur",
       "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "Heilige Mis Tweede zondag van de advent",
+      "time": "zo 6 dec, 11:00 uur",
+      "location": "St. Josephkerk"
+    },
+    {
+      "title": "Holy Mass (English) Second Sunday of Advent",
+      "time": "zo 6 dec, 19:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "H. Mis St. Bavo",
+      "time": "ma 7 dec, 09:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "time": "di 8 dec, 19:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "Angelusgebed in Mariakapel St. Bavo",
+      "time": "wo 9 dec, 12:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "time": "wo 9 dec, 19:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
-      "count": 121,
+      "count": 184,
       "next_title": "H. Mis St. Josephkerk, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid",
       "next_time": "za 5 dec, 12:00 uur"
     },
     "english-mass.ics": {
-      "count": 3,
+      "count": 12,
       "next_title": "Holy Mass (English) Second Sunday of Advent",
       "next_time": "zo 6 dec, 19:00 uur"
     },
     "st-bavo-kathedraal.ics": {
-      "count": 81,
+      "count": 99,
       "next_title": "Heilige Mis Tweede zondag van de advent",
       "next_time": "zo 6 dec, 10:00 uur"
     },
     "st-joseph.ics": {
-      "count": 24,
+      "count": 40,
       "next_title": "H. Mis St. Josephkerk, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid",
       "next_time": "za 5 dec, 12:00 uur"
     },
     "moeder-van-de-verlosser.ics": {
-      "count": 4,
+      "count": 14,
       "next_title": "Woord en Communieviering Tweede zondag van de advent",
       "next_time": "zo 6 dec, 10:00 uur"
     },
@@ -69,7 +99,7 @@
       "next_time": null
     },
     "olv-overveen.ics": {
-      "count": 6,
+      "count": 16,
       "next_title": "Heilige Mis Tweede zondag van de advent",
       "next_time": "zo 6 dec, 10:00 uur"
     },
@@ -79,15 +109,590 @@
       "next_time": null
     },
     "st-agatha-zandvoort.ics": {
-      "count": 6,
+      "count": 15,
       "next_title": "Heilige Mis Tweede zondag van de advent",
       "next_time": "zo 6 dec, 10:00 uur"
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "Feria van de Advent (Paars)",
+      "next_title": "H. Johannes van Damascus, priester en kerkleraar (Paars)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
-  "daily_prayers": {}
+  "ordo_days": {
+    "2026-12-04": {
+      "fasting": "Wekelijkse onthoudingsdag (vrijdag)",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit profeet Jesaja 29,17-24.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 9,27-31."
+      },
+      "reading_texts": {
+        "first": "Zo spreekt de Heer: Nog slechts een korte tijd, dan zal de Libanon\nweer een boomgaard worden, een boomgaard die is als een woud.\nOp die dag zullen doven kunnen horen hoe uit een boek wordt voorgelezen,\nen blinden zullen met eigen ogen zien, bevrijd van duisternis en donkerheid.\nDan zullen verdrukten de Heer weer loven, zwakken juichen om de Heilige van Israël.\nWant het is gedaan met de geweldenaar, voorbij met de spotter. Ieder die op onrecht zint, zal vergaan:\nwie een ander valse beweringen ontlokt, wie de rechters in de poort wil verstrikken,\nwie het recht van de rechtvaardige schendt met loze beweringen.\nDaarom – dit zegt de Heer, die Abraham bevrijd heeft, over de nakomelingen van Jakob:\nJakob zal niet meer te schande staan, zijn gezicht niet meer van schaamte verbleken.\nWant wanneer zijn kinderen zien wat ik in hun midden heb verricht, zullen zij eerbied hebben voor mijn naam,\nde heiligheid erkennen van de Heilige van Jakob en de God van Israël vrezen.\nIeder die verward was, zal inzicht verwerven, wie altijd klaagde, is vol begrip.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "De Heer is mijn licht en mijn leidsman,\nwie zou ik vrezen?\nDe Heer is de schuts van mijn leven,\nvoor wie zou ik bang zijn?\nEén ding slechts vraag ik de Heer,\nmeer zal ik niet wensen:\ndat ik in Gods huis mag wonen zolang als ik leef.\nDat ik de beminnelijkheid van de Heer mag ervaren,\nzijn tempel weer met eigen ogen mag zien.\nIk reken er op nog tijds mijn leven,\nde weldaden van de Heer te ervaren.\nZie uit naar de Heer en houd dapper stand,\nwees moedig van hart en vertrouw op de Heer.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd waren er twee blinden die Jezus volgden en luid riepen: 'Heb medelijden met ons Zoon van David.'\nToen Hij thuis gekomen was, kwamen de blinden naar Hem toe. Jezus sprak tot hen: 'Gelooft gij dat ik de macht bezit om dit te doen?' Zij antwoordden: 'Zeker, Heer.'\nDaarop raakte Hij hun ogen aan en zeide: 'U geschie­de naar uw geloof.'\nEn hun ogen gingen open. Jezus vermaande hen op strenge toon: 'Zorgt dat niemand dit te weten komt.'\nMaar eenmaal buiten verbreidden ze zijn faam in heel die streek.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-05": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit profeet Jesaja 30,19-21.23-26.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 9,35-38.10,1.6-8."
+      },
+      "reading_texts": {
+        "first": "Zo spreekt de Heer, de heilige God van Israël: Volk van Jeruzalem, dat op de Sion woont,\nje hoeft geen tranen meer te storten. Want hij zal zich over je ontfermen als je weeklaagt, hij zal antwoorden zodra hij je hoort.\nDe Heer zal jullie brood geven in de benauwenis en water in de nood. Hij die jullie onderricht gaf,\nzal zich niet langer verbergen. Met eigen ogen zul je je leermeester zien,\nmet eigen oren zul je een stem achter je horen zeggen: ‘Dit is de weg die je moet volgen. Hier moet je rechts. Ga daar naar links.’\nDan zal hij regen geven voor het zaad waarmee je het land hebt ingezaaid. Alles wat het land voortbrengt\nzal mals en voedzaam zijn. Op die dag zullen je kudden op uitgestrekte weidegronden grazen.\nDe runderen en ezels die het land bewerken, krijgen voer dat verrijkt is met zuring, nadat het met vork en zeef is gewand.\nOp de dag van het bloedbad, wanneer de torens vallen, zullen er beken en waterstromen\nneervloeien van iedere hoge berg en van elke heuvel die zich verheft.\nDan is het licht van de maan als het licht van de zon, en het zonlicht wordt verzevenvoudigd,\nals het licht van zeven dagen tegelijk. Op die dag verbindt de Heer de wond van zijn volk\nen geneest hij de striemen die het zijn toegebracht.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Hoe goed is het te zingen voor onze God,\nhoe heerlijk hem onze lof te brengen.\nDe bouwer van Jeruzalem, dat is de Heer,\nHij brengt de ballingen van Israël bijeen.\nHij geneest wie gebroken zijn\nen verzorgt hun diepe wonden.\nHij bepaalt het getal van de sterren,\nHij roept ze alle bij hun naam.\nGroot is onze Heer en oppermachtig,\nzijn inzicht is niet te meten.\nDe Heer richt de vernederden op\nen drukt de goddelozen neer.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd ging Jezus rond door alle steden en dorpen, waar Hij onderricht gaf in hun synagogen en de Blijde Boodschap verkondigde van het Koninkrijk en alle ziekten en kwalen genas.\nBij het zien van die menigte mensen werd Hij door medelijden bewogen, omdat ze afgetobd neerlagen als schapen zonder herder.\nToen sprak Hij tot zijn leerlingen: 'De oogst is wel groot, maar arbeiders zijn er weinig.\nVraagt daarom de Heer van de oogst arbeiders te sturen om te oogsten.'\nHij riep zijn twaalf leerlin­gen bij zich en gaf hun de macht om de onreine geesten uit te drijven en alle ziekten en kwalen te genezen.\ngij moet veeleer gaan naar de verloren schapen van het huis van Israël.\nVerkon­digt op uw tocht: Het Koninkrijk der hemelen is nabij.\nGeneest zieken, wekt doden op, reinigt melaatsen en drijft duivels uit.\nVoor niets hebt gij ontvan­gen, voor niets moet gij geven.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-06": {
+      "fasting": "",
+      "gloria": false,
+      "credo": true,
+      "readings": {
+        "first": "Uit profeet Jesaja 40,1-5.9-11.",
+        "second": "Uit de 2e brief van de heilige apostel Petrus 3,8-14.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1,1-8."
+      },
+      "reading_texts": {
+        "first": "Troost, troost mijn volk, zegt jullie God.\nSpreek Jeruzalem moed in, maak haar bekend dat haar slavendienst voorbij is, dat haar schuld is voldaan,\nomdat zij een dubbele straf voor haar zonden uit de hand van de Heer heeft ontvangen.\nHoor, een stem roept: ‘Baan voor de Heer een weg door de woestijn, effen in de wildernis een pad voor onze God.\nLaat elke vallei verhoogd worden en elke berg en heuvel verlaagd, laat ruig land vlak worden en rotsige hellingen rustige dalen.\nDe luister van de Heer zal zich openbaren voor het oog van al wat leeft. De Heer heeft gesproken!’\nBeklim een hoge berg, vreugdebode Sion, verhef je stem met kracht, vreugdebode Jeruzalem,\nverhef je stem, vrees niet. Zeg tegen de steden van Juda: ‘Ziehier jullie God!’\nZiehier God, de Heer! Hij komt met kracht, zijn arm zal heersen. Zijn loon heeft hij bij zich, zijn beloning gaat voor hem uit.\nAls een herder weidt hij zijn kudde: zijn arm brengt de lammeren bijeen, hij koestert ze, en zorgzaam leidt hij de ooien.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Aanhoren wil ik wat God ons zegt.\nDe Heer spreekt woorden van vrede.\nVoor wie Hem eren is zijn hulp nabij:\nzijn glorie komt wonen in ons land.\nTrouw en waarheid omhelzen elkaar,\nrecht en vrede begroeten elkaar met een kus.\nUit de aarde bloeit de waarheid op,\nhet recht ziet uit de hemel toe.\nDe Heer geeft al het goede:\nons land zal vruchten geven.\nHet recht gaat voor God uit\nen baant voor Hem de weg.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Dierbaren, één ding mag u niet ontgaan: Voor de Heer is één dag als duizend jaren en duizend jaren als één dag.\nDe Heer talmt niet met zijn belofte, zoals sommigen menen, maar Hij heeft geduld met u, daar Hij wil dat allen tot inkeer komen en niemand verloren gaat.\nMaar de dag des Heren zal komen als een dief. Dan zullen de hemelen dreunend vergaan en de elementen door vuur worden verteerd; en de aarde en de daden op aarde verricht zullen zich bevinden (voor Gods oordeel).\nWanneer alles zo vergaat, hoe moet gij dan uitmun­ten door een heilig leven en innige vroom­heid,\nde komst verwachtend en verhaastend van de dag Gods, waardoor de hemelen in vlammen zullen opgaan en de elementen wegsmel­ten in de vuurgloed.\nMaar volgens zijn belofte verwachten wij nieuwe hemelen en een nieuwe aarde, waar gerechtigheid zal wonen.\nIn deze verwach­ting, geliefden, moet gij u beijveren onbevlekt en onberis­pelijk voor Hem te verschij­nen, in vrede met God.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "Begin van de Blijde Boodschap van Jezus Christus, de Zoon van God.\nZoals er geschreven staat bij de profeet Jesaja: Zie, ik zend mijn bode voor u uit, die voor u de weg zal banen;\neen stem van iemand die roept in de woestijn: Bereidt de weg van de Heer, maakt zijn paden recht,\ntrad Johannes op in de woestijn en doopte; hij preekte een doopsel van bekering tot vergiffenis van zonden.\nHeel de landstreek Judea en alle inwoners van Jeruzalem trokken naar hem uit en lieten zich door hem dopen in de rivier de Jordaan, terwijl zij hun zonden beleden.\nJohannes ging gekleed in kameelhaar met een leren gordel om zijn lendenen; hij at sprinkhanen en wilde honing.\nHij predikte: 'Na mij komt die sterker is dan ik, en ik ben niet waardig te bukken en de riem van zijn sandalen los te maken.\nIk heb u gedoopt met water, maar Hij zal u dopen met de heilige Geest.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-07": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit profeet Jesaja 35,1-10.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 5,17-26."
+      },
+      "reading_texts": {
+        "first": "Zo spreekt de Heer: Woestijn en steppe zullen zich verheugen, jubelen en bloeien de dorre vlakte.\nPronken zal zij met de lelies, van blijdschap jubelen en juichen.  De glorie van de Libanon valt haar ten deel,\nde luister van Karmel en Sjaron. Zij zullen de glorie van de Heer aanschouwen, de luister van onze God.\nMaak slappe handen sterk, geef kracht knikkende knieën.\nSpreekt tot allen die de moed verloren hebben: Vat moed en vreest niet: Uw God komt\nom de wraak te voltrekken, God komt om te vergelden en om u te redden.\nDan gaan de ogen van blinden weer open en zullen de oren van de doven geopend worden.\nDe lamme zal springen als herten en jubelen de tong van de stomme.  Ja, in de steppe zullen beken ontspringen, rivieren in de woestijn.\nDe dorre vlakte wordt een vijver, het dorstige land één waterbron.\nEn op de plaats waar de jakhalzen huisden zullen biezen groeien en groen riet.\nEen hoge, gebaande weg zal daar lopen, die de heiligen weg zal heten. Geen onreine betreedt die weg en de dwazen dwalen er niet.\nEr zal geen leeuw te bekennen zijn en wilde dieren komen er niet, maar vrijgekochten zullen die weg begaan.\nEn degene die verlost door de Heer verlost zijn, zullen erover terugkeren.  Jubelend komen zij naar de Sion,\nhun hoofden omgeven met eeuwige vreugde. Zij zullen vreugde verkrijgen en blijdschap, en pijn en gejammer nemen de vlucht.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Aanhoren wil ik wat God ons zegt.\nDe Heer spreekt woorden van vrede.\nVoor wie Hem eren is zijn hulp nabij:\nzijn glorie komt wonen in ons land.\nTrouw en waarheid omhelzen elkaar,\nrecht en vrede begroeten elkaar met een kus.\nUit de aarde bloeit de waarheid op,\nhet recht ziet uit de hemel toe.\nDe Heer geeft al het goede:\nons land zal vruchten geven.\nHet recht gaat voor God uit\nen baant voor Hem de weg.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "Toen Jezus op zekere dag onderricht gaf, zaten er ook Farizeeën en wetgeleerden bij, die gekomen waren uit alle plaatsen van Galilea en Judea en uit Jeruzalem. En de kracht des Heren deed Hem genezingen verrichten.\nOp dat ogenblik kwamen er enige mannen aan die op een bed een verlamde man met zich meedroegen. Zij trachtten hem binnen te brengen en voor Jezus neer te leggen.\nMaar omdat ze vanwege de menigte geen weg vonden waarlangs ze hem konden binnenbren­gen, gingen ze het dak op en lieten hem met bed en al door een opening in het tegeldak midden tussen het volk zakken, voor de voeten van Jezus.\nToen Jezus hun geloof zag, zei Hij: 'Vriend, uw zonden zijn u vergeven.'\nMaar de schriftgeleerden en Farizee­ën vroegen zich af: 'Wat is dat voor iemand, die zo gods­lasterlijk spreekt?' Wie anders kan zonden vergeven dan God alleen?'\nJezus wist, dat zij zo redeneerden en sprak tot hen: 'Wat redeneert gij toch bij uzelf?\nWat is gemakkelij­ker te zeggen: uw zonden zijn u vergeven; of te zeggen: sta op en loop?\nWelnu, opdat ge zult weten, dat de Mensenzoon macht heeft op aarde zonden te verge­ven - en nu sprak Hij tot de lamme -: Ik zeg u, sta op, neem uw bed op en ga naar huis.'\nOnmiddellijk stond hij voor aller ogen op, nam het bed waarop hij gelegen had mee en ging God verheerlijkend naar huis.\nIedereen stond er versteld van en ze verheerlijkten God; vol ontzag zeiden zij: 'Wij zijn vandaag van ongehoorde dingen getuigen geweest.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-08": {
+      "fasting": "",
+      "gloria": true,
+      "credo": true,
+      "readings": {
+        "first": "Uit het boek Genesis 3,9-15.20.",
+        "second": "Uit de brief van de heilige apostel Paulus aan de christenen van Efeze 1,3-6.11-12.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1,26-38."
+      },
+      "reading_texts": {
+        "first": "Nadat Adam van de boom gegeten had, riep God de Heer de mens: ‘Waar ben je?’\nHij antwoordde: ‘Ik hoorde u in de tuin en werd bang omdat ik naakt ben; daarom verborg ik me.’\n‘Wie heeft je verteld dat je naakt bent? Heb je soms gegeten van de boom waarvan ik je verboden had te eten?’\nDe mens antwoordde: ‘De vrouw die u hebt gemaakt om mij terzijde te staan, heeft mij vruchten van de boom gegeven en toen heb ik ervan gegeten.’\n‘Waarom heb je dat gedaan?’ vroeg God, de Heer, aan de vrouw. En zij antwoordde: ‘De slang heeft me misleid en toen heb ik ervan gegeten.’\nGod, de Heer, zei tegen de slang: ‘Vervloekt ben jij dat je dit hebt gedaan, het vee zal je voortaan mijden, wilde dieren wenden zich af; op je buik zul je kruipen en stof zul je eten, je hele leven lang.\nVijandschap sticht ik tussen jou en de vrouw, tussen jouw nageslacht en het hare, zij verbrijzelen je kop, jij bijt hen in de hiel.’\nDe mens noemde zijn vrouw nu Eva, omdat zij de moeder zou worden van al wat leeft.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Zingt voor de Heer een nieuw gezang,\nomdat Hij wonderen deed.\nZijn hand deed zich krachtig gelden,\nde macht van zijn heilige arm.\nZijn weldaden deed Hij ons kennen,\nde volkeren zijn gerechtigheid.\nOpnieuw bleek zijn goedheid en trouw\nten gunste van Israëls huis.\nGeheel de aarde aanschouwde\nWat onze God voor ons deed.\nVerheerlijkt de Heer, alle landen,\nweest blij, verheugt u en zingt.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Broeders en zusters, gezegend is God, de Vader van onze Heer Jezus Christus, die ons in de hemelen in Christus heeft gezegend met elke geestelijke zegen.\nIn Hem heeft Hij ons uitverkoren voor de grondleg­ging der wereld, om heilig en vlekkeloos te zijn voor zijn aangezicht.\nIn liefde heeft Hij ons voorbestemd zijn kinderen te worden door Jezus Christus, naar het welbehagen van zijn wil,\ntot lof van de heerlijkheid van zijn genade. Hiermee heeft Hij ons begiftigd in de Geliefde,\nIn Christus hebben wij ook ons erfdeel ontvangen, daartoe voorbestemd door de beschikking van Hem die alles tot stand brengt naar het besluit van zijn wil,\nopdat wij verbreiden de lof van zijn heerlijkheid wij die reeds te voren onze hoop op de Christus hadden gebouwd.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd werd de engel Gabriel van Godswege gezonden naar een stad in Galilea, Nazaret,\ntot een maagd die verloofd was met een man die Jozef heette, uit het huis van David; de naam van de maagd was Maria.\nHij trad bij haar binnen en sprak: 'Verheug u, Begenadigde, de Heer is met u!'\nZij schrok van dat woord en vroeg zich af, wat die groet toch wel kon betekenen.\nMaar de engel zei tot haar: 'Vrees niet Maria, want gij hebt genade gevonden bij God.\nZie, gij zult zwanger worden en een zoon ter wereld brengen, die gij de naam Jezus moet geven.\nHij zal groot zijn en Zoon van de Allerhoogste genoemd worden. God de Heer zal Hem de troon van zijn vader David schenken\nen Hij zal in eeuwigheid koning zijn over het huis van Jakob en aan zijn koningschap zal nooit een einde komen.'\nMaria echter sprak tot de engel: 'Hoe zal dit geschieden, daar ik geen gemeenschap heb met een man?'\nHierop gaf de engel haar ten antwoord: 'De heilige Geest zal over u komen en de kracht van de Allerhoog­ste zal u overschadu­wen; daarom ook zal wat ter wereld wordt gebracht heilig genoemd worden, Zoon van God.\nWeet, dat zelfs Elisabet, uw bloedver­wante, in haar ouderdom een zoon heeft ontvangen en, ofschoon zij onvruchtbaar heette, is zij nu in haar zesde maand;\nwant voor God is niets onmogelijk.'\nNu zei Maria: 'Zie de dienstmaagd des Heren; mij geschiede naar uw woord.' En de engel ging van haar heen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-09": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit profeet Jesaja 40,25-31.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 11,28-30."
+      },
+      "reading_texts": {
+        "first": "Met wie wil gij mij vergelijken, zegt de Heilige, aan wie ben ik gelijk te stellen?\nKijk omhoog: wie heeft dit alles geschapen? Hij laat het leger sterren voltallig uitrukken,\nhij roept ze bij hun naam, een voor een; door zijn kracht en onmetelijke grootheid ontbreekt er niet één.\nJakob, waarom zeg je – Israël, waarom beweer je: ‘Mijn weg blijft voor de Heer verborgen, mijn God heeft geen oog voor mijn recht’?\nWeet je het niet? Heb je het niet gehoord? Een eeuwige God is de Heer, schepper van de einden der aarde.\nHij wordt niet moe, hij raakt niet uitgeput, zijn wijsheid is niet te doorgronden.\nHij geeft de vermoeide kracht, de machteloze geeft hij macht in overvloed.\nJonge strijders worden moe en raken uitgeput, zelfs sterke helden struikelen,\nmaar wie hoopt op de Heer krijgt nieuwe kracht: hij slaat zijn vleugels uit als een adelaar,\nhij loopt, maar wordt niet moe, hij rent, maar raakt niet uitgeput.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Verheerlijk, mijn ziel, de Heer,\nzijn heilige Naam uit het diepst van uw wezen.\nVerheerlijk, mijn ziel, de Heer,\nvergeet zijn weldaden niet.\nHij is het, die u uw schulden vergeeft,\ndie u geneest van uw kwalen.\nHij is het die u van de ondergang redt,\ndie u omringt met zijn gunst en erbarmen.\nDe Heer is barmhartig en welgezind,\nlankmoedig en goedertieren.\nHij handelt met ons niet zoals wij verdienen,\nvergeldt ons niet onze schuld.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd nam Jezus het woord en sprak: Komt allen tot Mij die uitgeput zijt en onder lasten gebukt, en Ik zal u rust en verlichting schenken.\nNeemt mijn juk op uw schou­ders en leert van Mij: Ik ben zachtmoedig en nederig van hart; en gij zult rust vinden voor uw zielen,\nwant mijn juk is zacht en mijn last is licht.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-10": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit profeet Jesaja 41,13-20.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 11,11-15."
+      },
+      "reading_texts": {
+        "first": "Zo spreekt de Heer: 'Ik ben de Heer, uw God, die u bij de rechterhand heb genomen\nen die tot u zegt : Wees maar niet bang; Ik help u.\nWees niet bang, wormpje Jakob, klein volk Israël. Ikzelf ben uw helper, zegt de Heer,\nIk ben uw Verlosser, de Heilige van Israël.\nIk maak van u een dorsslee, nieuwe en goed geslepen, met scherpe tanden.\nGij zult bergen dorsen en verbrijzelen, heuvels tot kaf maken.\ngij werpt ze omhoog; de wind draagt ze mee, de storm verstrooit ze.\nGij zelf echter, gij verblijdt un in de Heer en prijst uzelf om de Heilige van Israël.\nDe armen en de behoeftigen zoeken naar water en het is er niet; hun tong verdroogd van de dorst.\nIk, de Heer, Ik verhoor hen, Ik de God van Israël, Ik verlaat hen niet.\nOp kale gronden doe Ik rivieren ontspringen en bronnen in de rotskloven.\nVan de woestijn maak Ik een waterland, van dorstige bodem een bronnengebied.\nIk de woestijn laat Ik ceders groeien, acacia's, mirten en oleasters.\nIn het dorre land zet Ik cipressen neer, en essen en palmen, een menigte bomen.\nDan zullen zij zien en erkennen, vollidig verstaan en begrijpen, dat de hand van de Heer dat gedaan heeft, dat Israëls Heilige dat heeft geschapen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "U wil ik loven mijn God en Koning,\nuw Naam verheerlijken voor altijd\nDe Heer is bezorgd voor iedere mens,\nbarmhartig voor al wat Hij maakte.\nUw werken zullen U prijzen, Heer,\nuw vromen zullen U loven.\nZij roemen de glorie van uw heerschappij,\nuw macht verkondigen zij.\nZij maken uw kracht aan de mensen bekend,\nde pracht van uw Koninkrijk.\nUw Rijk is een rijk voor alle eeuwen,\nuw heerschappij geldt voor ieder geslacht.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd zei Jezus tot de menigte: Voor­waar, Ik zeg u: Onder wie uit vrouwen geboren zijn, is niemand opge­staan die groter is dan Johannes de Doper. Niettemin is de kleinste in het Rijk der hemelen groter dan hij.\nVan de dagen van Johannes de Doper tot nu toe breekt het Rijk der hemelen zich met geweld baan en geweldenaars maken het buit.\nWant al de profeten en de Wet, tot aan Johannes, hebben het slechts voorspeld;\nmaar als gij het van Mij wilt aannemen: Deze is de Elia die zou komen.\nWie oren heeft, hij luistere!\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-11": {
+      "fasting": "Wekelijkse onthoudingsdag (vrijdag)",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit profeet Jesaja 48,17-19.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 11,16-19."
+      },
+      "reading_texts": {
+        "first": "Zo spreekt de Heer, uw Verlosser, de Heilige van Israël: Ik ben de Heer, uw God. Ik onderricht u om te helpen, en leid u op de wegen die gij gaat.\nHad gij maar geluisterd naar mijn geboden, dan was uw vrede als een rivier geweest, en uw welzijn als de golven der zee,\nuw kinderen zouden als het zand geweest zijn en als de korrels ervan uw nakomelingen. Uw naam zal voor mijn ogen uitgewist noch vernietigd worden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Gelukkig de man die weigert te doen,\nwat goddelozen hem raden;\ndie niet de wegen der zondaars gaat,\nniet zit te midden der spotters.\nmaar die zijn geluk vindt in s'Heren wet,\nhaar dag en nacht overweegt.\nHij is als een boom, aan het water geplant,\ndie vruchten draagt op zijn tijd;\ndes zomers verdorren zijn bladeren niet,\nmaar al wat hij doet brengt hem voorspoed.\nDe goddelozen vergaat het zo niet:\nde wind blaast hen weg als kaf.\nDe Heer immers let op de weg der gerechten,\nde weg van de zondaars loopt dood.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd zei Jezus tot de menigte: Waarmee zal ik dit geslacht verge­lijken? Het gelijkt op kinderen die op het marktplein zitten en de andere partij toeroepen:\nWij hebben voor jullie op de fluit gespeeld en jullie hebt niet gedanst; wij hebben een treurlied gezongen en jullie hebt niet op je borst geklopt.\nImmers: Johannes komt, eet niet en drinkt niet, en ze zeggen: Hij is van de duivel bezeten!\nDe Mensen­zoon komt, eet en drinkt wel, en ze zeggen: Kijk die gulzigaard en wijndrinker, die vriend van tolle­naars en zondaars! Maar de wijsheid vindt haar rechtvaar­dig­heid in haar werken.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-12": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Lezing uit het boek Jezus Sirach 48,1-4.9-11.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 17,10-13."
+      },
+      "reading_texts": {
+        "first": "Elia de profeet stond op als een vuur, zijn woord brandde als een fakkel.\nHij bracht hongersnood over hen en door zijn ijver verminderde hij hun aantal.\nKrachtens het woord van de Heer sloot hij de hemel en bracht hij drie maal vuur naar beneden.\nWat hebt gij een roem verworven, Elia, door uw wonderdaden! Wie kan erop roemen u te evenaren?\nGij zijt opgenomen in een wervelstorm, hemelwaarts in scharen van vuur.\nVan u staat geschreven dat gij u gereed houdt voor de vastgestelde tijd, om de toorn te stillen aleer hij gaat woeden,\nom de harten van de vaders naar de zonen te keren en de stammen van Jakob te herstellen.\nGelukkig degenen die u gezien hebben en ontslapen zijn, maar veeleer gelukkig gij, omdat gij leeft.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Hoor ons, herder van Israël,\nU die troont op de cherubs, verschijn in luister;\nwerp uw macht in de strijd,\nkom ons bij te staan.\nGod van de heerscharen, keer toch terug,\nzie neer uit de hemel en let op uw wijngaard.\nBescherm wat uw eigen hand heeft geplant,\nhet stekje dat Gij hebt gekweekt.\nLaat uw hand op uw gunsteling rusten,\nop het kind, dat Gij groot hebt gebracht;\nNooit meer zullen wij U verlaten:\nbewaart Gij ons leven, dan eren wij U.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "Bij het afdalen van de berg stelde de leerlingen Jezus de vraag: 'Waarom zeggen de schriftgeleer­den toch dat eerst Elia moet komen?'\nHij gaf hun ten antwoord: 'Inder­daad, Elia zal komen om alles te herstellen.\nIk zeg u zelfs: Elia is reeds gekomen, maar zij hebben hem niet erkend, doch naar willekeur met hem gehandeld, zoals ook de Mensenzoon van hen te lijden zal hebben.'\nNu begre­pen de leerlingen dat hij hun over Johan­nes de Doper gesproken had.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-13": {
+      "fasting": "",
+      "gloria": false,
+      "credo": true,
+      "readings": {
+        "first": "Uit profeet Jesaja 61,1-2a.10-11.",
+        "second": "Uit de 1e brief van de heilige apostel Paulus aan de christenen van Tessalonica 5,16-24."
+      },
+      "reading_texts": {
+        "first": "De geest van God, de Heer, rust op mij, want de Heer heeft mij gezalfd.\nOm aan armen het goede nieuws te brengen heeft hij mij gezonden, om aan verslagen harten hoop te bieden,\nom aan gevangenen hun vrijlating bekend te maken en aan geketenden hun bevrijding,\nom een genadejaar van de Heer uit te roepen.\nIk vind grote vreugde in de Heer, mijn hele wezen jubelt om mijn God. Hij deed mij het kleed van de bevrijding aan,\nhulde mij in de mantel van de gerechtigheid, zoals een bruidegom een kroon opzet, zoals een bruid zich tooit met haar sieraden.\nWant zoals de aarde haar gewassen voortbrengt, zoals een tuin het gezaaide laat ontkiemen,\nzo laat God, de Heer, gerechtigheid ontkiemen en glorie voor het oog van alle volken.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Bij haar bezoek aan Elisabeth sprak Maria:\nHoog verheft nu mijn ziel de Heer,\nverrukt is mijn geest om God, mijn verlosser.\nZijn keus viel op zijn eenvoudige dienstmaagd:\nvan nu af prijst elk geslacht mij zalig.\nWonderbaar is het wat Hij mij deed,\nde Machtige, groot is zijn Naam!\nBarmhartig is Hij tot in lengte van dagen\nvoor ieder die Hem erkent.\nBehoeftigen schenkt Hij overvloed,\nmaar rijken zendt Hij heen met lege handen.\nHij trekt zich zijn dienaar Israel aan,\nzijn milde erbarming indachtig.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Broeders en zusters, weest altijd verheugd.\nBid onophoudelijk,\ndank God onder alle omstandigheden, want dat is wat Hij van u,\ndie één bent met Christus Jezus, verlangt.\nDoof de Geest niet uit\nen veracht de profetieën niet die hij u ingeeft.\nOnderzoek alles, behoud het goede\nen vermijd elk kwaad, in welke vorm het zich ook voordoet.\nMoge de God van de vrede zelf uw leven in alle opzichten heiligen,\nen mogen heel uw geest, ziel en lichaam zuiver bewaard zijn\nbij de komst van onze Heer Jezus Christus.\nHij die u roept is trouw en doet zijn belofte gestand.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-14": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Lezing uit het boek Numeri 24,2-7.15-17a."
+      },
+      "reading_texts": {
+        "first": "Toen liet Bileam zijn blik rondgaan en zag Israël gelegerd, stam bij stam.  Hij werd door de geest van God gegrepen\nen hief hij deze orakelspreuk aan: ‘Zo spreekt Bileam, de zoon van Beor, zo spreekt de man wiens oog geopend is,\nzo spreekt hij die Gods woorden hoort en ziet wat de Ontzagwekkende toont, in vervoering, met ontsloten ogen:\nHoe mooi zijn uw tenten, Jakob, hoe mooi uw woningen, Israël,\nals palmbomen, overal verspreid, als tuinen langs een rivier, als aloë’s door de Heer geplant, als ceders langs het water.\nIsraëls emmers lopen over, zijn zaad krijgt water in overvloed. Zijn koning wordt groter dan Agag, zeer machtig zijn koningschap.\nDaarop hief hij deze orakelspreuk aan: ‘Zo spreekt Bileam, de zoon van Beor, zo spreekt de man wiens oog geopend is,\nzo spreekt hij die Gods woorden hoort, die weet wat de Allerhoogste weet en ziet wat de Ontzagwekkende toont, in vervoering, met ontsloten ogen:\nWat ik zie is niet in het heden, wat ik waarneem is niet nabij. Een ster komt op uit Jakob, een scepter uit Israël.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-15": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {},
+      "reading_texts": {},
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-16": {
+      "fasting": "Quatertemperdag van de Advent",
+      "gloria": false,
+      "credo": false,
+      "readings": {},
+      "reading_texts": {},
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-17": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {},
+      "reading_texts": {},
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-18": {
+      "fasting": "Wekelijkse onthoudingsdag (vrijdag) • Quatertemperdag van de Advent",
+      "gloria": false,
+      "credo": false,
+      "readings": {},
+      "reading_texts": {},
+      "collect_la": "",
+      "collect_title": ""
+    }
+  },
+  "upcoming_saints": [
+    {
+      "date": "4 dec",
+      "mmdd": "12-04",
+      "name": "H. Johannes van Damascus, priester en kerkleraar",
+      "rank": "Vrije gedachtenis",
+      "color": "violet",
+      "color_nl": "Paars"
+    },
+    {
+      "date": "7 dec",
+      "mmdd": "12-07",
+      "name": "H. Ambrosius, bisschop en kerkleraar",
+      "rank": "Verplichte gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "8 dec",
+      "mmdd": "12-08",
+      "name": "Onbevlekte Ontvangenis van de H. Maagd Maria",
+      "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "14 dec",
+      "mmdd": "12-14",
+      "name": "H. Johannes van het Kruis, priester en kerkleraar",
+      "rank": "Verplichte gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "25 dec",
+      "mmdd": "12-25",
+      "name": "Geboorte van de Heer – Kerstmis",
+      "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "26 dec",
+      "mmdd": "12-26",
+      "name": "H. Stefanus, eerste martelaar",
+      "rank": "Feest",
+      "color": "red",
+      "color_nl": "Rood"
+    },
+    {
+      "date": "27 dec",
+      "mmdd": "12-27",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "28 dec",
+      "mmdd": "12-28",
+      "name": "HH. Onnozele Kinderen, martelaren",
+      "rank": "Feest",
+      "color": "red",
+      "color_nl": "Rood"
+    },
+    {
+      "date": "29 dec",
+      "mmdd": "12-29",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "30 dec",
+      "mmdd": "12-30",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "31 dec",
+      "mmdd": "12-31",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "1 jan",
+      "mmdd": "01-01",
+      "name": "H. Maria Moeder van God",
+      "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "2 jan",
+      "mmdd": "01-02",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "3 jan",
+      "mmdd": "01-03",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "4 jan",
+      "mmdd": "01-04",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "5 jan",
+      "mmdd": "01-05",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "6 jan",
+      "mmdd": "01-06",
+      "name": "Openbaring des Heren – Driekoningen",
+      "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "7 jan",
+      "mmdd": "01-07",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "8 jan",
+      "mmdd": "01-08",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "9 jan",
+      "mmdd": "01-09",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "10 jan",
+      "mmdd": "01-10",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "11 jan",
+      "mmdd": "01-11",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "12 jan",
+      "mmdd": "01-12",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "5 feb",
+      "mmdd": "02-05",
+      "name": "H. Agatha, maagd en martelares",
+      "rank": "Verplichte gedachtenis",
+      "color": "red",
+      "color_nl": "Rood"
+    },
+    {
+      "date": "19 mrt",
+      "mmdd": "03-19",
+      "name": "H. Jozef, bruidegom van de H. Maagd Maria",
+      "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "25 mrt",
+      "mmdd": "03-25",
+      "name": "Aankondiging van de Heer (Maria Boodschap)",
+      "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "29 apr",
+      "mmdd": "04-29",
+      "name": "H. Catharina van Siena, maagd en kerklerares",
+      "rank": "Feest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "14 mei",
+      "mmdd": "05-14",
+      "name": "H. Matthias, apostel",
+      "rank": "Feest",
+      "color": "red",
+      "color_nl": "Rood"
+    },
+    {
+      "date": "5 jun",
+      "mmdd": "06-05",
+      "name": "H. Bonifatius, bisschop en martelaar",
+      "rank": "Feest",
+      "color": "red",
+      "color_nl": "Rood"
+    },
+    {
+      "date": "13 jun",
+      "mmdd": "06-13",
+      "name": "H. Antonius van Padua, priester en kerkleraar",
+      "rank": "Verplichte gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "24 jun",
+      "mmdd": "06-24",
+      "name": "Geboorte van de H. Johannes de Doper",
+      "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "29 jun",
+      "mmdd": "06-29",
+      "name": "HH. Petrus en Paulus, apostelen",
+      "rank": "Hoogfeest",
+      "color": "red",
+      "color_nl": "Rood"
+    },
+    {
+      "date": "9 jul",
+      "mmdd": "07-09",
+      "name": "HH. Martelaren van Gorcum",
+      "rank": "Feest",
+      "color": "red",
+      "color_nl": "Rood"
+    },
+    {
+      "date": "22 jul",
+      "mmdd": "07-22",
+      "name": "H. Maria Magdalena",
+      "rank": "Feest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "15 aug",
+      "mmdd": "08-15",
+      "name": "Maria Tenhemelopneming",
+      "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "29 sep",
+      "mmdd": "09-29",
+      "name": "HH. Michaël, Gabriël en Rafaël, aartsengelen",
+      "rank": "Feest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "1 okt",
+      "mmdd": "10-01",
+      "name": "H. Bavo, patroon van het Bisdom Haarlem-Amsterdam",
+      "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "4 okt",
+      "mmdd": "10-04",
+      "name": "H. Franciscus van Assisi, kloosterstichter",
+      "rank": "Verplichte gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "1 nov",
+      "mmdd": "11-01",
+      "name": "Allerheiligen",
+      "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "7 nov",
+      "mmdd": "11-07",
+      "name": "H. Willibrord, bisschop, geloofsverkondiger van onze streken",
+      "rank": "Feest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "11 nov",
+      "mmdd": "11-11",
+      "name": "H. Martinus (Sint-Maarten), bisschop",
+      "rank": "Verplichte gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "17 nov",
+      "mmdd": "11-17",
+      "name": "H. Elisabeth van Hongarije, kloosterlinge",
+      "rank": "Verplichte gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "30 nov",
+      "mmdd": "11-30",
+      "name": "H. Andreas, apostel",
+      "rank": "Feest",
+      "color": "red",
+      "color_nl": "Rood"
+    },
+    {
+      "date": "3 dec",
+      "mmdd": "12-03",
+      "name": "H. Franciscus Xaverius, priester",
+      "rank": "Verplichte gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    }
+  ]
 }
