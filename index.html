@@ -123,7 +123,6 @@
       display: inline-block;
     }
 
-    /* Hoofdindeling: 2 kolommen (Links: Liturgie + Uitleg | Rechts: Eerstvolgende + Kerken) */
     main {
       max-width: 1120px;
       margin: 24px auto 48px;
@@ -146,7 +145,6 @@
       min-width: 0;
     }
 
-    /* Liturgische Weekkaart */
     .liturgy-card {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -226,7 +224,6 @@
       flex-shrink: 0;
     }
 
-    /* Ruimere 7-daagse weekstrip */
     .week-strip-label {
       font-size: 0.72rem;
       font-weight: 700;
@@ -296,7 +293,6 @@
       word-break: break-word;
     }
 
-    /* Abonnementsuitleg in linker kolom */
     .guide-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -334,7 +330,6 @@
       line-height: 1.5;
     }
 
-    /* Eerstvolgende vieringen in rechter kolom */
     .upcoming-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -545,7 +540,6 @@
       font-size: 0.84rem;
     }
 
-    /* Feedback Dialog / Modal */
     dialog.feedback-modal {
       border: 1px solid var(--border);
       border-top: 4px solid var(--diocese-red);
@@ -653,7 +647,6 @@
       display: none;
     }
 
-    /* iPad Portrait & Smaller Screens */
     @media (max-width: 960px) {
       main {
         grid-template-columns: 1fr;
@@ -666,7 +659,6 @@
       }
     }
 
-    /* iPhone & Mobile Phones */
     @media (max-width: 600px) {
       header {
         padding: 20px 16px 18px;
@@ -719,7 +711,6 @@
   </header>
 
   <main>
-    <!-- LINKER KOLOM: Liturgische weekkalender + Abonnementsinstructies -->
     <div class="left-column">
       <section class="liturgy-card" id="liturgy-card" aria-label="Liturgische weekkalender">
         <div class="liturgy-today-header">
@@ -754,7 +745,6 @@
       </aside>
     </div>
 
-    <!-- RECHTER KOLOM: Eerstvolgende vieringen + Kerkenlijst -->
     <div class="right-column">
       <section class="upcoming-box" id="upcoming-box" style="display:none;">
         <h2 class="upcoming-title">Eerstvolgende vieringen</h2>
@@ -777,7 +767,6 @@
     </div>
   </footer>
 
-  <!-- Dialoogbox voor problemen of suggesties -->
   <dialog id="feedback-modal" class="feedback-modal" aria-labelledby="modal-title">
     <div class="modal-header">
       <h2 id="modal-title">Probleem of opmerking melden</h2>
@@ -804,7 +793,6 @@
           <option value="Kathedrale Basiliek St. Bavo">Kathedrale Basiliek St. Bavo</option>
           <option value="St. Josephkerk">St. Josephkerk</option>
           <option value="Moeder van de Verlosser">Moeder van de Verlosser (Schalkwijk)</option>
-          <option value="H. Antonius (Groenmarkt)">H. Antonius (Groenmarkt)</option>
           <option value="H. Drie-Eenheid (Bloemendaal)">H. Drie-Eenheid (Bloemendaal)</option>
           <option value="O.L.V. Onbevlekt Ontvangen (Overveen)">O.L.V. Onbevlekt Ontvangen (Overveen)</option>
           <option value="H. Antonius (Aerdenhout)">H. Antonius (Aerdenhout)</option>
@@ -827,15 +815,12 @@
   </dialog>
 
   <script>
-    // Vul hier het e-mailadres in waar meldingen naartoe moeten gaan:
     const SUPPORT_EMAIL = "jouw-email@voorbeeld.nl";
-
     const hostPath = "dising-max.github.io/rkhaarlem-calendar/";
     const httpsBase = "https://" + hostPath;
     const webcalBase = "webcal://" + hostPath;
     let lastSyncTimestamp = "onbekend";
 
-    /* --- 7-daagse Liturgische Weekkaart (Romeinse Kalender / Novus Ordo) --- */
     const COLOR_MAP = {
       violet: { label: "Paars", hex: "#6b21a8" },
       purple: { label: "Paars", hex: "#6b21a8" },
@@ -861,10 +846,9 @@
       "feria": "Feria"
     };
 
-    // Nederlandse heiligen- en diocesane kalender (incl. Bisdom Haarlem-Amsterdam)
     const FIXED_FEASTS_NL = {
       "07-09": { title: "HH. Martelaren van Gorcum", color: "red", rank: "Feest" },
-      "10-01": { title: "H. Bavo, patroon van het bisdom (Hoogfeest in Haarlem)", color: "white", rank: "Hoogfeest" },
+      "10-01": { title: "H. Bavo, patroon van het bisdom", color: "white", rank: "Hoogfeest" },
       "12-04": { title: "H. Johannes van Damascus, priester en kerkleraar", color: "violet", rank: "Vrije gedachtenis" },
       "12-06": { title: "H. Nicolaas, bisschop", color: "violet", rank: "Vrije gedachtenis" },
       "12-07": { title: "H. Ambrosius, bisschop en kerkleraar", color: "white", rank: "Verplichte gedachtenis" },
@@ -890,20 +874,21 @@
     function formatShortChipDate(d, idx) {
       const wd = d.toLocaleDateString("nl-NL", { weekday: "short" }).replace(".", "");
       const capWd = wd.charAt(0).toUpperCase() + wd.slice(1);
-      return idx === 0 ? `Vandaag (${capWd} ${d.getDate()})` : `${capWd} ${d.getDate()} dec`.replace("dec", d.toLocaleDateString("nl-NL", { month: "short" }).replace(".", ""));
+      const mon = d.toLocaleDateString("nl-NL", { month: "short" }).replace(".", "");
+      return idx === 0 ? "Vandaag (" + capWd + " " + d.getDate() + ")" : capWd + " " + d.getDate() + " " + mon;
     }
 
     function computeFallbackForDate(d) {
       const m = d.getMonth() + 1;
       const day = d.getDate();
-      const mmdd = `${String(m).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+      const mmdd = String(m).padStart(2, "0") + "-" + String(day).padStart(2, "0");
       const isSunday = d.getDay() === 0;
 
       if (FIXED_FEASTS_NL[mmdd] && !(isSunday && (m === 12 || m === 3))) {
         const f = FIXED_FEASTS_NL[mmdd];
         return {
           title: f.title,
-          season: `${f.rank} • Romeinse kalender`,
+          season: f.rank + " • Romeinse kalender",
           color: f.color,
           secondary: ""
         };
@@ -952,3 +937,312 @@
     function renderLiturgicalWeek() {
       const active = weekDaysData[selectedDayIdx];
       if (!active) return;
+
+      const colorInfo = COLOR_MAP[active.color] || COLOR_MAP.green;
+      document.getElementById("liturgy-date").textContent = active.longDate;
+      document.getElementById("liturgy-title").textContent = active.title;
+      document.getElementById("liturgy-season").textContent = active.season;
+      document.getElementById("liturgy-color-name").textContent = "Kleur: " + colorInfo.label;
+      document.getElementById("liturgy-swatch").style.background = colorInfo.hex;
+      document.getElementById("liturgy-card").style.borderTopColor =
+        active.color === "white" ? "#b8924a" : colorInfo.hex;
+
+      const secEl = document.getElementById("liturgy-secondary");
+      if (active.secondary) {
+        secEl.textContent = "Tevens gedachtenis: " + active.secondary;
+        secEl.style.display = "block";
+      } else {
+        secEl.style.display = "none";
+      }
+
+      const strip = document.getElementById("week-strip");
+      strip.innerHTML = weekDaysData.map(function(item, idx) {
+        const cInfo = COLOR_MAP[item.color] || COLOR_MAP.green;
+        const activeClass = idx === selectedDayIdx ? "active" : "";
+        return '<button type="button" class="day-chip ' + activeClass + '" onclick="selectLiturgicalDay(' + idx + ')">' +
+          '<div class="day-chip-top">' +
+            '<span>' + item.shortDate + '</span>' +
+            '<span class="liturgy-swatch" style="background:' + cInfo.hex + ';"></span>' +
+          '</div>' +
+          '<span class="day-chip-title">' + item.title + '</span>' +
+        '</button>';
+      }).join("");
+    }
+
+    function selectLiturgicalDay(idx) {
+      selectedDayIdx = idx;
+      renderLiturgicalWeek();
+    }
+
+    function loadLiturgicalWeek() {
+      const baseDate = new Date();
+      weekDaysData = [];
+
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(baseDate);
+        d.setDate(baseDate.getDate() + i);
+        const fb = computeFallbackForDate(d);
+        weekDaysData.push({
+          dateObj: d,
+          longDate: formatLongDate(d),
+          shortDate: formatShortChipDate(d, i),
+          title: fb.title,
+          season: fb.season,
+          color: fb.color,
+          secondary: fb.secondary
+        });
+      }
+
+      renderLiturgicalWeek();
+
+      weekDaysData.forEach(function(item, idx) {
+        const y = item.dateObj.getFullYear();
+        const m = item.dateObj.getMonth() + 1;
+        const day = item.dateObj.getDate();
+        fetch("https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en/" + y + "/" + m + "/" + day)
+          .then(function(r) { return r.ok ? r.json() : null; })
+          .then(function(data) {
+            if (!data || !data.celebrations || data.celebrations.length === 0) return;
+            const mainCel = data.celebrations[0];
+            const colorKey = (mainCel.colour || data.season || item.color).toLowerCase();
+            const seasonNl = SEASON_MAP[(data.season || "").toLowerCase()] || "Romeinse kalender";
+            const weekPart = data.season_week ? " (week " + data.season_week + ")" : "";
+            const rankKey = (mainCel.rank || "").toLowerCase();
+            const rankNl = RANK_MAP[rankKey] || mainCel.rank || "";
+            const secondaryCels = data.celebrations.slice(1).map(function(c) { return c.title; }).join(", ");
+
+            weekDaysData[idx].title = mainCel.title;
+            weekDaysData[idx].season = seasonNl + weekPart + (rankNl ? " • " + rankNl : "");
+            weekDaysData[idx].color = colorKey;
+            weekDaysData[idx].secondary = secondaryCels;
+            renderLiturgicalWeek();
+          })
+          .catch(function() {});
+      });
+    }
+
+    const feeds = [
+      {
+        name: "Alle kerken (compleet overzicht)",
+        address: "Haarlem, Bloemendaal, Overveen, Aerdenhout & Zandvoort",
+        file: "rkhaarlem.ics",
+        featured: true
+      },
+      {
+        name: "Kathedrale Basiliek St. Bavo",
+        address: "Leidsevaart 146, Haarlem • Incl. doordeweekse missen & Angelusgebed",
+        file: "st-bavo-kathedraal.ics"
+      },
+      {
+        name: "St. Josephkerk",
+        address: "Jansstraat 43, Haarlem Centrum",
+        file: "st-joseph.ics"
+      },
+      {
+        name: "Moeder van de Verlosser",
+        address: "Professor Eijkmanlaan 48, Haarlem Schalkwijk",
+        file: "moeder-van-de-verlosser.ics"
+      },
+      {
+        name: "H. Drie-Eenheid",
+        address: "Zomerzorgerlaan 32, Bloemendaal",
+        file: "drie-eenheid-bloemendaal.ics"
+      },
+      {
+        name: "O.L.V. Onbevlekt Ontvangen",
+        address: "Korte Zijlweg 7, Overveen",
+        file: "olv-overveen.ics"
+      },
+      {
+        name: "H. Antonius (Aerdenhout)",
+        address: "Sparrenlaan 9, Aerdenhout",
+        file: "antonius-aerdenhout.ics"
+      },
+      {
+        name: "St. Agatha",
+        address: "Grote Krocht 45, Zandvoort",
+        file: "st-agatha-zandvoort.ics"
+      },
+      {
+        name: "English Mass / Engelstalige vieringen",
+        address: "Alle Engelstalige vieringen binnen het parochieverband",
+        file: "english-mass.ics"
+      }
+    ];
+
+    function copyTextToClipboard(text, onSuccess) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(onSuccess).catch(function() { fallbackCopy(text, onSuccess); });
+      } else {
+        fallbackCopy(text, onSuccess);
+      }
+    }
+
+    function fallbackCopy(text, callback) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand("copy");
+        callback();
+      } catch (e) {
+        prompt("Kopieer deze tekst:", text);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function copyLink(url, btn) {
+      copyTextToClipboard(url, function() {
+        btn.textContent = "Gekopieerd!";
+        btn.classList.add("copied");
+        setTimeout(function() {
+          btn.textContent = "Kopieer link";
+          btn.classList.remove("copied");
+        }, 2500);
+      });
+    }
+
+    const modal = document.getElementById("feedback-modal");
+
+    function openFeedbackModal() {
+      document.getElementById("modal-status").style.display = "none";
+      if (typeof modal.showModal === "function") {
+        modal.showModal();
+      } else {
+        modal.setAttribute("open", "");
+      }
+    }
+
+    function closeFeedbackModal() {
+      if (typeof modal.close === "function") {
+        modal.close();
+      } else {
+        modal.removeAttribute("open");
+      }
+    }
+
+    modal.addEventListener("click", function(e) {
+      const rect = modal.getBoundingClientRect();
+      const clickedOutside =
+        e.clientX < rect.left || e.clientX > rect.right ||
+        e.clientY < rect.top || e.clientY > rect.bottom;
+      if (clickedOutside) closeFeedbackModal();
+    });
+
+    function buildFeedbackPayload() {
+      const category = document.getElementById("fb-category").value;
+      const church = document.getElementById("fb-church").value;
+      const message = document.getElementById("fb-message").value.trim() || "(Geen extra toelichting ingevuld)";
+      const deviceInfo = navigator.userAgent;
+
+      const subject = "Melding Vieringen Agenda: " + category;
+      const body = [
+        "Onderwerp: " + category,
+        "Kerk: " + church,
+        "",
+        "Toelichting:",
+        message,
+        "",
+        "--- Technische gegevens ---",
+        "Laatste agenda-sync: " + lastSyncTimestamp,
+        "Pagina: " + window.location.href,
+        "Toestel/Browser: " + deviceInfo
+      ].join("\n");
+
+      return { subject: subject, body: body };
+    }
+
+    function sendFeedbackEmail() {
+      const payload = buildFeedbackPayload();
+      const mailtoUrl = "mailto:" + encodeURIComponent(SUPPORT_EMAIL) +
+        "?subject=" + encodeURIComponent(payload.subject) +
+        "&body=" + encodeURIComponent(payload.body);
+      window.location.href = mailtoUrl;
+
+      const status = document.getElementById("modal-status");
+      status.textContent = "Uw e-mailprogramma wordt geopend met de ingevulde melding.";
+      status.style.display = "block";
+    }
+
+    function copyFeedbackText() {
+      const payload = buildFeedbackPayload();
+      const fullText = payload.subject + "\n\n" + payload.body;
+      copyTextToClipboard(fullText, function() {
+        const status = document.getElementById("modal-status");
+        status.textContent = "Melding gekopieerd! U kunt deze nu plakken in een e-mail naar " + SUPPORT_EMAIL + ".";
+        status.style.display = "block";
+      });
+    }
+
+    function renderCards(liveData) {
+      const list = document.getElementById("list");
+      list.innerHTML = "";
+
+      feeds.forEach(function(f) {
+        const httpsUrl = httpsBase + f.file;
+        const webcalUrl = webcalBase + f.file;
+        const summary = liveData && liveData.feeds ? liveData.feeds[f.file] : null;
+
+        let pillHtml = "";
+        if (summary) {
+          if (summary.next_time && summary.next_title) {
+            pillHtml = '<span class="next-pill">Eerstvolgende: ' + summary.next_time + ' — ' + summary.next_title + '</span>';
+          } else {
+            pillHtml = '<span class="next-pill empty">Momenteel geen reguliere vieringen op het rooster</span>';
+          }
+        }
+
+        const div = document.createElement("div");
+        div.className = "card" + (f.featured ? " featured" : "");
+        div.innerHTML =
+          '<div class="church-info">' +
+            '<span class="church-name">' + f.name + '</span>' +
+            '<span class="church-address">' + f.address + '</span>' +
+            pillHtml +
+          '</div>' +
+          '<div class="actions">' +
+            '<a class="btn primary-sub" href="' + webcalUrl + '">Abonneer (Apple)</a>' +
+            '<button type="button" class="btn-action secondary" onclick="copyLink(\'' + httpsUrl + '\', this)">Kopieer link</button>' +
+            '<a class="btn outline" href="' + httpsUrl + '" download="' + f.file + '">Download .ics</a>' +
+          '</div>';
+        list.appendChild(div);
+      });
+    }
+
+    loadLiturgicalWeek();
+    renderCards(null);
+
+    fetch("events.json?t=" + Date.now())
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(data) {
+        if (!data) return;
+
+        if (data.updated_at) {
+          lastSyncTimestamp = data.updated_at;
+          document.getElementById("sync-text").textContent = "Laatst bijgewerkt: " + data.updated_at;
+          document.getElementById("footer-sync").textContent = "Laatste synchronisatie met rkhaarlem.nl: " + data.updated_at;
+        }
+
+        if (data.upcoming && data.upcoming.length > 0) {
+          const box = document.getElementById("upcoming-box");
+          const ul = document.getElementById("upcoming-list");
+          ul.innerHTML = data.upcoming.slice(0, 4).map(function(ev) {
+            return '<li class="upcoming-item">' +
+              '<strong>' + ev.time + '</strong>' +
+              '<span>' + ev.title + '</span>' +
+              '<small>' + ev.location + '</small>' +
+            '</li>';
+          }).join("");
+          box.style.display = "block";
+        }
+
+        renderCards(data);
+      })
+      .catch(function() {});
+  </script>
+</body>
+</html>
