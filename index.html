@@ -806,6 +806,78 @@
       min-width: 0;
     }
 
+    /* Parochie-kiezer (1 of meerdere selecteren) */
+    .parish-filter-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--diocese-red);
+      border-radius: 8px;
+      padding: 15px 18px;
+      margin-bottom: 20px;
+    }
+
+    .parish-filter-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .parish-filter-title {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0;
+    }
+
+    .parish-filter-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .parish-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .parish-chip {
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.83rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid #d4d4d8;
+      background: var(--bg-page);
+      color: var(--text-main);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      touch-action: manipulation;
+    }
+
+    .parish-chip:hover {
+      border-color: var(--diocese-red);
+      background: #ffffff;
+    }
+
+    .parish-chip.active {
+      background: var(--diocese-red);
+      color: #ffffff;
+      border-color: var(--diocese-red);
+    }
+
+    .parish-chip.active::before {
+      content: "✓";
+      font-weight: 700;
+      font-size: 0.8rem;
+    }
+
     .upcoming-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -814,12 +886,30 @@
       margin-bottom: 22px;
     }
 
+    .upcoming-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
     .upcoming-title {
       font-family: 'Droid Serif', Georgia, serif;
       font-size: 1.08rem;
       font-weight: 700;
       color: var(--text-main);
-      margin: 0 0 12px;
+      margin: 0;
+    }
+
+    .upcoming-filter-badge {
+      font-size: 0.8rem;
+      color: var(--diocese-red);
+      background: var(--diocese-red-soft);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 500;
     }
 
     .upcoming-list {
@@ -1292,12 +1382,27 @@
       </div>
 
       <div class="right-column">
+        <!-- Parochie-kiezer (1 of meerdere selecteren) -->
+        <section class="parish-filter-box" aria-label="Kies uw parochiekerk">
+          <div class="parish-filter-top">
+            <div>
+              <h2 class="parish-filter-title">Kies uw parochiekerk</h2>
+              <span class="parish-filter-sub">Selecteer één of meerdere kerken om alleen die vieringen en agendalinks te zien</span>
+            </div>
+            <button type="button" class="close-banner-btn" id="reset-parish-btn" style="display:none;" onclick="resetParishFilter()">Toon alle kerken</button>
+          </div>
+          <div class="parish-chips" id="parish-chips"></div>
+        </section>
+
         <section class="upcoming-box" id="upcoming-box" style="display:none;">
-          <h2 class="upcoming-title">Eerstvolgende vieringen</h2>
+          <div class="upcoming-header">
+            <h2 class="upcoming-title">Eerstvolgende vieringen</h2>
+            <span class="upcoming-filter-badge" id="upcoming-filter-badge" style="display:none;"></span>
+          </div>
           <ul class="upcoming-list" id="upcoming-list"></ul>
         </section>
 
-        <!-- Gegroepeerde kerkenlijst -->
+        <!-- Gefilterde of gegroepeerde kerkenlijst -->
         <div id="list"></div>
       </div>
     </main>
@@ -1366,7 +1471,82 @@
     const SUPPORT_EMAIL = "jouw-email@voorbeeld.nl";
     const hostPath = "dising-max.github.io/rkhaarlem-calendar/";
     const httpsBase = "https://" + hostPath;
+    const STORAGE_KEY_PARISHES = "rkhaarlem_selected_parishes_v1";
     let lastSyncTimestamp = "onbekend";
+    let cachedLiveData = null;
+
+    const PARISH_OPTIONS = [
+      { id: "st-bavo", label: "St. Bavo Kathedraal", file: "st-bavo-kathedraal.ics", keywords: ["bavo"] },
+      { id: "st-joseph", label: "St. Josephkerk", file: "st-joseph.ics", keywords: ["joseph"] },
+      { id: "moeder-verlosser", label: "Moeder van de Verlosser", file: "moeder-van-de-verlosser.ics", keywords: ["verlosser"] },
+      { id: "bloemendaal", label: "Bloemendaal", file: "drie-eenheid-bloemendaal.ics", keywords: ["drie-eenheid", "bloemendaal"] },
+      { id: "overveen", label: "Overveen", file: "olv-overveen.ics", keywords: ["onbevlekt", "overveen"] },
+      { id: "aerdenhout", label: "Aerdenhout", file: "antonius-aerdenhout.ics", keywords: ["antonius", "aerdenhout"] },
+      { id: "zandvoort", label: "Zandvoort", file: "st-agatha-zandvoort.ics", keywords: ["agatha", "zandvoort"] },
+      { id: "english", label: "English Mass", file: "english-mass.ics", keywords: ["english", "engels"] }
+    ];
+
+    let selectedParishes = new Set();
+
+    function loadSavedParishes() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_PARISHES);
+        if (!raw) return;
+        const arr = JSON.parse(raw);
+        if (Array.isArray(arr)) {
+          arr.forEach(function(id) {
+            if (PARISH_OPTIONS.some(function(p) { return p.id === id; })) {
+              selectedParishes.add(id);
+            }
+          });
+        }
+      } catch (e) {}
+    }
+
+    function saveSelectedParishes() {
+      try {
+        localStorage.setItem(STORAGE_KEY_PARISHES, JSON.stringify(Array.from(selectedParishes)));
+      } catch (e) {}
+    }
+
+    function toggleParishSelection(id) {
+      if (selectedParishes.has(id)) {
+        selectedParishes.delete(id);
+      } else {
+        selectedParishes.add(id);
+      }
+      saveSelectedParishes();
+      renderParishChips();
+      renderUpcoming(cachedLiveData);
+      renderCards(cachedLiveData);
+    }
+
+    function resetParishFilter() {
+      selectedParishes.clear();
+      saveSelectedParishes();
+      renderParishChips();
+      renderUpcoming(cachedLiveData);
+      renderCards(cachedLiveData);
+    }
+
+    function renderParishChips() {
+      const container = document.getElementById("parish-chips");
+      const resetBtn = document.getElementById("reset-parish-btn");
+      if (!container) return;
+
+      const allChipClass = selectedParishes.size === 0 ? "parish-chip active" : "parish-chip";
+      let html = '<button type="button" class="' + allChipClass + '" onclick="resetParishFilter()">Alle kerken</button>';
+
+      PARISH_OPTIONS.forEach(function(p) {
+        const isActive = selectedParishes.has(p.id);
+        html += '<button type="button" class="' + (isActive ? "parish-chip active" : "parish-chip") + '" onclick="toggleParishSelection(\'' + p.id + '\')">' + p.label + '</button>';
+      });
+
+      container.innerHTML = html;
+      if (resetBtn) {
+        resetBtn.style.display = selectedParishes.size > 0 ? "inline-block" : "none";
+      }
+    }
 
     const COLOR_MAP = {
       violet: { label: "Paars", hex: "#6b21a8" },
@@ -1835,7 +2015,6 @@
         '</button>';
       }).join("");
 
-      // Vul de overzichtelijke Ordo-balk direct onder de weekbalk voor Vandaag
       const todayItem = timelineDays[3];
       if (todayItem && ordoStrip) {
         const isoKey = formatIsoDate(todayItem.dateObj);
@@ -1968,18 +2147,21 @@
         label: "Totaaloverzicht & Liturgie",
         items: [
           {
+            parishId: "all",
             name: "Alle kerken (compleet overzicht)",
             address: "Haarlem, Bloemendaal, Overveen, Aerdenhout & Zandvoort",
             file: "rkhaarlem.ics",
             featured: true
           },
           {
+            parishId: "liturgy",
             name: "Liturgische Jaarkalender (365 dagen)",
             address: "Alle hoogfeesten, gedachtenissen, mislezingen, vastendagen & liturgische kleuren",
             file: "liturgische-kalender.ics",
             liturgyFeed: true
           },
           {
+            parishId: "english",
             name: "English Mass / Engelstalige vieringen",
             address: "Alle Engelstalige vieringen binnen het parochieverband",
             file: "english-mass.ics"
@@ -1990,36 +2172,43 @@
         label: "Parochiekerken per locatie",
         items: [
           {
+            parishId: "st-bavo",
             name: "Kathedrale Basiliek St. Bavo",
             address: "Leidsevaart 146, Haarlem • Incl. doordeweekse missen & Angelusgebed",
             file: "st-bavo-kathedraal.ics"
           },
           {
+            parishId: "st-joseph",
             name: "St. Josephkerk",
             address: "Jansstraat 43, Haarlem Centrum",
             file: "st-joseph.ics"
           },
           {
+            parishId: "moeder-verlosser",
             name: "Moeder van de Verlosser",
             address: "Professor Eijkmanlaan 48, Haarlem Schalkwijk",
             file: "moeder-van-de-verlosser.ics"
           },
           {
+            parishId: "bloemendaal",
             name: "H. Drie-Eenheid",
             address: "Zomerzorgerlaan 32, Bloemendaal",
             file: "drie-eenheid-bloemendaal.ics"
           },
           {
+            parishId: "overveen",
             name: "O.L.V. Onbevlekt Ontvangen",
             address: "Korte Zijlweg 7, Overveen",
             file: "olv-overveen.ics"
           },
           {
+            parishId: "aerdenhout",
             name: "H. Antonius (Aerdenhout)",
             address: "Sparrenlaan 9, Aerdenhout",
             file: "antonius-aerdenhout.ics"
           },
           {
+            parishId: "zandvoort",
             name: "St. Agatha",
             address: "Grote Krocht 45, Zandvoort",
             file: "st-agatha-zandvoort.ics"
@@ -2137,20 +2326,73 @@
       });
     }
 
+    function renderUpcoming(liveData) {
+      const box = document.getElementById("upcoming-box");
+      const ul = document.getElementById("upcoming-list");
+      const badge = document.getElementById("upcoming-filter-badge");
+      if (!liveData || !liveData.upcoming || liveData.upcoming.length === 0) {
+        box.style.display = "none";
+        return;
+      }
+
+      let filteredEvents = liveData.upcoming;
+      if (selectedParishes.size > 0) {
+        const activeKeywords = [];
+        PARISH_OPTIONS.forEach(function(p) {
+          if (selectedParishes.has(p.id)) {
+            p.keywords.forEach(function(kw) { activeKeywords.push(kw); });
+          }
+        });
+        filteredEvents = liveData.upcoming.filter(function(ev) {
+          const hay = ((ev.location || "") + " " + (ev.title || "")).toLowerCase();
+          return activeKeywords.some(function(kw) { return hay.includes(kw); });
+        });
+      }
+
+      if (selectedParishes.size > 0) {
+        badge.style.display = "inline-block";
+        badge.textContent = selectedParishes.size === 1 ? "1 parochie geselecteerd" : selectedParishes.size + " parochies geselecteerd";
+      } else {
+        badge.style.display = "none";
+      }
+
+      if (filteredEvents.length === 0) {
+        ul.innerHTML = '<li class="upcoming-item"><small>Geen eerstvolgende vieringen gevonden voor de gekozen selectie in het kortetermijnoverzicht. Bekijk hieronder de volledige parochie-agenda (.ics).</small></li>';
+      } else {
+        ul.innerHTML = filteredEvents.slice(0, 9).map(function(ev) {
+          return '<li class="upcoming-item">' +
+            '<strong>' + ev.time + '</strong>' +
+            '<span class="upcoming-church">' + ev.location + '</span>' +
+            '<small>' + ev.title + '</small>' +
+          '</li>';
+        }).join("");
+      }
+      box.style.display = "block";
+    }
+
     function renderCards(liveData) {
       const list = document.getElementById("list");
       list.innerHTML = "";
 
+      const isFiltering = selectedParishes.size > 0;
+
       feedGroups.forEach(function(group) {
+        const visibleItems = group.items.filter(function(f) {
+          if (!isFiltering) return true;
+          return selectedParishes.has(f.parishId);
+        });
+
+        if (visibleItems.length === 0) return;
+
         const groupSection = document.createElement("section");
         groupSection.className = "feed-group";
 
         const heading = document.createElement("div");
         heading.className = "section-label";
-        heading.textContent = group.label;
+        heading.textContent = isFiltering ? "Geselecteerde parochie-agenda's" : group.label;
         groupSection.appendChild(heading);
 
-        group.items.forEach(function(f) {
+        visibleItems.forEach(function(f) {
           const httpsUrl = httpsBase + f.file;
           const summary = liveData && liveData.feeds ? liveData.feeds[f.file] : null;
 
@@ -2183,6 +2425,9 @@
       });
     }
 
+    loadSavedParishes();
+    renderParishChips();
+
     allSaintsRegistry = buildDefaultSaintsList();
     renderSaintsList(allSaintsRegistry.slice(0, 5), false);
 
@@ -2207,6 +2452,7 @@
       .then(function(r) { return r.ok ? r.json() : null; })
       .then(function(data) {
         if (!data) return;
+        cachedLiveData = data;
 
         if (data.updated_at) {
           lastSyncTimestamp = data.updated_at;
@@ -2242,19 +2488,7 @@
           filterSaintsList(document.getElementById("saints-search").value);
         }
 
-        if (data.upcoming && data.upcoming.length > 0) {
-          const box = document.getElementById("upcoming-box");
-          const ul = document.getElementById("upcoming-list");
-          ul.innerHTML = data.upcoming.slice(0, 9).map(function(ev) {
-            return '<li class="upcoming-item">' +
-              '<strong>' + ev.time + '</strong>' +
-              '<span class="upcoming-church">' + ev.location + '</span>' +
-              '<small>' + ev.title + '</small>' +
-            '</li>';
-          }).join("");
-          box.style.display = "block";
-        }
-
+        renderUpcoming(data);
         renderCards(data);
       })
       .catch(function() {});
