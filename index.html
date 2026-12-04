@@ -132,7 +132,6 @@
       padding: 0 18px;
     }
 
-    /* VOLLE BREEDTE: Liturgische Jaarcirkel & Ordo-kaart */
     .liturgy-full-section {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -204,7 +203,6 @@
       border-color: #10b981;
     }
 
-    /* 3-koloms Ordo-opzet rond de Liturgische Jaarcirkel */
     .wheel-layout {
       display: grid;
       grid-template-columns: 240px minmax(340px, 430px) 1fr;
@@ -218,7 +216,6 @@
       gap: 12px;
     }
 
-    /* Kunstkaart voor Heilige / Feestdag (links naast de cirkel) */
     .saint-art-card {
       background: var(--bg-page);
       border: 1px solid var(--border);
@@ -279,7 +276,6 @@
       margin: 0;
     }
 
-    /* Subtiel rond info-icoontje naast Ordo */
     .info-icon-btn {
       width: 22px;
       height: 22px;
@@ -606,7 +602,6 @@
       color: #ffffff;
     }
 
-    /* Uitklapbaar venster: Nederlandse mislezingen, Gebed & Rozenkrans/Getijden */
     .prayer-drawer {
       margin-top: 16px;
       background: #fcfbfa;
@@ -787,7 +782,6 @@
       color: var(--diocese-red);
     }
 
-    /* 2-koloms hoofdgedeelte onder de cirkel */
     .content-grid {
       display: grid;
       grid-template-columns: 350px 1fr;
@@ -1470,7 +1464,7 @@
         <div class="wheel-side-info">
           <div class="saint-art-card">
             <div class="saint-art-frame">
-              <img id="saint-art-img" src="Bisdom_logo.png" alt="Liturgische afbeelding">
+              <img id="saint-art-img" src="Bisdom_logo.png" alt="Liturgische afbeelding" onerror="this.onerror=null; this.src='Bisdom_logo.png';">
             </div>
             <div class="saint-art-caption" id="saint-art-caption">
               <strong>H. Johannes van Damascus</strong>
@@ -1862,7 +1856,7 @@
       "09-29": { date: "29 sep", title: "HH. Michaël, Gabriël en Rafaël, aartsengelen", wiki: "Michael_(archangel)", color: "white", rank: "Feest", note: "Feest van de drie in de Heilige Schrift bij naam genoemde aartsengelen." },
       "10-01": { date: "1 okt", title: "H. Bavo, patroon van het bisdom", wiki: "Saint_Bavo", color: "white", rank: "Hoogfeest", note: "Patroonheilige van het Bisdom Haarlem-Amsterdam en van de kathedrale basiliek." },
       "10-04": { date: "4 okt", title: "H. Franciscus van Assisi, kloosterstichter", wiki: "Francis_of_Assisi", color: "white", rank: "Verplichte gedachtenis", note: "Stichter van de minderbroeders (franciscanen), bekend om zijn eenvoud en liefde voor de schepping." },
-      "11-01": { date: "1 nov", title: "Allerheiligen", wiki: "All_Saints%27_Day", color: "white", rank: "Hoogfeest", note: "Feest van alle bekende en onbekende heiligen in de hemel." },
+      "11-01": { date: "1 nov", title: "Allerheiligen", wiki: "All_Saints'_Day", color: "white", rank: "Hoogfeest", note: "Feest van alle bekende en onbekende heiligen in de hemel." },
       "11-07": { date: "7 nov", title: "H. Willibrord, bisschop", wiki: "Willibrord", color: "white", rank: "Feest", note: "Geloofsverkondiger van onze streken en eerste bisschop van Utrecht." },
       "11-11": { date: "11 nov", title: "H. Martinus (Sint-Maarten), bisschop", wiki: "Martin_of_Tours", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Tours, beroemd om het delen van zijn mantel met een bedelaar." },
       "11-17": { date: "17 nov", title: "H. Elisabeth van Hongarije, kloosterlinge", wiki: "Elizabeth_of_Hungary", color: "white", rank: "Verplichte gedachtenis", note: "Vorstin die haar leven wijdde aan de zorg voor zieken en armen." },
@@ -1920,7 +1914,7 @@
       return "https://www.debijbel.nl/bijbel/zoeken?q=" + encodeURIComponent(cleanRef);
     }
 
-function updateSaintArtwork(d, info) {
+    function updateSaintArtwork(d, info) {
       const imgEl = document.getElementById("saint-art-img");
       const capEl = document.getElementById("saint-art-caption");
       if (!imgEl || !capEl) return;
@@ -1975,7 +1969,6 @@ function updateSaintArtwork(d, info) {
           }
         })
         .catch(function() {});
-    }
     }
 
     function getRosaryForDate(d) {
