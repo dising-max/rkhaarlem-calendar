@@ -2,6 +2,14 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261205T114500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261205T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20261205-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:zaterdag 26 december\, 10:00 uur - St. Joseph Haarlem\nHeilige Mis Tweede Kerstdag\, H. Stefanus\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20261226T101500Z
 LOCATION:St. Joseph Haarlem
@@ -10,28 +18,12 @@ SUMMARY:Heilige Mis Tweede Kerstdag\, H. Stefanus
 UID:20261226-1000-stjosephhaarlem-heiligemistweedekers@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:vrijdag 25 december\, 10:00 uur - Moeder van de Verlosser Haarlem Schalkwijk\nWoord en Communieviering Dagviering van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261225T101500Z
-LOCATION:Moeder van de Verlosser Haarlem Schalkwijk
-DTSTART:20261225T090000Z
-SUMMARY:Woord en Communieviering Dagviering van het Hoogfeest van Kerstmis
-UID:20261225-1000-moedervandeverlosserhaarl-woordencommunievieri@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:zondag 27 december\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261227T094500Z
-LOCATION:St. Joseph Haarlem
-DTSTART:20261227T083000Z
-SUMMARY:Heilige Mis H. Familie\, Jezus\, Maria\, Jozef
-UID:20261227-0930-stjosephhaarlem-heiligemishfamilieje@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:zondag 6 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHoly Mass (English) Second Sunday of Advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261206T191500Z
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270217T184500Z
 LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20261206T180000Z
-SUMMARY:Holy Mass (English) Second Sunday of Advent
-UID:20261206-1900-stbavokathedraalhaarlem-holymassenglishsecon@rkhaarlem.nl
+DTSTART:20270217T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270217-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:zondag 27 december\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nBron: https://rkhaarlem.nl/vieringen/
@@ -42,44 +34,12 @@ SUMMARY:Heilige Mis H. Familie\, Jezus\, Maria\, Jozef
 UID:20261227-1100-stjosephhaarlem-heiligemishfamilieje@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:zondag 13 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHoly Mass (English) Third Sunday of Advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261213T191500Z
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270121T184500Z
 LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20261213T180000Z
-SUMMARY:Holy Mass (English) Third Sunday of Advent
-UID:20261213-1900-stbavokathedraalhaarlem-holymassenglishthird@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:vrijdag 1 januari\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270101T101500Z
-LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20270101T090000Z
-SUMMARY:Heilige Mis Hoogfeest Moeder Gods
-UID:20270101-1000-stbavokathedraalhaarlem-heiligemishoogfeestm@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:zondag 6 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261206T101500Z
-LOCATION:St. Agatha Zandvoort
-DTSTART:20261206T090000Z
-SUMMARY:Heilige Mis Tweede zondag van de advent
-UID:20261206-1000-stagathazandvoort-heiligemistweedezond@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:zondag 13 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Derde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261213T101500Z
-LOCATION:St. Agatha Zandvoort
-DTSTART:20261213T090000Z
-SUMMARY:Heilige Mis Derde zondag van de advent
-UID:20261213-1000-stagathazandvoort-heiligemisderdezonda@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:zondag 6 december\, 10:00 uur - Moeder van de Verlosser Haarlem Schalkwijk\nWoord en Communieviering Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261206T101500Z
-LOCATION:Moeder van de Verlosser Haarlem Schalkwijk
-DTSTART:20261206T090000Z
-SUMMARY:Woord en Communieviering Tweede zondag van de advent
-UID:20261206-1000-moedervandeverlosserhaarl-woordencommunievieri@rkhaarlem.nl
+DTSTART:20270121T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270121-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:vrijdag 1 januari\, 13:00 uur - St. Joseph Haarlem\nHeilige Mis Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
@@ -90,6 +50,22 @@ SUMMARY:Heilige Mis Hoogfeest Moeder Gods
 UID:20270101-1300-stjosephhaarlem-heiligemishoogfeestm@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270106T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270106T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270106-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261216T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261216T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20261216-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:zondag 6 december\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20261206T094500Z
 LOCATION:St. Joseph Haarlem
@@ -98,20 +74,12 @@ SUMMARY:Heilige Mis Tweede zondag van de advent
 UID:20261206-0930-stjosephhaarlem-heiligemistweedezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:donderdag 31 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Vooravond Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261231T191500Z
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261217T184500Z
 LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20261231T180000Z
-SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
-UID:20261231-1900-stbavokathedraalhaarlem-heiligemisvooravondh@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:zondag 6 december\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261206T111500Z
-LOCATION:St. Joseph Haarlem
-DTSTART:20261206T100000Z
-SUMMARY:Heilige Mis Tweede zondag van de advent
-UID:20261206-1100-stjosephhaarlem-heiligemistweedezond@rkhaarlem.nl
+DTSTART:20261217T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20261217-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:donderdag 24 december\, 19:30 uur - Moeder van de Verlosser Haarlem Schalkwijk\nHeilige Mis Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
@@ -122,12 +90,20 @@ SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
 UID:20261224-1930-moedervandeverlosserhaarl-heiligemisnachtmisva@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:zondag 6 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261206T101500Z
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270210T184500Z
 LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20261206T090000Z
-SUMMARY:Heilige Mis Tweede zondag van de advent
-UID:20261206-1000-stbavokathedraalhaarlem-heiligemistweedezond@rkhaarlem.nl
+DTSTART:20270210T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270210-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270125T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270125T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270125-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:donderdag 24 december\, 17:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Kerstverhaal voor kinderen\nBron: https://rkhaarlem.nl/vieringen/
@@ -138,20 +114,28 @@ SUMMARY:Heilige Mis Kerstverhaal voor kinderen
 UID:20261224-1700-olvonbevlektontvangenover-heiligemiskerstverha@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:vrijdag 25 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261225T101500Z
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270218T184500Z
 LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20261225T090000Z
-SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
-UID:20261225-1000-stbavokathedraalhaarlem-heiligemisdagmisvanh@rkhaarlem.nl
+DTSTART:20270218T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270218-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:zondag 13 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Derde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261213T101500Z
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261229T184500Z
 LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20261213T090000Z
-SUMMARY:Heilige Mis Derde zondag van de advent
-UID:20261213-1000-stbavokathedraalhaarlem-heiligemisderdezonda@rkhaarlem.nl
+DTSTART:20261229T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20261229-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261210T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261210T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20261210-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:donderdag 24 december\, 22:00 uur - St. Agatha Zandvoort\nHeilige Mis Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
@@ -162,36 +146,20 @@ SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
 UID:20261224-2200-stagathazandvoort-heiligemisnachtmisva@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:vrijdag 25 december\, 10:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261225T101500Z
-LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
-DTSTART:20261225T090000Z
-SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
-UID:20261225-1000-olvonbevlektontvangenover-heiligemisdagmisvanh@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:zaterdag 26 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Tweede Kerstdag\, H. Stefanus\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261226T101500Z
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270107T184500Z
 LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20261226T090000Z
-SUMMARY:Heilige Mis Tweede Kerstdag\, H. Stefanus
-UID:20261226-1000-stbavokathedraalhaarlem-heiligemistweedekers@rkhaarlem.nl
+DTSTART:20270107T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270107-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:zondag 13 december\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Derde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261213T094500Z
-LOCATION:St. Joseph Haarlem
-DTSTART:20261213T083000Z
-SUMMARY:Heilige Mis Derde zondag van de advent
-UID:20261213-0930-stjosephhaarlem-heiligemisderdezonda@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:donderdag 24 december\, 22:30 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Tweede Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261224T224500Z
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261214T084500Z
 LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20261224T213000Z
-SUMMARY:Heilige Mis Tweede Nachtmis van het Hoogfeest van Kerstmis
-UID:20261224-2230-stbavokathedraalhaarlem-heiligemistweedenach@rkhaarlem.nl
+DTSTART:20261214T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20261214-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:zondag 13 december\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Derde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
@@ -202,20 +170,28 @@ SUMMARY:Heilige Mis Derde zondag van de advent
 UID:20261213-1100-stjosephhaarlem-heiligemisderdezonda@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:zondag 20 december\, 10:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Vierde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261220T101500Z
-LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
-DTSTART:20261220T090000Z
-SUMMARY:Heilige Mis Vierde zondag van de advent
-UID:20261220-1000-olvonbevlektontvangenover-heiligemisvierdezond@rkhaarlem.nl
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261209T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261209T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20261209-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:vrijdag 1 januari\, 11:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270101T111500Z
-LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
-DTSTART:20270101T100000Z
-SUMMARY:Heilige Mis Hoogfeest Moeder Gods
-UID:20270101-1100-olvonbevlektontvangenover-heiligemishoogfeestm@rkhaarlem.nl
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270211T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270211T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270211-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261222T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261222T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20261222-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:zondag 20 december\, 10:00 uur - Moeder van de Verlosser Haarlem Schalkwijk\nHeilige Mis Vierde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
@@ -234,12 +210,44 @@ SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
 UID:20261224-2200-stjosephhaarlem-heiligemisnachtmisva@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270213T114500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20270213T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20270213-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270119T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270119T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270119-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270115T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270115T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270115-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:vrijdag 25 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20261225T101500Z
 LOCATION:St. Agatha Zandvoort
 DTSTART:20261225T090000Z
 SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
 UID:20261225-1000-stagathazandvoort-heiligemisdagmisvanh@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270215T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270215T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270215-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:zondag 20 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Vierde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
@@ -250,12 +258,28 @@ SUMMARY:Heilige Mis Vierde zondag van de advent
 UID:20261220-1000-stbavokathedraalhaarlem-heiligemisvierdezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270223T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270223T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270223-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:zondag 20 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHoly Mass (English) Fourth Sunday of Advent\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20261220T191500Z
 LOCATION:St. Bavo Kathedraal Haarlem
 DTSTART:20261220T180000Z
 SUMMARY:Holy Mass (English) Fourth Sunday of Advent
 UID:20261220-1900-stbavokathedraalhaarlem-holymassenglishfourt@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270123T114500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20270123T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20270123-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:zondag 27 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nBron: https://rkhaarlem.nl/vieringen/
@@ -266,20 +290,36 @@ SUMMARY:Heilige Mis H. Familie\, Jezus\, Maria\, Jozef
 UID:20261227-1000-stagathazandvoort-heiligemishfamilieje@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:donderdag 24 december\, 17:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Viering voor kinderen\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261224T171500Z
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270104T084500Z
 LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20261224T160000Z
-SUMMARY:Heilige Mis Viering voor kinderen
-UID:20261224-1700-stbavokathedraalhaarlem-heiligemisvieringvoo@rkhaarlem.nl
+DTSTART:20270104T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270104-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:woensdag 16 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nGulden Mis en Avond van de Barmhartigheid\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261216T191500Z
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270112T184500Z
 LOCATION:St. Bavo Kathedraal Haarlem
-DTSTART:20261216T180000Z
-SUMMARY:Gulden Mis en Avond van de Barmhartigheid
-UID:20261216-1900-stbavokathedraalhaarlem-guldenmisenavondvand@rkhaarlem.nl
+DTSTART:20270112T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270112-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270120T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270120T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20270120-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261223T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261223T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20261223-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:donderdag 24 december\, 20:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Eerste Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
@@ -288,6 +328,14 @@ LOCATION:St. Bavo Kathedraal Haarlem
 DTSTART:20261224T190000Z
 SUMMARY:Heilige Mis Eerste Nachtmis van het Hoogfeest van Kerstmis
 UID:20261224-2000-stbavokathedraalhaarlem-heiligemiseerstenach@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261208T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261208T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20261208-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:donderdag 24 december\, 19:00 uur - St. Joseph Haarlem\nHeilige Mis Gezinsviering met kerstspel\nBron: https://rkhaarlem.nl/vieringen/
@@ -314,12 +362,28 @@ SUMMARY:Heilige Mis Tweede zondag van de advent
 UID:20261206-1000-olvonbevlektontvangenover-heiligemistweedezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:zondag 20 december\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Vierde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261220T094500Z
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261212T114500Z
 LOCATION:St. Joseph Haarlem
-DTSTART:20261220T083000Z
-SUMMARY:Heilige Mis Vierde zondag van de advent
-UID:20261220-0930-stjosephhaarlem-heiligemisvierdezond@rkhaarlem.nl
+DTSTART:20261212T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20261212-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270102T114500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20270102T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20270102-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270224T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270224T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270224-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:zondag 20 december\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Vierde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
@@ -338,6 +402,542 @@ SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
 UID:20261231-1700-stagathazandvoort-heiligemisvooravondh@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270209T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270209T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270209-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270205T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270205T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270205-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270113T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270113T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270113-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261219T114500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261219T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20261219-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270127T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270127T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20270127-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270109T114500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20270109T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20270109-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 25 december\, 10:00 uur - Moeder van de Verlosser Haarlem Schalkwijk\nWoord en Communieviering Dagviering van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261225T101500Z
+LOCATION:Moeder van de Verlosser Haarlem Schalkwijk
+DTSTART:20261225T090000Z
+SUMMARY:Woord en Communieviering Dagviering van het Hoogfeest van Kerstmis
+UID:20261225-1000-moedervandeverlosserhaarl-woordencommunievieri@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 27 december\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261227T094500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261227T083000Z
+SUMMARY:Heilige Mis H. Familie\, Jezus\, Maria\, Jozef
+UID:20261227-0930-stjosephhaarlem-heiligemishfamilieje@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261209T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261209T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20261209-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 6 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHoly Mass (English) Second Sunday of Advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261206T191500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261206T180000Z
+SUMMARY:Holy Mass (English) Second Sunday of Advent
+UID:20261206-1900-stbavokathedraalhaarlem-holymassenglishsecon@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 1 januari\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270101T101500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270101T090000Z
+SUMMARY:Heilige Mis Hoogfeest Moeder Gods
+UID:20270101-1000-stbavokathedraalhaarlem-heiligemishoogfeestm@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 13 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHoly Mass (English) Third Sunday of Advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261213T191500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261213T180000Z
+SUMMARY:Holy Mass (English) Third Sunday of Advent
+UID:20261213-1900-stbavokathedraalhaarlem-holymassenglishthird@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270113T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270113T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20270113-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 6 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261206T101500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261206T090000Z
+SUMMARY:Heilige Mis Tweede zondag van de advent
+UID:20261206-1000-stagathazandvoort-heiligemistweedezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270202T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270202T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270202-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 13 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Derde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261213T101500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261213T090000Z
+SUMMARY:Heilige Mis Derde zondag van de advent
+UID:20261213-1000-stagathazandvoort-heiligemisderdezonda@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 6 december\, 10:00 uur - Moeder van de Verlosser Haarlem Schalkwijk\nWoord en Communieviering Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261206T101500Z
+LOCATION:Moeder van de Verlosser Haarlem Schalkwijk
+DTSTART:20261206T090000Z
+SUMMARY:Woord en Communieviering Tweede zondag van de advent
+UID:20261206-1000-moedervandeverlosserhaarl-woordencommunievieri@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261228T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261228T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20261228-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 31 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Vooravond Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261231T191500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261231T180000Z
+SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
+UID:20261231-1900-stbavokathedraalhaarlem-heiligemisvooravondh@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 6 december\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261206T111500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261206T100000Z
+SUMMARY:Heilige Mis Tweede zondag van de advent
+UID:20261206-1100-stjosephhaarlem-heiligemistweedezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270225T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270225T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270225-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 6 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261206T101500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261206T090000Z
+SUMMARY:Heilige Mis Tweede zondag van de advent
+UID:20261206-1000-stbavokathedraalhaarlem-heiligemistweedezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270114T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270114T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270114-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270129T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270129T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270129-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261221T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261221T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20261221-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 25 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261225T101500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261225T090000Z
+SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
+UID:20261225-1000-stbavokathedraalhaarlem-heiligemisdagmisvanh@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 13 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Derde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261213T101500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261213T090000Z
+SUMMARY:Heilige Mis Derde zondag van de advent
+UID:20261213-1000-stbavokathedraalhaarlem-heiligemisderdezonda@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 25 december\, 10:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261225T101500Z
+LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
+DTSTART:20261225T090000Z
+SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
+UID:20261225-1000-olvonbevlektontvangenover-heiligemisdagmisvanh@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270203T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270203T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270203-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270220T114500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20270220T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20270220-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270118T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270118T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270118-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270128T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270128T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270128-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270126T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270126T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270126-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zaterdag 26 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Tweede Kerstdag\, H. Stefanus\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261226T101500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261226T090000Z
+SUMMARY:Heilige Mis Tweede Kerstdag\, H. Stefanus
+UID:20261226-1000-stbavokathedraalhaarlem-heiligemistweedekers@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270106T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270106T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20270106-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270122T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270122T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270122-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 13 december\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Derde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261213T094500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261213T083000Z
+SUMMARY:Heilige Mis Derde zondag van de advent
+UID:20261213-0930-stjosephhaarlem-heiligemisderdezonda@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 22:30 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Tweede Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T224500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261224T213000Z
+SUMMARY:Heilige Mis Tweede Nachtmis van het Hoogfeest van Kerstmis
+UID:20261224-2230-stbavokathedraalhaarlem-heiligemistweedenach@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 1 januari\, 11:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270101T111500Z
+LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
+DTSTART:20270101T100000Z
+SUMMARY:Heilige Mis Hoogfeest Moeder Gods
+UID:20270101-1100-olvonbevlektontvangenover-heiligemishoogfeestm@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270130T114500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20270130T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20270130-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261230T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261230T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20261230-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270222T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270222T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270222-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 20 december\, 10:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Vierde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261220T101500Z
+LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
+DTSTART:20261220T090000Z
+SUMMARY:Heilige Mis Vierde zondag van de advent
+UID:20261220-1000-olvonbevlektontvangenover-heiligemisvierdezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261218T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261218T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20261218-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270111T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270111T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270111-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270224T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270224T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20270224-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261207T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261207T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20261207-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261230T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261230T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20261230-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270204T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270204T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270204-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261215T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261215T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20261215-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270210T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270210T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20270210-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270219T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270219T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270219-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270127T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270127T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270127-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261211T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261211T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20261211-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 17:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Viering voor kinderen\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T171500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261224T160000Z
+SUMMARY:Heilige Mis Viering voor kinderen
+UID:20261224-1700-stbavokathedraalhaarlem-heiligemisvieringvoo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270108T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270108T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270108-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270206T114500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20270206T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20270206-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:woensdag 16 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nGulden Mis en Avond van de Barmhartigheid\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261216T191500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261216T180000Z
+SUMMARY:Gulden Mis en Avond van de Barmhartigheid
+UID:20261216-1900-stbavokathedraalhaarlem-guldenmisenavondvand@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270208T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270208T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270208-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270216T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270216T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270216-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261223T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261223T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20261223-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270212T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270212T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270212-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270120T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270120T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270120-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nLocatie: St. Joseph Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270116T114500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20270116T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20270116-1200-stjosephhaarlem-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270105T184500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270105T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270105-1900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 20 december\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Vierde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261220T094500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261220T083000Z
+SUMMARY:Heilige Mis Vierde zondag van de advent
+UID:20261220-0930-stjosephhaarlem-heiligemisvierdezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270217T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270217T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20270217-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:donderdag 24 december\, 20:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20261224T201500Z
 LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
@@ -346,11 +946,27 @@ SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
 UID:20261224-2000-olvonbevlektontvangenover-heiligemisnachtmisva@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270201T084500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270201T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270201-0900-stbavokathedraalhaarlem-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:vrijdag 25 december\, 10:00 uur - St. Joseph Haarlem\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20261225T101500Z
 LOCATION:St. Joseph Haarlem
 DTSTART:20261225T090000Z
 SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
 UID:20261225-1000-stjosephhaarlem-heiligemisdagmisvanh@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nLocatie: St. Bavo Kathedraal Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270203T111500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270203T110000Z
+SUMMARY:Angelusgebed in Mariakapel St. Bavo
+UID:20270203-1200-stbavokathedraalhaarlem-angelusgebedinmariak@rkhaarlem.nl
 END:VEVENT
 END:VCALENDAR
