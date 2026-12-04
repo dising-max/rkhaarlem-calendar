@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:zondag 6 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHoly Mass (English) Second Sunday of Advent\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261206T191500Z
+LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
+DTSTART:20261206T180000Z
+SUMMARY:Holy Mass (English) Second Sunday of Advent
+UID:20261206-1900-kathedralebasiliekstbavol-holymassenglishsecon@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 20 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHoly Mass (English) Fourth Sunday of Advent\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261220T191500Z
+LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
+DTSTART:20261220T180000Z
+SUMMARY:Holy Mass (English) Fourth Sunday of Advent
+UID:20261220-1900-kathedralebasiliekstbavol-holymassenglishfourt@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 13 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHoly Mass (English) Third Sunday of Advent\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261213T191500Z
+LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
+DTSTART:20261213T180000Z
+SUMMARY:Holy Mass (English) Third Sunday of Advent
+UID:20261213-1900-kathedralebasiliekstbavol-holymassenglishthird@rkhaarlem.nl
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,93 @@
+{
+  "updated_at": "04-12-2026 om 16:50 uur",
+  "upcoming": [
+    {
+      "title": "H. Mis St. Josephkerk, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid",
+      "time": "za 5 dec, 12:00 uur",
+      "location": "St. Josephkerk"
+    },
+    {
+      "title": "Heilige Mis Tweede zondag van de advent",
+      "time": "zo 6 dec, 09:30 uur",
+      "location": "St. Josephkerk"
+    },
+    {
+      "title": "Heilige Mis Tweede zondag van de advent",
+      "time": "zo 6 dec, 10:00 uur",
+      "location": "O.L.V. Onbevlekt Ontvangen"
+    },
+    {
+      "title": "Heilige Mis Tweede zondag van de advent",
+      "time": "zo 6 dec, 10:00 uur",
+      "location": "St. Agatha"
+    },
+    {
+      "title": "Woord en Communieviering Tweede zondag van de advent",
+      "time": "zo 6 dec, 10:00 uur",
+      "location": "Moeder van de Verlosser"
+    },
+    {
+      "title": "Heilige Mis Tweede zondag van de advent",
+      "time": "zo 6 dec, 10:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    }
+  ],
+  "feeds": {
+    "rkhaarlem.ics": {
+      "count": 121,
+      "next_title": "H. Mis St. Josephkerk, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid",
+      "next_time": "za 5 dec, 12:00 uur"
+    },
+    "english-mass.ics": {
+      "count": 3,
+      "next_title": "Holy Mass (English) Second Sunday of Advent",
+      "next_time": "zo 6 dec, 19:00 uur"
+    },
+    "st-bavo-kathedraal.ics": {
+      "count": 81,
+      "next_title": "Heilige Mis Tweede zondag van de advent",
+      "next_time": "zo 6 dec, 10:00 uur"
+    },
+    "st-joseph.ics": {
+      "count": 24,
+      "next_title": "H. Mis St. Josephkerk, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid",
+      "next_time": "za 5 dec, 12:00 uur"
+    },
+    "moeder-van-de-verlosser.ics": {
+      "count": 4,
+      "next_title": "Woord en Communieviering Tweede zondag van de advent",
+      "next_time": "zo 6 dec, 10:00 uur"
+    },
+    "antonius-groenmarkt.ics": {
+      "count": 0,
+      "next_title": null,
+      "next_time": null
+    },
+    "drie-eenheid-bloemendaal.ics": {
+      "count": 0,
+      "next_title": null,
+      "next_time": null
+    },
+    "olv-overveen.ics": {
+      "count": 6,
+      "next_title": "Heilige Mis Tweede zondag van de advent",
+      "next_time": "zo 6 dec, 10:00 uur"
+    },
+    "antonius-aerdenhout.ics": {
+      "count": 0,
+      "next_title": null,
+      "next_time": null
+    },
+    "st-agatha-zandvoort.ics": {
+      "count": 6,
+      "next_title": "Heilige Mis Tweede zondag van de advent",
+      "next_time": "zo 6 dec, 10:00 uur"
+    },
+    "liturgische-kalender.ics": {
+      "count": 365,
+      "next_title": "Feria van de Advent (Paars)",
+      "next_time": "Vandaag (hele jaar)"
+    }
+  },
+  "daily_prayers": {}
+}
