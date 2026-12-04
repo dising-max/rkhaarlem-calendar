@@ -1,18 +1,27 @@
+import json
 import re
-from datetime import datetime, timedelta, time
+from datetime import datetime, timedelta, time, date
 from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
 from ics import Calendar, Event
 
 URL = "https://rkhaarlem.nl/vieringen/"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/1.0)"}
+CAL_API_BASE = "https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en"
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/2.1)"}
 
 DUTCH_MONTHS = {
     "januari": 1, "februari": 2, "maart": 3, "april": 4,
     "mei": 5, "juni": 6, "juli": 7, "augustus": 8,
     "september": 9, "oktober": 10, "november": 11, "december": 12
 }
+
+DUTCH_MONTHS_SHORT = [
+    "", "jan", "feb", "mrt", "apr", "mei", "jun",
+    "jul", "aug", "sep", "okt", "nov", "dec"
+]
+
+DUTCH_DAYS_SHORT = ["ma", "di", "wo", "do", "vr", "za", "zo"]
 
 WEEKDAYS = {
     "maandag": 0,
@@ -24,16 +33,84 @@ WEEKDAYS = {
     "zondag": 6,
 }
 
-# Koppel kerk-trefwoorden aan de juiste .ics bestandsnaam en volledige locatie
+COLOR_NAMES_NL = {
+    "violet": "Paars",
+    "purple": "Paars",
+    "white": "Wit",
+    "green": "Groen",
+    "red": "Rood",
+    "rose": "Roze",
+}
+
+SEASON_NAMES_NL = {
+    "advent": "Advent",
+    "christmas": "Kersttijd",
+    "lent": "Veertigdagentijd",
+    "easter": "Paastijd",
+    "ordinary": "Tijd door het jaar",
+}
+
+RANK_NAMES_NL = {
+    "solemnity": "Hoogfeest",
+    "feast": "Feest",
+    "memorial": "Verplichte gedachtenis",
+    "optional memorial": "Vrije gedachtenis",
+    "feria": "Feria",
+}
+
+# Nederlandse heiligen- en diocesane kalender (Bisdom Haarlem-Amsterdam)
+FIXED_FEASTS_NL = {
+    "07-09": ("HH. Martelaren van Gorcum", "Rood", "Feest"),
+    "10-01": ("H. Bavo, patroon van het Bisdom Haarlem-Amsterdam", "Wit", "Hoogfeest"),
+    "11-30": ("H. Andreas, apostel", "Rood", "Feest"),
+    "12-03": ("H. Franciscus Xaverius, priester", "Wit", "Verplichte gedachtenis"),
+    "12-06": ("H. Nicolaas, bisschop", "Paars", "Vrije gedachtenis"),
+    "12-07": ("H. Ambrosius, bisschop en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "12-08": ("Onbevlekte Ontvangenis van de H. Maagd Maria", "Wit", "Hoogfeest"),
+    "12-13": ("H. Lucia, maagd en martelares", "Rood", "Verplichte gedachtenis"),
+    "12-14": ("H. Johannes van het Kruis, priester en kerkleraar", "Wit", "Verplichte gedachtenis"),
+    "12-25": ("Geboorte van de Heer – Kerstmis", "Wit", "Hoogfeest"),
+    "12-26": ("H. Stefanus, eerste martelaar", "Rood", "Feest"),
+    "12-27": ("H. Johannes, apostel en evangelist", "Wit", "Feest"),
+    "12-28": ("HH. Onnozele Kinderen, martelaren", "Rood", "Feest"),
+    "01-01": ("H. Maria Moeder van God", "Wit", "Hoogfeest"),
+    "01-06": ("Openbaring des Heren – Driekoningen", "Wit", "Hoogfeest"),
+}
+
+# Officiële kerken, volledige navigatie-adressen en zoekwoorden
 CHURCH_FEEDS = {
-    "st-bavo-kathedraal.ics": ("St. Bavo Kathedraal Haarlem", ["st. bavo", "bavo"]),
-    "st-joseph.ics": ("St. Joseph Haarlem", ["st. joseph", "josephkerk"]),
-    "moeder-van-de-verlosser.ics": ("Moeder van de Verlosser Haarlem Schalkwijk", ["moeder van de verlosser"]),
-    "antonius-groenmarkt.ics": ("H. Antonius Groenmarkt Haarlem", ["groenmarkt"]),
-    "drie-eenheid-bloemendaal.ics": ("H. Drie-Eenheid Bloemendaal", ["bloemendaal"]),
-    "olv-overveen.ics": ("O.L.V. Onbevlekt Ontvangen Overveen", ["overveen"]),
-    "antonius-aerdenhout.ics": ("H. Antonius Aerdenhout", ["aerdenhout"]),
-    "st-agatha-zandvoort.ics": ("St. Agatha Zandvoort", ["zandvoort"]),
+    "st-bavo-kathedraal.ics": (
+        "Kathedrale Basiliek St. Bavo, Leidsevaart 146, 2014 HE Haarlem",
+        ["st. bavo", "bavo"]
+    ),
+    "st-joseph.ics": (
+        "St. Josephkerk, Jansstraat 43, 2011 RT Haarlem",
+        ["st. joseph", "josephkerk"]
+    ),
+    "moeder-van-de-verlosser.ics": (
+        "Moeder van de Verlosser, Professor Eijkmanlaan 48, 2035 XB Haarlem",
+        ["moeder van de verlosser"]
+    ),
+    "antonius-groenmarkt.ics": (
+        "H. Antonius, Groenmarkt 13, 2011 ED Haarlem",
+        ["groenmarkt"]
+    ),
+    "drie-eenheid-bloemendaal.ics": (
+        "H. Drie-Eenheid, Zomerzorgerlaan 32, 2061 CX Bloemendaal",
+        ["bloemendaal"]
+    ),
+    "olv-overveen.ics": (
+        "O.L.V. Onbevlekt Ontvangen, Korte Zijlweg 7, 2051 BD Overveen",
+        ["overveen"]
+    ),
+    "antonius-aerdenhout.ics": (
+        "H. Antonius, Sparrenlaan 9, 2111 AE Aerdenhout",
+        ["aerdenhout"]
+    ),
+    "st-agatha-zandvoort.ics": (
+        "St. Agatha, Grote Krocht 45, 2042 LV Zandvoort",
+        ["zandvoort"]
+    ),
 }
 
 def make_stable_uid(start_dt: datetime, location: str, title: str) -> str:
@@ -48,11 +125,98 @@ def match_church_feed(text: str):
             return filename, full_location
     return None, None
 
+def is_english_celebration(title: str, description: str = "") -> bool:
+    combined = f"{title} {description}".lower()
+    return any(kw in combined for kw in ["english", "engels", "international mass"])
+
+def format_dutch_dt(dt: datetime) -> str:
+    day_name = DUTCH_DAYS_SHORT[dt.weekday()]
+    month_name = DUTCH_MONTHS_SHORT[dt.month]
+    return f"{day_name} {dt.day} {month_name}, {dt.strftime('%H:%M')} uur"
+
 def save_calendar(events: list, filename: str):
     cal = Calendar(events=sorted(events, key=lambda e: e.begin))
     with open(filename, "w", encoding="utf-8") as f:
         f.writelines(cal.serialize_iter())
     print(f"Saved {len(events)} events to {filename}")
+
+def generate_liturgical_calendar(today: date, filename: str = "liturgische-kalender.ics"):
+    """Genereert een heel jaar (365 dagen) aan liturgische dagen als hele-dag-afspraken."""
+    liturgical_events = []
+
+    for offset in range(365):
+        target = today + timedelta(days=offset)
+        mmdd = f"{target.month:02d}-{target.day:02d}"
+
+        title = None
+        color_nl = "Groen"
+        season_nl = "Romeinse kalender"
+        rank_nl = ""
+        secondary_note = ""
+
+        # Check eerst eigen Nederlandse/diocesane feesten
+        if mmdd in FIXED_FEASTS_NL and not (target.weekday() == 6 and target.month in (3, 12)):
+            title, color_nl, rank_nl = FIXED_FEASTS_NL[mmdd]
+
+        # Haal de rest op uit de officiële Romeinse kalender API
+        try:
+            api_url = f"{CAL_API_BASE}/{target.year}/{target.month}/{target.day}"
+            r = requests.get(api_url, headers=HEADERS, timeout=8)
+            if r.ok:
+                data = r.json()
+                cels = data.get("celebrations") or []
+                if cels:
+                    main_cel = cels[0]
+                    if not title:
+                        title = main_cel.get("title", "Feria")
+                    raw_col = (main_cel.get("colour") or data.get("season") or "green").lower()
+                    color_nl = COLOR_NAMES_NL.get(raw_col, color_nl)
+                    raw_season = (data.get("season") or "").lower()
+                    season_nl = SEASON_NAMES_NL.get(raw_season, season_nl)
+                    if data.get("season_week"):
+                        season_nl += f" (week {data['season_week']})"
+                    raw_rank = (main_cel.get("rank") or "").lower()
+                    rank_nl = RANK_NAMES_NL.get(raw_rank, main_cel.get("rank", rank_nl))
+                    if len(cels) > 1:
+                        secondary_note = "Tevens gedachtenis: " + ", ".join(c.get("title", "") for c in cels[1:])
+        except Exception:
+            pass
+
+        if not title:
+            if (target.month == 11 and target.day >= 27) or (target.month == 12 and target.day <= 24):
+                title = "Zondag van de Advent" if target.weekday() == 6 else "Feria van de Advent"
+                color_nl = "Paars"
+                season_nl = "Advent"
+            elif (target.month == 12 and target.day >= 25) or (target.month == 1 and target.day <= 12):
+                title = "Kersttijd"
+                color_nl = "Wit"
+                season_nl = "Kersttijd"
+            else:
+                title = "Zondag door het jaar" if target.weekday() == 6 else "Feria door het jaar"
+                color_nl = "Groen"
+                season_nl = "Tijd door het jaar"
+
+        desc_lines = [
+            f"Liturgische dag: {title}",
+            f"Kerkelijke tijd: {season_nl}",
+            f"Liturgische kleur: {color_nl}",
+        ]
+        if rank_nl:
+            desc_lines.append(f"Rang: {rank_nl}")
+        if secondary_note:
+            desc_lines.append(secondary_note)
+        desc_lines.append("Bron: Romeinse kalender • Bisdom Haarlem-Amsterdam")
+
+        ev = Event()
+        ev.uid = f"liturgy-{target.strftime('%Y%m%d')}@rkhaarlem.nl"
+        ev.name = f"{title} ({color_nl})"
+        ev.begin = target.isoformat()
+        ev.make_all_day()
+        ev.description = "\n".join(desc_lines)
+        liturgical_events.append(ev)
+
+    save_calendar(liturgical_events, filename)
+    return liturgical_events
 
 def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, existing_slots: set):
     """Leest het vaste weekrooster onderaan /vieringen/ (Maandag t/m Zaterdag) en genereert 12 weken vooruit."""
@@ -70,22 +234,17 @@ def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, exis
             i += 1
             continue
 
-        # Stop zodra we bij de voettekst aankomen
         if low.startswith("20 minuten voorafgaand") or low.startswith("wilt u op de hoogte"):
             break
 
-        # Alleen Maandag (0) t/m Zaterdag (5) meenemen (Zondag staat al in het datumrooster)
         if current_day is not None and current_day <= 5:
-            # Herken tijdstip zoals "9:00 uur:" of "19.00 uur:"
             m = re.match(r"^(\d{1,2})[:.](\d{2})\s*uur\s*:?\s*(.*)$", line, re.IGNORECASE)
             if m:
                 hour, minute, rest = int(m.group(1)), int(m.group(2)), m.group(3).strip()
-                # Als de titel op de volgende regel staat (zoals bij "12:00 uur:\nAngelusgebed in Mariakapel St. Bavo")
                 if not rest and i + 1 < len(lines):
                     i += 1
                     rest = lines[i].strip()
 
-                # Check of de regel erna een extra toelichting is (bijv. "aansluitend Aanbidding tot 20.30 uur")
                 extra_note = ""
                 if i + 1 < len(lines):
                     next_low = lines[i + 1].lower()
@@ -104,11 +263,8 @@ def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, exis
         if not feed_file:
             continue
 
-        # Bereken de eerstvolgende datum voor deze weekdag
         days_ahead = (weekday - today.weekday()) % 7
         first_date = today + timedelta(days=days_ahead)
-
-        # Angelusgebed duurt ca. 15 min; een H. Mis ca. 45-60 min
         duration = timedelta(minutes=15) if "angelus" in title.lower() else timedelta(minutes=45)
 
         for week in range(12):
@@ -118,12 +274,11 @@ def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, exis
             if start_dt < now:
                 continue
 
-            # Voorkom dubbele afspraken als er op dezelfde datum & kerk al een speciale viering is
             if (target_date, feed_file) in existing_slots and "angelus" not in title.lower():
                 continue
 
             clean_title = f"{title} ({extra_note})" if extra_note else title
-            desc_lines = [clean_title, f"Locatie: {full_location}"]
+            desc_lines = [clean_title, f"Adres: {full_location}"]
             if "angelus" not in title.lower():
                 desc_lines.append("20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.")
             desc_lines.append(f"Bron: {URL}")
@@ -148,8 +303,9 @@ def scrape_celebrations():
     now = datetime.now(tz)
 
     all_events = []
+    english_events = []
     church_events = {filename: [] for filename in CHURCH_FEEDS}
-    existing_slots = set()  # Houdt (datum, kerkbestand) bij voor ontdubbeling
+    existing_slots = set()
 
     # 1. Parse alle specifieke datumkaartjes bovenaan /vieringen/
     for card in soup.select("div.theme-portfolio-title-heading"):
@@ -169,26 +325,30 @@ def scrape_celebrations():
         if not match:
             continue
 
-        day_str, month_str, hour_str, minute_str, location = match.groups()
+        day_str, month_str, hour_str, minute_str, raw_location = match.groups()
         day, month = int(day_str), DUTCH_MONTHS[month_str.lower()]
         hour, minute = int(hour_str), int(minute_str)
 
         year = now.year + 1 if (month < now.month and now.month >= 11) else now.year
         start_dt = datetime(year, month, day, hour, minute, tzinfo=tz)
 
-        display_title = title_text if title_text else f"Viering ({location.strip()})"
+        feed_file, full_location = match_church_feed(raw_location)
+        resolved_location = full_location if full_location else raw_location.strip()
+        display_title = title_text if title_text else f"Viering ({raw_location.strip()})"
 
         event = Event()
-        event.uid = make_stable_uid(start_dt, location, display_title)
+        event.uid = make_stable_uid(start_dt, resolved_location, display_title)
         event.name = display_title
         event.begin = start_dt
         event.end = start_dt + timedelta(hours=1, minutes=15)
-        event.location = location.strip()
-        event.description = f"{meta_text}\n{display_title}\nBron: {URL}".strip()
+        event.location = resolved_location
+        event.description = f"{meta_text}\n{display_title}\nAdres: {resolved_location}\nBron: {URL}".strip()
 
         all_events.append(event)
 
-        feed_file, _ = match_church_feed(location)
+        if is_english_celebration(display_title, meta_text):
+            english_events.append(event)
+
         if feed_file:
             church_events[feed_file].append(event)
             existing_slots.add((start_dt.date(), feed_file))
@@ -198,11 +358,64 @@ def scrape_celebrations():
     for feed_file, event in weekly_events:
         all_events.append(event)
         church_events[feed_file].append(event)
+        if is_english_celebration(event.name, event.description):
+            english_events.append(event)
 
-    # 3. Schrijf alle .ics bestanden weg
+    # 3. Schrijf alle parochie .ics bestanden weg
     save_calendar(all_events, "rkhaarlem.ics")
+    save_calendar(english_events, "english-mass.ics")
     for filename, events in church_events.items():
         save_calendar(events, filename)
+
+    # 4. Genereer de volledige liturgische kalender (365 dagen vooruit)
+    liturgical_events = generate_liturgical_calendar(now.date(), "liturgische-kalender.ics")
+
+    # 5. Schrijf events.json weg voor de live weergave en status-badge op index.html
+    upcoming_all = sorted(
+        [e for e in all_events if e.begin.datetime >= now],
+        key=lambda e: e.begin
+    )
+
+    feed_summaries = {}
+    all_feeds_map = {
+        "rkhaarlem.ics": all_events,
+        "english-mass.ics": english_events,
+        **church_events
+    }
+
+    for fname, ev_list in all_feeds_map.items():
+        future_evs = sorted([e for e in ev_list if e.begin.datetime >= now], key=lambda e: e.begin)
+        next_ev = future_evs[0] if future_evs else None
+        feed_summaries[fname] = {
+            "count": len(future_evs),
+            "next_title": next_ev.name if next_ev else None,
+            "next_time": format_dutch_dt(next_ev.begin.datetime) if next_ev else None,
+        }
+
+    if liturgical_events:
+        today_lit = liturgical_events[0]
+        feed_summaries["liturgische-kalender.ics"] = {
+            "count": len(liturgical_events),
+            "next_title": today_lit.name,
+            "next_time": "Vandaag (hele jaar)",
+        }
+
+    status_payload = {
+        "updated_at": now.strftime("%d-%m-%Y om %H:%M uur"),
+        "upcoming": [
+            {
+                "title": e.name,
+                "time": format_dutch_dt(e.begin.datetime),
+                "location": e.location.split(",")[0],
+            }
+            for e in upcoming_all[:6]
+        ],
+        "feeds": feed_summaries,
+    }
+
+    with open("events.json", "w", encoding="utf-8") as jf:
+        json.dump(status_payload, jf, ensure_ascii=False, indent=2)
+    print("Saved live summary to events.json")
 
 if __name__ == "__main__":
     scrape_celebrations()
