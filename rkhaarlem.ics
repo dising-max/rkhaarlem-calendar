@@ -1,0 +1,196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:zondag 27 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261227T101500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261227T090000Z
+SUMMARY:Heilige Mis H. Familie\, Jezus\, Maria\, Jozef
+UID:20261227-1000-stagathazandvoort@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 17:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Kerstverhaal voor kinderen\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T171500Z
+LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
+DTSTART:20261224T160000Z
+SUMMARY:Heilige Mis Kerstverhaal voor kinderen
+UID:20261224-1700-olvonbevlektontvangenoverveen@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 22:00 uur - St. Agatha Zandvoort\nHeilige Mis Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T221500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261224T210000Z
+SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
+UID:20261224-2200-stagathazandvoort@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 25 december\, 10:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261225T101500Z
+LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
+DTSTART:20261225T090000Z
+SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
+UID:20261225-1000-olvonbevlektontvangenoverveen@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 17:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Viering voor kinderen\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T171500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261224T160000Z
+SUMMARY:Heilige Mis Viering voor kinderen
+UID:20261224-1700-stbavokathedraalhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 25 december\, 10:00 uur - St. Joseph Haarlem\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261225T101500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261225T090000Z
+SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
+UID:20261225-1000-stjosephhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 20:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T201500Z
+LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
+DTSTART:20261224T190000Z
+SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
+UID:20261224-2000-olvonbevlektontvangenoverveen@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 19:30 uur - Moeder van de Verlosser Haarlem Schalkwijk\nHeilige Mis Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T194500Z
+LOCATION:Moeder van de Verlosser Haarlem Schalkwijk
+DTSTART:20261224T183000Z
+SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
+UID:20261224-1930-moedervandeverlosserhaarlemschalkwijk@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zaterdag 26 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Tweede Kerstdag\, H. Stefanus\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261226T101500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261226T090000Z
+SUMMARY:Heilige Mis Tweede Kerstdag\, H. Stefanus
+UID:20261226-1000-stbavokathedraalhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 25 december\, 10:00 uur - Moeder van de Verlosser Haarlem Schalkwijk\nWoord en Communieviering Dagviering van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261225T101500Z
+LOCATION:Moeder van de Verlosser Haarlem Schalkwijk
+DTSTART:20261225T090000Z
+SUMMARY:Woord en Communieviering Dagviering van het Hoogfeest van Kerstmis
+UID:20261225-1000-moedervandeverlosserhaarlemschalkwijk@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 19:00 uur - St. Joseph Haarlem\nHeilige Mis Gezinsviering met kerstspel\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T191500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261224T180000Z
+SUMMARY:Heilige Mis Gezinsviering met kerstspel
+UID:20261224-1900-stjosephhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 25 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261225T101500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261225T090000Z
+SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
+UID:20261225-1000-stbavokathedraalhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 25 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261225T101500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261225T090000Z
+SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
+UID:20261225-1000-stagathazandvoort@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 20:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Eerste Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T201500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261224T190000Z
+SUMMARY:Heilige Mis Eerste Nachtmis van het Hoogfeest van Kerstmis
+UID:20261224-2000-stbavokathedraalhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 31 december\, 17:00 uur - St. Agatha Zandvoort\nHeilige Mis Vooravond Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261231T171500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261231T160000Z
+SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
+UID:20261231-1700-stagathazandvoort@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 27 december\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261227T111500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261227T100000Z
+SUMMARY:Heilige Mis H. Familie\, Jezus\, Maria\, Jozef
+UID:20261227-1100-stjosephhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 1 januari\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270101T101500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20270101T090000Z
+SUMMARY:Heilige Mis Hoogfeest Moeder Gods
+UID:20270101-1000-stbavokathedraalhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 27 december\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261227T094500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261227T083000Z
+SUMMARY:Heilige Mis H. Familie\, Jezus\, Maria\, Jozef
+UID:20261227-0930-stjosephhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zaterdag 26 december\, 10:00 uur - St. Joseph Haarlem\nHeilige Mis Tweede Kerstdag\, H. Stefanus\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261226T101500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261226T090000Z
+SUMMARY:Heilige Mis Tweede Kerstdag\, H. Stefanus
+UID:20261226-1000-stjosephhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 1 januari\, 11:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270101T111500Z
+LOCATION:O.L.V. Onbevlekt Ontvangen Overveen
+DTSTART:20270101T100000Z
+SUMMARY:Heilige Mis Hoogfeest Moeder Gods
+UID:20270101-1100-olvonbevlektontvangenoverveen@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 1 januari\, 13:00 uur - St. Joseph Haarlem\nHeilige Mis Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270101T131500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20270101T120000Z
+SUMMARY:Heilige Mis Hoogfeest Moeder Gods
+UID:20270101-1300-stjosephhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 31 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Vooravond Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261231T191500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261231T180000Z
+SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
+UID:20261231-1900-stbavokathedraalhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 22:30 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Tweede Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T224500Z
+LOCATION:St. Bavo Kathedraal Haarlem
+DTSTART:20261224T213000Z
+SUMMARY:Heilige Mis Tweede Nachtmis van het Hoogfeest van Kerstmis
+UID:20261224-2230-stbavokathedraalhaarlem@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 22:00 uur - St. Joseph Haarlem\nHeilige Mis Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T221500Z
+LOCATION:St. Joseph Haarlem
+DTSTART:20261224T210000Z
+SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
+UID:20261224-2200-stjosephhaarlem@rkhaarlem.nl
+END:VEVENT
+END:VCALENDAR
