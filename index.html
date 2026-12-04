@@ -20,6 +20,8 @@
       --text-main: #222222;
       --text-muted: #5f6368;
       --border: #e2e2e2;
+      --green-soft: #ecfdf5;
+      --green-text: #065f46;
     }
 
     * {
@@ -56,7 +58,7 @@
     }
 
     .header-inner {
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
     }
 
@@ -87,8 +89,8 @@
     }
 
     .subtitle {
-      max-width: 640px;
-      margin: 0 auto;
+      max-width: 650px;
+      margin: 0 auto 12px;
       color: var(--text-muted);
       font-size: 0.96rem;
     }
@@ -100,14 +102,159 @@
       border-bottom: 1px solid rgba(200, 16, 46, 0.35);
     }
 
-    .subtitle a:hover {
-      border-bottom-color: var(--diocese-red);
+    .sync-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--green-soft);
+      color: var(--green-text);
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid #a7f3d0;
+    }
+
+    .sync-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+      display: inline-block;
     }
 
     main {
-      max-width: 820px;
+      max-width: 860px;
       margin: 24px auto 48px;
       padding: 0 18px;
+    }
+
+    /* Liturgical Day Card (Optie A) */
+    .liturgy-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid #6b21a8;
+      border-radius: 8px;
+      padding: 15px 20px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .liturgy-main {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .liturgy-kicker {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+    }
+
+    .liturgy-feast {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .liturgy-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .liturgy-color-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background: var(--bg-page);
+      color: var(--text-main);
+      white-space: nowrap;
+    }
+
+    .liturgy-swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      border: 1px solid rgba(0, 0, 0, 0.2);
+    }
+
+    .upcoming-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+
+    .upcoming-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .upcoming-title {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0;
+    }
+
+    .upcoming-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .upcoming-item {
+      background: var(--bg-page);
+      border-radius: 6px;
+      padding: 10px 12px;
+      font-size: 0.86rem;
+      border-left: 3px solid var(--diocese-red);
+    }
+
+    .upcoming-item strong {
+      display: block;
+      color: var(--diocese-red);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .upcoming-item span {
+      display: block;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .upcoming-item small {
+      color: var(--text-muted);
+      font-size: 0.8rem;
     }
 
     .guide-box {
@@ -130,12 +277,12 @@
     .guide-box ul {
       margin: 0;
       padding-left: 18px;
-      font-size: 0.92rem;
+      font-size: 0.91rem;
       color: var(--text-main);
     }
 
     .guide-box li {
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .guide-box li:last-child {
@@ -189,132 +336,256 @@
       line-height: 1.3;
     }
 
-    .church-place {
-      font-size: 0.86rem;
+    .church-address {
+      font-size: 0.85rem;
       color: var(--text-muted);
       margin-top: 2px;
     }
 
-    .actions {
-      display: flex;
-      gap: 10px;
-      flex-shrink: 0;
+    .next-pill {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.8rem;
+      color: var(--diocese-red);
+      background: var(--diocese-red-soft);
+      padding: 3px 9px;
+      border-radius: 4px;
+      width: fit-content;
+      font-weight: 500;
     }
 
-    a.btn, button {
+    .next-pill.empty {
+      color: var(--text-muted);
+      background: var(--bg-page);
+      font-weight: 400;
+    }
+
+    .actions {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+
+    a.btn, button.btn-action {
       font-family: 'Roboto', Arial, sans-serif;
       background: var(--diocese-red);
       color: #ffffff;
       border: 1px solid var(--diocese-red);
-      min-height: 44px; /* Apple HIG minimum touch target */
-      padding: 10px 16px;
+      min-height: 44px;
+      padding: 9px 14px;
       border-radius: 6px;
       text-decoration: none;
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       font-weight: 500;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
+      gap: 5px;
       white-space: nowrap;
       touch-action: manipulation;
       transition: background 0.15s ease, transform 0.08s ease;
     }
 
-    a.btn:active, button:active {
+    a.btn:active, button.btn-action:active {
       transform: scale(0.98);
     }
 
-    a.btn:hover {
+    a.btn:hover, button.btn-action:hover {
       background: var(--diocese-red-dark);
       border-color: var(--diocese-red-dark);
     }
 
-    button.secondary {
+    a.btn.outline, button.btn-action.secondary {
       background: #ffffff;
       color: var(--diocese-red);
       border: 1px solid var(--diocese-red);
     }
 
-    button.secondary:hover {
+    a.btn.outline:hover, button.btn-action.secondary:hover {
       background: var(--diocese-red-soft);
     }
 
-    button.secondary.copied {
-      background: #ecfdf5;
-      color: #065f46;
+    button.btn-action.secondary.copied {
+      background: var(--green-soft);
+      color: var(--green-text);
       border-color: #10b981;
     }
 
     footer {
       text-align: center;
-      padding: 22px 18px 36px;
+      padding: 22px 18px 40px;
       font-size: 0.85rem;
       color: var(--text-muted);
       border-top: 1px solid var(--border);
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
     }
 
-    footer a {
+    footer a, .report-link {
       color: var(--diocese-red);
       text-decoration: none;
       font-weight: 500;
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: inherit;
+      font-size: inherit;
+      cursor: pointer;
+      border-bottom: 1px solid rgba(200, 16, 46, 0.35);
     }
 
-    /* iPad Portrait & Small Tablet (601px - 840px) */
+    .report-link:hover {
+      border-bottom-color: var(--diocese-red);
+    }
+
+    .footer-report-bar {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.84rem;
+    }
+
+    /* Feedback Dialog / Modal */
+    dialog.feedback-modal {
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--diocese-red);
+      border-radius: 10px;
+      padding: 0;
+      max-width: 480px;
+      width: calc(100% - 28px);
+      background: var(--card-bg);
+      color: var(--text-main);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    dialog.feedback-modal::backdrop {
+      background: rgba(34, 34, 34, 0.55);
+      backdrop-filter: blur(2px);
+    }
+
+    .modal-header {
+      padding: 18px 20px 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-header h2 {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 1.15rem;
+      margin: 0;
+      color: var(--text-main);
+    }
+
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      line-height: 1;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 4px 8px;
+      min-height: 36px;
+      min-width: 36px;
+    }
+
+    .modal-close:hover {
+      color: var(--diocese-red);
+    }
+
+    .modal-body {
+      padding: 16px 20px 20px;
+    }
+
+    .modal-body p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin: 0 0 14px;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 500;
+      margin-bottom: 4px;
+      color: var(--text-main);
+    }
+
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      font-family: 'Roboto', Arial, sans-serif;
+      font-size: 0.92rem;
+      padding: 10px 12px;
+      border: 1px solid #cccccc;
+      border-radius: 6px;
+      background: #ffffff;
+      color: var(--text-main);
+    }
+
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--diocese-red);
+      box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.12);
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    .modal-actions button {
+      flex: 1;
+    }
+
+    .modal-status {
+      margin-top: 10px;
+      font-size: 0.83rem;
+      color: var(--green-text);
+      display: none;
+    }
+
     @media (max-width: 840px) {
-      main {
-        padding: 0 20px;
-      }
       .card {
-        padding: 16px;
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .actions {
+        width: 100%;
+      }
+      .actions > * {
+        flex: 1;
       }
     }
 
-    /* iPhone & Mobile Phones (<= 640px) */
-    @media (max-width: 640px) {
+    @media (max-width: 600px) {
       header {
         padding: 22px 16px 20px;
       }
       .diocese-crest {
         width: 64px;
       }
-      .diocese-label {
-        font-size: 0.7rem;
-        line-height: 1.4;
-      }
       main {
         margin: 18px auto 36px;
         padding: 0 14px;
       }
-      .guide-box {
-        padding: 14px 16px;
-      }
-      .card {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 12px;
-        padding: 15px;
-      }
       .actions {
-        width: 100%;
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 8px;
       }
-      a.btn, button {
-        width: 100%;
-        padding: 11px 10px;
-        font-size: 0.84rem;
-      }
-    }
-
-    /* Very compact phones (<= 375px, e.g. iPhone SE) */
-    @media (max-width: 375px) {
-      .actions {
-        grid-template-columns: 1fr;
+      .actions a.primary-sub {
+        grid-column: 1 / -1;
       }
     }
   </style>
@@ -328,57 +599,261 @@
       <div class="diocese-label">Bisdom Haarlem-Amsterdam &bull; Parochieverband Haarlem &amp; BOAZ</div>
       <h1>Vieringen Agenda</h1>
       <p class="subtitle">
-        Kies uw parochiekerk om alle H. Missen, hoogfeesten en het Angelusgebed automatisch in uw digitale agenda te zetten. Elke ochtend bijgewerkt vanaf <a href="https://rkhaarlem.nl/vieringen/" target="_blank" rel="noopener">rkhaarlem.nl</a>.
+        Abonneer u met één tik op uw parochiekerk zodat alle H. Missen, hoogfeesten en het Angelusgebed automatisch in uw agenda verschijnen — inclusief straatadres voor directe navigatie. Bron: <a href="https://rkhaarlem.nl/vieringen/" target="_blank" rel="noopener">rkhaarlem.nl</a>.
       </p>
+      <div class="sync-badge" id="sync-badge">
+        <span class="sync-dot"></span>
+        <span id="sync-text">Dagelijks automatisch gesynchroniseerd met rkhaarlem.nl</span>
+      </div>
     </div>
   </header>
 
   <main>
+    <!-- Liturgische Dagkaart (Romeinse Kalender / Novus Ordo) -->
+    <section class="liturgy-card" id="liturgy-card" aria-label="Liturgische dag van vandaag">
+      <div class="liturgy-main">
+        <span class="liturgy-kicker" id="liturgy-date">Liturgische kalender &bull; Vandaag</span>
+        <span class="liturgy-feast" id="liturgy-title">Kerkelijk jaar wordt geladen…</span>
+        <div class="liturgy-meta">
+          <span id="liturgy-season">Romeinse kalender</span>
+        </div>
+      </div>
+      <div class="liturgy-color-pill" id="liturgy-color-pill">
+        <span class="liturgy-swatch" id="liturgy-swatch" style="background:#6b21a8;"></span>
+        <span id="liturgy-color-name">Paars</span>
+      </div>
+    </section>
+
+    <section class="upcoming-box" id="upcoming-box" style="display:none;">
+      <div class="upcoming-header">
+        <h2 class="upcoming-title">Eerstvolgende vieringen</h2>
+      </div>
+      <ul class="upcoming-list" id="upcoming-list"></ul>
+    </section>
+
     <div class="guide-box">
-      <div class="guide-title">Hoe abonneren (zodat wijzigingen automatisch meelopen)</div>
+      <div class="guide-title">Hoe werkt het abonneren?</div>
       <ul>
-        <li><strong>iPhone / iPad:</strong> Tik op <em>Kopieer link</em> en ga naar <em>Instellingen &rarr; Apps &rarr; Agenda &rarr; Agenda-accounts &rarr; Voeg account toe &rarr; Andere &rarr; Voeg agenda-abonnement toe</em>.</li>
-        <li><strong>Mac (Apple Agenda):</strong> Klik op <em>Kopieer link</em>, open Apple Agenda en kies in de menubalk bovenaan <em>Archief &rarr; Nieuw agenda-abonnement&hellip;</em> (<code>&#8997;&#8984;S</code>).</li>
-        <li><strong>Google Agenda:</strong> Klik op <em>Kopieer link</em> en plak deze op uw computer via <em>Andere agenda's (+) &rarr; Via URL</em>.</li>
+        <li><strong>iPhone, iPad &amp; Mac (Apple Agenda):</strong> Tik op <em>Abonneer (Apple)</em> en bevestig in het pop-upvenster. Wijzigingen lopen voortaan automatisch mee.</li>
+        <li><strong>Google Agenda &amp; Outlook:</strong> Tik op <em>Kopieer link</em> en voeg de URL toe via <em>Andere agenda's (+) &rarr; Via URL</em> (Google Agenda) of <em>Agenda toevoegen &rarr; Abonneren vanaf internet</em> (Outlook).</li>
       </ul>
     </div>
 
-    <div class="section-label">Kies uw kerk of het totaaloverzicht</div>
+    <div class="section-label">Kies uw kerk, het totaaloverzicht of Engelstalige vieringen</div>
     <div id="list"></div>
   </main>
 
   <footer>
-    Katholieke Gemeenschappen van Haarlem en BOAZ &bull; <a href="https://rkhaarlem.nl/vieringen/" target="_blank" rel="noopener">rkhaarlem.nl</a>
+    <div>
+      Katholieke Gemeenschappen van Haarlem en BOAZ &bull; <a href="https://rkhaarlem.nl/vieringen/" target="_blank" rel="noopener">rkhaarlem.nl</a>
+    </div>
+    <div id="footer-sync" style="margin-top:4px; font-size:0.8rem;"></div>
+    <div class="footer-report-bar">
+      Werkt een agendalijn niet of klopt een vieringstijd niet?
+      <button type="button" class="report-link" onclick="openFeedbackModal()">Meld een probleem of suggestie</button>
+    </div>
   </footer>
 
+  <!-- Dialoogbox voor problemen of suggesties -->
+  <dialog id="feedback-modal" class="feedback-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <h2 id="modal-title">Probleem of opmerking melden</h2>
+      <button type="button" class="modal-close" onclick="closeFeedbackModal()" aria-label="Sluiten">&times;</button>
+    </div>
+    <div class="modal-body">
+      <p>Ziet u een onjuiste tijd, een ontbrekende viering of werkt het abonneren niet op uw toestel? Laat het hieronder weten.</p>
+
+      <div class="form-group">
+        <label for="fb-category">Waar gaat het over?</label>
+        <select id="fb-category">
+          <option value="Verkeerde of ontbrekende vieringstijd">Verkeerde of ontbrekende vieringstijd</option>
+          <option value="Abonneren werkt niet op iPhone / iPad / Mac">Abonneren werkt niet op iPhone / iPad / Mac</option>
+          <option value="Abonneren werkt niet in Google Agenda / Outlook">Abonneren werkt niet in Google Agenda / Outlook</option>
+          <option value="Onjuist kerkadres of kerknaam">Onjuist kerkadres of kerknaam</option>
+          <option value="Suggestie of compliment">Suggestie of compliment</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="fb-church">Betreffende kerk (optioneel)</label>
+        <select id="fb-church">
+          <option value="Algemeen / Alle kerken">Algemeen / Alle kerken</option>
+          <option value="Kathedrale Basiliek St. Bavo">Kathedrale Basiliek St. Bavo</option>
+          <option value="St. Josephkerk">St. Josephkerk</option>
+          <option value="Moeder van de Verlosser">Moeder van de Verlosser (Schalkwijk)</option>
+          <option value="H. Antonius (Groenmarkt)">H. Antonius (Groenmarkt)</option>
+          <option value="H. Drie-Eenheid (Bloemendaal)">H. Drie-Eenheid (Bloemendaal)</option>
+          <option value="O.L.V. Onbevlekt Ontvangen (Overveen)">O.L.V. Onbevlekt Ontvangen (Overveen)</option>
+          <option value="H. Antonius (Aerdenhout)">H. Antonius (Aerdenhout)</option>
+          <option value="St. Agatha (Zandvoort)">St. Agatha (Zandvoort)</option>
+          <option value="English Mass">English Mass / Engelstalige vieringen</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="fb-message">Toelichting</label>
+        <textarea id="fb-message" rows="3" placeholder="Beschrijf kort wat er niet goed ging of welke viering ontbreekt..."></textarea>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-action" onclick="sendFeedbackEmail()">Verstuur per e-mail</button>
+        <button type="button" class="btn-action secondary" id="copy-fb-btn" onclick="copyFeedbackText()">Kopieer melding</button>
+      </div>
+      <div class="modal-status" id="modal-status"></div>
+    </div>
+  </dialog>
+
   <script>
-    const base = "https://dising-max.github.io/rkhaarlem-calendar/";
+    // Vul hier het e-mailadres in waar meldingen naartoe moeten gaan:
+    const SUPPORT_EMAIL = "jouw-email@voorbeeld.nl";
+
+    const hostPath = "dising-max.github.io/rkhaarlem-calendar/";
+    const httpsBase = "https://" + hostPath;
+    const webcalBase = "webcal://" + hostPath;
+    let lastSyncTimestamp = "onbekend";
+
+    /* --- Optie A: Liturgische Dagkaart (Romeinse Kalender / Novus Ordo) --- */
+    const COLOR_MAP = {
+      violet: { label: "Liturgische kleur: Paars", hex: "#6b21a8" },
+      purple: { label: "Liturgische kleur: Paars", hex: "#6b21a8" },
+      white:  { label: "Liturgische kleur: Wit",   hex: "#f8fafc" },
+      green:  { label: "Liturgische kleur: Groen", hex: "#15803d" },
+      red:    { label: "Liturgische kleur: Rood",  hex: "#c8102e" },
+      rose:   { label: "Liturgische kleur: Roze",  hex: "#db2777" }
+    };
+
+    const SEASON_MAP = {
+      advent: "Advent",
+      christmas: "Kersttijd",
+      lent: "Veertigdagentijd",
+      easter: "Paastijd",
+      ordinary: "Tijd door het jaar"
+    };
+
+    function applyLiturgicalUI(dateLabel, title, seasonLabel, colorKey) {
+      const colorInfo = COLOR_MAP[colorKey] || COLOR_MAP.green;
+      document.getElementById("liturgy-date").textContent = dateLabel;
+      document.getElementById("liturgy-title").textContent = title;
+      document.getElementById("liturgy-season").textContent = seasonLabel;
+      document.getElementById("liturgy-color-name").textContent = colorInfo.label;
+      document.getElementById("liturgy-swatch").style.background = colorInfo.hex;
+      document.getElementById("liturgy-card").style.borderLeftColor =
+        colorKey === "white" ? "#b8924a" : colorInfo.hex;
+    }
+
+    function computeFallbackLiturgy(now) {
+      const m = now.getMonth() + 1;
+      const d = now.getDate();
+      // Advent (eind nov - 24 dec) of Kersttijd (25 dec - begin jan)
+      if ((m === 11 && d >= 27) || (m === 12 && d <= 24)) {
+        return { title: "Feria van de Advent", season: "Advent • Kerkelijk jaar", color: "violet" };
+      }
+      if ((m === 12 && d >= 25) || (m === 1 && d <= 12)) {
+        return { title: "Kersttijd", season: "Kersttijd • Kerkelijk jaar", color: "white" };
+      }
+      if (m === 3 || (m === 4 && d <= 10)) {
+        return { title: "Veertigdagentijd", season: "Veertigdagentijd • Kerkelijk jaar", color: "violet" };
+      }
+      if ((m === 4 && d > 10) || m === 5) {
+        return { title: "Paastijd", season: "Paastijd • Kerkelijk jaar", color: "white" };
+      }
+      return { title: "Tijd door het jaar", season: "Romeinse kalender", color: "green" };
+    }
+
+    function loadLiturgicalDay() {
+      const now = new Date();
+      const dateStr = now.toLocaleDateString("nl-NL", {
+        weekday: "long",
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+      });
+      const formattedDate = dateStr.charAt(0).toUpperCase() + dateStr.slice(1);
+      const fallback = computeFallbackLiturgy(now);
+
+      // Toon direct de fallback zodat de kaart nooit leeg is
+      applyLiturgicalUI(formattedDate, fallback.title, fallback.season, fallback.color);
+
+      // Haal live de actuele viering en kleur van vandaag op uit de Romeinse kalender API
+      fetch("https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en/today")
+        .then(r => r.ok ? r.json() : null)
+        .then(data => {
+          if (!data || !data.celebrations || data.celebrations.length === 0) return;
+          const mainCel = data.celebrations[0];
+          const colorKey = (mainCel.colour || data.season || "green").toLowerCase();
+          const seasonNl = SEASON_MAP[(data.season || "").toLowerCase()] || "Romeinse kalender";
+          const rank = mainCel.rank ? ` (${mainCel.rank})` : "";
+          applyLiturgicalUI(
+            formattedDate,
+            mainCel.title,
+            `${seasonNl}${rank} • Officiële Romeinse kalender`,
+            colorKey
+          );
+        })
+        .catch(() => {});
+    }
+
+    loadLiturgicalDay();
+
     const feeds = [
-      { name: "Alle kerken (compleet overzicht)", place: "Alle vieringen in Haarlem, Bloemendaal, Overveen, Aerdenhout & Zandvoort", file: "rkhaarlem.ics", featured: true },
-      { name: "Kathedrale Basiliek St. Bavo", place: "Haarlem &bull; Inclusief doordeweekse missen &amp; Angelusgebed", file: "st-bavo-kathedraal.ics" },
-      { name: "St. Josephkerk", place: "Haarlem Centrum", file: "st-joseph.ics" },
-      { name: "Moeder van de Verlosser", place: "Haarlem Schalkwijk", file: "moeder-van-de-verlosser.ics" },
-      { name: "H. Antonius", place: "Groenmarkt, Haarlem", file: "antonius-groenmarkt.ics" },
-      { name: "H. Drie-Eenheid", place: "Bloemendaal", file: "drie-eenheid-bloemendaal.ics" },
-      { name: "O.L.V. Onbevlekt Ontvangen", place: "Overveen", file: "olv-overveen.ics" },
-      { name: "H. Antonius", place: "Aerdenhout", file: "antonius-aerdenhout.ics" },
-      { name: "St. Agatha", place: "Zandvoort", file: "st-agatha-zandvoort.ics" }
+      {
+        name: "Alle kerken (compleet overzicht)",
+        address: "Haarlem, Bloemendaal, Overveen, Aerdenhout & Zandvoort",
+        file: "rkhaarlem.ics",
+        featured: true
+      },
+      {
+        name: "Kathedrale Basiliek St. Bavo",
+        address: "Leidsevaart 146, Haarlem • Incl. doordeweekse missen & Angelusgebed",
+        file: "st-bavo-kathedraal.ics"
+      },
+      {
+        name: "St. Josephkerk",
+        address: "Jansstraat 43, Haarlem Centrum",
+        file: "st-joseph.ics"
+      },
+      {
+        name: "Moeder van de Verlosser",
+        address: "Professor Eijkmanlaan 48, Haarlem Schalkwijk",
+        file: "moeder-van-de-verlosser.ics"
+      },
+      {
+        name: "H. Antonius (Groenmarkt)",
+        address: "Groenmarkt 13, Haarlem",
+        file: "antonius-groenmarkt.ics"
+      },
+      {
+        name: "H. Drie-Eenheid",
+        address: "Zomerzorgerlaan 32, Bloemendaal",
+        file: "drie-eenheid-bloemendaal.ics"
+      },
+      {
+        name: "O.L.V. Onbevlekt Ontvangen",
+        address: "Korte Zijlweg 7, Overveen",
+        file: "olv-overveen.ics"
+      },
+      {
+        name: "H. Antonius (Aerdenhout)",
+        address: "Sparrenlaan 9, Aerdenhout",
+        file: "antonius-aerdenhout.ics"
+      },
+      {
+        name: "St. Agatha",
+        address: "Grote Krocht 45, Zandvoort",
+        file: "st-agatha-zandvoort.ics"
+      },
+      {
+        name: "English Mass / Engelstalige vieringen",
+        address: "Alle Engelstalige vieringen binnen het parochieverband",
+        file: "english-mass.ics"
+      }
     ];
 
-    function copyLink(url, btn) {
-      const done = () => {
-        btn.textContent = "Gekopieerd!";
-        btn.classList.add("copied");
-        setTimeout(() => {
-          btn.textContent = "Kopieer link";
-          btn.classList.remove("copied");
-        }, 2500);
-      };
-
+    function copyTextToClipboard(text, onSuccess) {
       if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(url).then(done).catch(() => fallbackCopy(url, done));
+        navigator.clipboard.writeText(text).then(onSuccess).catch(() => fallbackCopy(text, onSuccess));
       } else {
-        fallbackCopy(url, done);
+        fallbackCopy(text, onSuccess);
       }
     }
 
@@ -394,28 +869,158 @@
         document.execCommand("copy");
         callback();
       } catch (e) {
-        prompt("Kopieer deze agenda-link:", text);
+        prompt("Kopieer deze tekst:", text);
       }
       document.body.removeChild(ta);
     }
 
-    const list = document.getElementById("list");
-    feeds.forEach(f => {
-      const httpsUrl = base + f.file;
-      const div = document.createElement("div");
-      div.className = "card" + (f.featured ? " featured" : "");
-      div.innerHTML = `
-        <div class="church-info">
-          <span class="church-name">${f.name}</span>
-          <span class="church-place">${f.place}</span>
-        </div>
-        <div class="actions">
-          <a class="btn" href="${httpsUrl}" download="${f.file}">Download .ics</a>
-          <button type="button" class="secondary" onclick="copyLink('${httpsUrl}', this)">Kopieer link</button>
-        </div>
-      `;
-      list.appendChild(div);
+    function copyLink(url, btn) {
+      copyTextToClipboard(url, () => {
+        btn.textContent = "Gekopieerd!";
+        btn.classList.add("copied");
+        setTimeout(() => {
+          btn.textContent = "Kopieer link";
+          btn.classList.remove("copied");
+        }, 2500);
+      });
+    }
+
+    /* Dialoogbox functies */
+    const modal = document.getElementById("feedback-modal");
+
+    function openFeedbackModal() {
+      document.getElementById("modal-status").style.display = "none";
+      if (typeof modal.showModal === "function") {
+        modal.showModal();
+      } else {
+        modal.setAttribute("open", "");
+      }
+    }
+
+    function closeFeedbackModal() {
+      if (typeof modal.close === "function") {
+        modal.close();
+      } else {
+        modal.removeAttribute("open");
+      }
+    }
+
+    modal.addEventListener("click", (e) => {
+      const rect = modal.getBoundingClientRect();
+      const clickedOutside =
+        e.clientX < rect.left || e.clientX > rect.right ||
+        e.clientY < rect.top || e.clientY > rect.bottom;
+      if (clickedOutside) closeFeedbackModal();
     });
+
+    function buildFeedbackPayload() {
+      const category = document.getElementById("fb-category").value;
+      const church = document.getElementById("fb-church").value;
+      const message = document.getElementById("fb-message").value.trim() || "(Geen extra toelichting ingevuld)";
+      const deviceInfo = navigator.userAgent;
+
+      const subject = `Melding Vieringen Agenda: ${category}`;
+      const body = [
+        `Onderwerp: ${category}`,
+        `Kerk: ${church}`,
+        ``,
+        `Toelichting:`,
+        message,
+        ``,
+        `--- Technische gegevens ---`,
+        `Laatste agenda-sync: ${lastSyncTimestamp}`,
+        `Pagina: ${window.location.href}`,
+        `Toestel/Browser: ${deviceInfo}`
+      ].join("\n");
+
+      return { subject, body };
+    }
+
+    function sendFeedbackEmail() {
+      const { subject, body } = buildFeedbackPayload();
+      const mailtoUrl = `mailto:${encodeURIComponent(SUPPORT_EMAIL)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoUrl;
+
+      const status = document.getElementById("modal-status");
+      status.textContent = "Uw e-mailprogramma wordt geopend met de ingevulde melding.";
+      status.style.display = "block";
+    }
+
+    function copyFeedbackText() {
+      const { subject, body } = buildFeedbackPayload();
+      const fullText = `${subject}\n\n${body}`;
+      copyTextToClipboard(fullText, () => {
+        const status = document.getElementById("modal-status");
+        status.textContent = `Melding gekopieerd! U kunt deze nu plakken in een e-mail naar ${SUPPORT_EMAIL}.`;
+        status.style.display = "block";
+      });
+    }
+
+    function renderCards(liveData) {
+      const list = document.getElementById("list");
+      list.innerHTML = "";
+
+      feeds.forEach(f => {
+        const httpsUrl = httpsBase + f.file;
+        const webcalUrl = webcalBase + f.file;
+        const summary = liveData && liveData.feeds ? liveData.feeds[f.file] : null;
+
+        let pillHtml = "";
+        if (summary) {
+          if (summary.next_time && summary.next_title) {
+            pillHtml = `<span class="next-pill">Eerstvolgende: ${summary.next_time} — ${summary.next_title}</span>`;
+          } else {
+            pillHtml = `<span class="next-pill empty">Momenteel geen reguliere vieringen op het rooster</span>`;
+          }
+        }
+
+        const div = document.createElement("div");
+        div.className = "card" + (f.featured ? " featured" : "");
+        div.innerHTML = `
+          <div class="church-info">
+            <span class="church-name">${f.name}</span>
+            <span class="church-address">${f.address}</span>
+            ${pillHtml}
+          </div>
+          <div class="actions">
+            <a class="btn primary-sub" href="${webcalUrl}">Abonneer (Apple)</a>
+            <button type="button" class="btn-action secondary" onclick="copyLink('${httpsUrl}', this)">Kopieer link</button>
+            <a class="btn outline" href="${httpsUrl}" download="${f.file}">Download .ics</a>
+          </div>
+        `;
+        list.appendChild(div);
+      });
+    }
+
+    renderCards(null);
+
+    fetch("events.json?t=" + Date.now())
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if (!data) return;
+
+        if (data.updated_at) {
+          lastSyncTimestamp = data.updated_at;
+          document.getElementById("sync-text").textContent = "Laatst bijgewerkt: " + data.updated_at;
+          document.getElementById("footer-sync").textContent = "Laatste synchronisatie met rkhaarlem.nl: " + data.updated_at;
+        }
+
+        if (data.upcoming && data.upcoming.length > 0) {
+          const box = document.getElementById("upcoming-box");
+          const ul = document.getElementById("upcoming-list");
+          ul.innerHTML = data.upcoming.map(ev => `
+            <li class="upcoming-item">
+              <strong>${ev.time}</strong>
+              <span>${ev.title}</span>
+              <small>${ev.location}</small>
+            </li>
+          `).join("");
+          box.style.display = "block";
+        }
+
+        renderCards(data);
+      })
+      .catch(() => {});
   </script>
 </body>
 </html>
