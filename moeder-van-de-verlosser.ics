@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 19:30 uur - Moeder van de Verlosser Haarlem Schalkwijk\nHeilige Mis Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T194500Z
+LOCATION:Moeder van de Verlosser Haarlem Schalkwijk
+DTSTART:20261224T183000Z
+SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
+UID:20261224-1930-moedervandeverlosserhaarl-heiligemisnachtmisva@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 6 december\, 10:00 uur - Moeder van de Verlosser Haarlem Schalkwijk\nWoord en Communieviering Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261206T101500Z
+LOCATION:Moeder van de Verlosser Haarlem Schalkwijk
+DTSTART:20261206T090000Z
+SUMMARY:Woord en Communieviering Tweede zondag van de advent
+UID:20261206-1000-moedervandeverlosserhaarl-woordencommunievieri@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 20 december\, 10:00 uur - Moeder van de Verlosser Haarlem Schalkwijk\nHeilige Mis Vierde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261220T101500Z
+LOCATION:Moeder van de Verlosser Haarlem Schalkwijk
+DTSTART:20261220T090000Z
+SUMMARY:Heilige Mis Vierde zondag van de advent
+UID:20261220-1000-moedervandeverlosserhaarl-heiligemisvierdezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 25 december\, 10:00 uur - Moeder van de Verlosser Haarlem Schalkwijk\nWoord en Communieviering Dagviering van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261225T101500Z
+LOCATION:Moeder van de Verlosser Haarlem Schalkwijk
+DTSTART:20261225T090000Z
+SUMMARY:Woord en Communieviering Dagviering van het Hoogfeest van Kerstmis
+UID:20261225-1000-moedervandeverlosserhaarl-woordencommunievieri@rkhaarlem.nl
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:zondag 6 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Tweede zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261206T101500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261206T090000Z
+SUMMARY:Heilige Mis Tweede zondag van de advent
+UID:20261206-1000-stagathazandvoort-heiligemistweedezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 13 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Derde zondag van de advent\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261213T101500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261213T090000Z
+SUMMARY:Heilige Mis Derde zondag van de advent
+UID:20261213-1000-stagathazandvoort-heiligemisderdezonda@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 25 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261225T101500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261225T090000Z
+SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
+UID:20261225-1000-stagathazandvoort-heiligemisdagmisvanh@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 27 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261227T101500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261227T090000Z
+SUMMARY:Heilige Mis H. Familie\, Jezus\, Maria\, Jozef
+UID:20261227-1000-stagathazandvoort-heiligemishfamilieje@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 31 december\, 17:00 uur - St. Agatha Zandvoort\nHeilige Mis Vooravond Hoogfeest Moeder Gods\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261231T171500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261231T160000Z
+SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
+UID:20261231-1700-stagathazandvoort-heiligemisvooravondh@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 24 december\, 22:00 uur - St. Agatha Zandvoort\nHeilige Mis Nachtmis van het Hoogfeest van Kerstmis\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T221500Z
+LOCATION:St. Agatha Zandvoort
+DTSTART:20261224T210000Z
+SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
+UID:20261224-2200-stagathazandvoort-heiligemisnachtmisva@rkhaarlem.nl
+END:VEVENT
+END:VCALENDAR
