@@ -8,8 +8,8 @@ from ics import Calendar, Event
 
 URL = "https://rkhaarlem.nl/vieringen/"
 CAL_API_BASE = "https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en"
-UNIVERSALIS_LATIN_BASE = "https://universalis.com/L"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/2.4)"}
+UNIVERSALIS_MASS_BASE = "https://universalis.com"
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/3.0)"}
 
 DUTCH_MONTHS = {
     "januari": 1, "februari": 2, "maart": 3, "april": 4,
@@ -96,7 +96,6 @@ FIXED_FEASTS_NL = {
     "12-28": ("HH. Onnozele Kinderen, martelaren", "Rood", "Feest"),
 }
 
-# Officiële kerken, volledige navigatie-adressen en zoekwoorden
 CHURCH_FEEDS = {
     "st-bavo-kathedraal.ics": (
         "Kathedrale Basiliek St. Bavo, Leidsevaart 146, 2014 HE Haarlem",
@@ -132,6 +131,72 @@ CHURCH_FEEDS = {
     ),
 }
 
+BIBLE_BOOKS_NL = {
+    "Gen": "Genesis", "Ex": "Exodus", "Lev": "Leviticus", "Num": "Numeri", "Deut": "Deuteronomium",
+    "Josh": "Jozua", "Judg": "Rechters", "Ruth": "Ruth", "1 Sam": "1 Samuël", "2 Sam": "2 Samuël",
+    "1 Kings": "1 Koningen", "2 Kings": "2 Koningen", "1 Chron": "1 Kronieken", "2 Chron": "2 Kronieken",
+    "Ezra": "Ezra", "Neh": "Nehemia", "Tob": "Tobit", "Jdt": "Judit", "Esth": "Ester",
+    "1 Macc": "1 Makkabeeën", "2 Macc": "2 Makkabeeën", "Job": "Job", "Ps": "Psalm", "Prov": "Spreuken",
+    "Eccles": "Prediker", "Song": "Hooglied", "Wis": "Wijsheid", "Sir": "Sirach", "Isa": "Jesaja",
+    "Jer": "Jeremia", "Lam": "Klaagliederen", "Bar": "Baruch", "Ezek": "Ezechiël", "Dan": "Daniël",
+    "Hos": "Hosea", "Joel": "Joël", "Amos": "Amos", "Obad": "Obadja", "Jonah": "Jona",
+    "Mic": "Micha", "Nah": "Nahum", "Hab": "Habakuk", "Zeph": "Sefanja", "Hag": "Haggai",
+    "Zech": "Zacharia", "Mal": "Maleachi", "Matt": "Matteüs", "Mark": "Marcus", "Luke": "Lucas",
+    "John": "Johannes", "Acts": "Handelingen", "Rom": "Romeinen", "1 Cor": "1 Korintiërs",
+    "2 Cor": "2 Korintiërs", "Gal": "Galaten", "Eph": "Efeziërs", "Phil": "Filippenzen",
+    "Col": "Kolossenzen", "1 Thess": "1 Tessalonicenzen", "2 Thess": "2 Tessalonicenzen",
+    "1 Tim": "1 Timoteüs", "2 Tim": "2 Timoteüs", "Titus": "Titus", "Philem": "Filemon",
+    "Heb": "Hebreeën", "Jas": "Jakobus", "1 Pet": "1 Petrus", "2 Pet": "2 Petrus",
+    "1 John": "1 Johannes", "2 John": "2 Johannes", "3 John": "3 Johannes", "Jude": "Judas",
+    "Rev": "Openbaring"
+}
+
+
+def translate_bible_ref(ref_str: str) -> str:
+    if not ref_str:
+        return ""
+    cleaned = BeautifulSoup(ref_str, "html.parser").get_text(" ", strip=True)
+    cleaned = cleaned.replace(":", ", ")
+    for en_abbr, nl_name in sorted(BIBLE_BOOKS_NL.items(), key=lambda x: -len(x[0])):
+        cleaned = re.sub(r"\b" + re.escape(en_abbr) + r"\.?\b", nl_name, cleaned)
+    return cleaned
+
+
+def compute_ordo_rules(target: date, raw_season: str, rank_nl: str, title: str) -> dict:
+    """Berekent vasten/onthouding, quatertemperdagen en Gloria/Credo volgens het Romeins ordo."""
+    is_sunday = target.weekday() == 6
+    is_friday = target.weekday() == 4
+    low_title = title.lower()
+    low_rank = rank_nl.lower()
+
+    # 1. Vasten, onthouding & quatertemperdagen
+    fasting = ""
+    if "aswoensdag" in low_title or "ash wednesday" in low_title or "goede vrijdag" in low_title or "good friday" in low_title:
+        fasting = "Strenge vasten- en onthoudingsdag"
+    elif is_friday and "hoogfeest" not in low_rank:
+        fasting = "Wekelijkse onthoudingsdag (vrijdag)"
+
+    # Quatertemperdagen (woensdag, vrijdag en zaterdag na St. Lucia in dec, na 1e zondag Veertigdagentijd, na Pinksteren, en na Kruisverheffing in sept)
+    if target.weekday() in (2, 4, 5):
+        if target.month == 12 and 14 <= target.day <= 23:
+            fasting = (fasting + " • " if fasting else "") + "Quatertemperdag van de Advent"
+        elif target.month == 9 and 15 <= target.day <= 24:
+            fasting = (fasting + " • " if fasting else "") + "Quatertemperdag van september"
+
+    # 2. Gloria & Credo regels (Romeinse ritus)
+    is_solemnity = "hoogfeest" in low_rank
+    is_feast = low_rank == "feest"
+    is_penitential_sunday = is_sunday and raw_season in ("advent", "lent")
+
+    gloria = is_solemnity or is_feast or (is_sunday and not is_penitential_sunday)
+    credo = is_solemnity or is_sunday
+
+    return {
+        "fasting": fasting,
+        "gloria": gloria,
+        "credo": credo,
+    }
+
 
 def make_stable_uid(start_dt: datetime, location: str, title: str) -> str:
     loc_slug = re.sub(r"[^a-z0-9]+", "", location.lower())[:25]
@@ -165,41 +230,65 @@ def save_calendar(events: list, filename: str):
     print(f"Saved {len(events)} events to {filename}")
 
 
-def fetch_daily_liturgical_prayers(start_date: date, days_back: int = 3, days_ahead: int = 14) -> dict:
-    """Haalt voor elke dag het officiële Romeinse Openingsgebed (Collecta) op via Universalis (Latijn)."""
-    prayers_by_date = {}
+def fetch_daily_liturgical_data(start_date: date, days_back: int = 3, days_ahead: int = 14) -> dict:
+    """Haalt voor elke dag de mislezingen (Bijbelverwijzingen) en Latijnse Collecta op."""
+    daily_data = {}
     for offset in range(-days_back, days_ahead + 1):
         target = start_date + timedelta(days=offset)
         date_str = target.strftime("%Y%m%d")
         iso_key = target.strftime("%Y-%m-%d")
-        url = f"{UNIVERSALIS_LATIN_BASE}/{date_str}/jsonpmass.js"
+
+        entry = {}
+
+        # 1. Probeer Latijnse Collecta
         try:
-            r = requests.get(url, headers=HEADERS, timeout=10)
-            if not r.ok:
-                continue
-            raw = r.text.strip()
-            json_str = re.sub(r"^[^(]+\(|\);?\s*$", "", raw)
-            data = json.loads(json_str)
-
-            collect_html = data.get("Mass_C", "")
-            collect_text = BeautifulSoup(collect_html, "html.parser").get_text("\n", strip=True)
-
-            if collect_text:
-                prayers_by_date[iso_key] = {
-                    "title": data.get("day", "Oratio Collecta"),
-                    "collect_la": collect_text,
-                    "source": "Missale Romanum / Universalis"
-                }
+            r_la = requests.get(f"{UNIVERSALIS_MASS_BASE}/L/{date_str}/jsonpmass.js", headers=HEADERS, timeout=8)
+            if r_la.ok:
+                json_str = re.sub(r"^[^(]+\(|\);?\s*$", "", r_la.text.strip())
+                data_la = json.loads(json_str)
+                collect_text = BeautifulSoup(data_la.get("Mass_C", ""), "html.parser").get_text("\n", strip=True)
+                if collect_text:
+                    entry["title"] = data_la.get("day", "Oratio Collecta")
+                    entry["collect_la"] = collect_text
         except Exception:
-            continue
-    print(f"Fetched {len(prayers_by_date)} daily liturgical prayers")
-    return prayers_by_date
+            pass
+
+        # 2. Haal de Bijbelverwijzingen (Eerste lezing, Psalm, Tweede lezing, Evangelie) op
+        try:
+            r_en = requests.get(f"{UNIVERSALIS_MASS_BASE}/Europe/{date_str}/jsonpmass.js", headers=HEADERS, timeout=8)
+            if r_en.ok:
+                json_str = re.sub(r"^[^(]+\(|\);?\s*$", "", r_en.text.strip())
+                data_en = json.loads(json_str)
+                readings = {}
+                r1 = translate_bible_ref(data_en.get("Mass_R1", {}).get("source", "") if isinstance(data_en.get("Mass_R1"), dict) else "")
+                ps = translate_bible_ref(data_en.get("Mass_Ps", {}).get("source", "") if isinstance(data_en.get("Mass_Ps"), dict) else "")
+                r2 = translate_bible_ref(data_en.get("Mass_R2", {}).get("source", "") if isinstance(data_en.get("Mass_R2"), dict) else "")
+                ev = translate_bible_ref(data_en.get("Mass_G", {}).get("source", "") if isinstance(data_en.get("Mass_G"), dict) else "")
+                if r1:
+                    readings["first"] = r1
+                if ps:
+                    readings["psalm"] = ps
+                if r2:
+                    readings["second"] = r2
+                if ev:
+                    readings["gospel"] = ev
+                if readings:
+                    entry["readings"] = readings
+        except Exception:
+            pass
+
+        if entry:
+            daily_data[iso_key] = entry
+
+    print(f"Fetched liturgical readings/prayers for {len(daily_data)} days")
+    return daily_data
 
 
-def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str = "liturgische-kalender.ics"):
+def generate_liturgical_calendar(today: date, daily_data: dict, filename: str = "liturgische-kalender.ics"):
     """Genereert 365 dagen aan liturgische dagen (.ics) én verzamelt het heiligenoverzicht voor het hele jaar."""
     liturgical_events = []
     upcoming_saints = []
+    ordo_days = {}
 
     for offset in range(365):
         target = today + timedelta(days=offset)
@@ -210,16 +299,15 @@ def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str
         title = None
         color_key = "green"
         color_nl = "Groen"
+        raw_season = "ordinary"
         season_nl = "Romeinse kalender"
         rank_nl = ""
         secondary_list = []
 
-        # Check eerst eigen Nederlandse/diocesane feesten
         if mmdd in FIXED_FEASTS_NL and not (target.weekday() == 6 and target.month in (3, 12)):
             title, color_nl, rank_nl = FIXED_FEASTS_NL[mmdd]
             color_key = {"Paars": "violet", "Wit": "white", "Rood": "red", "Groen": "green"}.get(color_nl, "green")
 
-        # Haal de rest op uit de officiële Romeinse kalender API
         try:
             api_url = f"{CAL_API_BASE}/{target.year}/{target.month}/{target.day}"
             r = requests.get(api_url, headers=HEADERS, timeout=8)
@@ -233,7 +321,7 @@ def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str
                     raw_col = (main_cel.get("colour") or data.get("season") or color_key).lower()
                     color_key = raw_col
                     color_nl = COLOR_NAMES_NL.get(raw_col, color_nl)
-                    raw_season = (data.get("season") or "").lower()
+                    raw_season = (data.get("season") or raw_season).lower()
                     season_nl = SEASON_NAMES_NL.get(raw_season, season_nl)
                     if data.get("season_week"):
                         season_nl += f" (week {data['season_week']})"
@@ -249,53 +337,84 @@ def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str
                 title = "Zondag van de Advent" if target.weekday() == 6 else "Feria van de Advent"
                 color_key = "violet"
                 color_nl = "Paars"
+                raw_season = "advent"
                 season_nl = "Advent"
             elif (target.month == 12 and target.day >= 25) or (target.month == 1 and target.day <= 12):
                 title = "Kersttijd"
                 color_key = "white"
                 color_nl = "Wit"
+                raw_season = "christmas"
                 season_nl = "Kersttijd"
             else:
                 title = "Zondag door het jaar" if target.weekday() == 6 else "Feria door het jaar"
                 color_key = "green"
                 color_nl = "Groen"
+                raw_season = "ordinary"
                 season_nl = "Tijd door het jaar"
 
-        # Verzamel alle heiligen/gedachtenissen van het hele jaar (365 dagen) voor events.json
-        if offset < 365:
-            if not title.lower().startswith(("feria", "zondag")):
-                upcoming_saints.append({
-                    "date": date_label,
-                    "mmdd": mmdd,
-                    "name": title,
-                    "rank": rank_nl or "Gedachtenis",
-                    "color": color_key,
-                    "color_nl": color_nl,
-                })
-            for sec_name in secondary_list:
-                upcoming_saints.append({
-                    "date": date_label,
-                    "mmdd": mmdd,
-                    "name": sec_name,
-                    "rank": "Vrije gedachtenis",
-                    "color": color_key,
-                    "color_nl": color_nl,
-                })
+        ordo_info = compute_ordo_rules(target, raw_season, rank_nl, title)
+        day_extra = daily_data.get(iso_key, {})
+
+        if -3 <= offset <= 14:
+            ordo_days[iso_key] = {
+                "fasting": ordo_info["fasting"],
+                "gloria": ordo_info["gloria"],
+                "credo": ordo_info["credo"],
+                "readings": day_extra.get("readings", {}),
+                "collect_la": day_extra.get("collect_la", ""),
+                "collect_title": day_extra.get("title", ""),
+            }
+
+        # Verzamel alle heiligen/gedachtenissen van het hele jaar (365 dagen)
+        if not title.lower().startswith(("feria", "zondag")):
+            upcoming_saints.append({
+                "date": date_label,
+                "mmdd": mmdd,
+                "name": title,
+                "rank": rank_nl or "Gedachtenis",
+                "color": color_key,
+                "color_nl": color_nl,
+            })
+        for sec_name in secondary_list:
+            upcoming_saints.append({
+                "date": date_label,
+                "mmdd": mmdd,
+                "name": sec_name,
+                "rank": "Vrije gedachtenis",
+                "color": color_key,
+                "color_nl": color_nl,
+            })
 
         desc_lines = [
             f"Liturgische dag: {title}",
             f"Kerkelijke tijd: {season_nl}",
             f"Liturgische kleur: {color_nl}",
+            f"Ordo: Gloria: {'Ja' if ordo_info['gloria'] else 'Nee'} • Credo: {'Ja' if ordo_info['credo'] else 'Nee'}",
         ]
         if rank_nl:
             desc_lines.append(f"Rang: {rank_nl}")
+        if ordo_info["fasting"]:
+            desc_lines.append(f"Boete / Onthouding: {ordo_info['fasting']}")
         if secondary_list:
-            desc_lines.append("Tevens gedachtenis: " + ", ".join(secondary_list))
+            desc_lines.append("Commemoratio (gedachtenis): " + ", ".join(secondary_list))
 
-        if iso_key in daily_prayers and daily_prayers[iso_key].get("collect_la"):
+        readings = day_extra.get("readings", {})
+        if readings:
+            desc_lines.append("")
+            desc_lines.append("Mislezingen van de dag:")
+            if readings.get("first"):
+                desc_lines.append(f"- Eerste lezing: {readings['first']}")
+            if readings.get("psalm"):
+                desc_lines.append(f"- Antwoordpsalm: {readings['psalm']}")
+            if readings.get("second"):
+                desc_lines.append(f"- Tweede lezing: {readings['second']}")
+            if readings.get("gospel"):
+                desc_lines.append(f"- Evangelie: {readings['gospel']}")
+
+        if day_extra.get("collect_la"):
             desc_lines.append("")
             desc_lines.append("Oratio Collecta (Latijn):")
-            desc_lines.append(daily_prayers[iso_key]["collect_la"])
+            desc_lines.append(day_extra["collect_la"])
 
         desc_lines.append("")
         desc_lines.append("Bron: Romeinse kalender • Bisdom Haarlem-Amsterdam")
@@ -309,7 +428,7 @@ def generate_liturgical_calendar(today: date, daily_prayers: dict, filename: str
         liturgical_events.append(ev)
 
     save_calendar(liturgical_events, filename)
-    return liturgical_events, upcoming_saints
+    return liturgical_events, upcoming_saints, ordo_days
 
 
 def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, existing_slots: set):
@@ -402,7 +521,6 @@ def scrape_celebrations():
     church_events = {filename: [] for filename in CHURCH_FEEDS}
     existing_slots = set()
 
-    # 1. Parse alle specifieke datumkaartjes bovenaan /vieringen/
     for card in soup.select("div.theme-portfolio-title-heading"):
         meta_el = card.select_one("div.ffb-html-1-2")
         title_el = card.select_one("h4.theme-portfolio-title")
@@ -448,7 +566,6 @@ def scrape_celebrations():
             church_events[feed_file].append(event)
             existing_slots.add((start_dt.date(), feed_file))
 
-    # 2. Voeg de vaste doordeweekse vieringen & Angelusgebed toe (komende 12 weken)
     weekly_events = parse_weekly_schedule(soup, tz, now, existing_slots)
     for feed_file, event in weekly_events:
         all_events.append(event)
@@ -456,17 +573,14 @@ def scrape_celebrations():
         if is_english_celebration(event.name, event.description):
             english_events.append(event)
 
-    # 3. Schrijf alle parochie .ics bestanden weg
     save_calendar(all_events, "rkhaarlem.ics")
     save_calendar(english_events, "english-mass.ics")
     for filename, events in church_events.items():
         save_calendar(events, filename)
 
-    # 4. Haal het daggebed op en genereer de liturgische jaarkalender + heiligenoverzicht (365 dagen)
-    daily_prayers = fetch_daily_liturgical_prayers(now.date(), days_back=3, days_ahead=14)
-    liturgical_events, upcoming_saints = generate_liturgical_calendar(now.date(), daily_prayers, "liturgische-kalender.ics")
+    daily_data = fetch_daily_liturgical_data(now.date(), days_back=3, days_ahead=14)
+    liturgical_events, upcoming_saints, ordo_days = generate_liturgical_calendar(now.date(), daily_data, "liturgische-kalender.ics")
 
-    # 5. Schrijf events.json weg voor de live weergave, status-badge, gebeden en heiligen op index.html
     upcoming_all = sorted(
         [e for e in all_events if e.begin.datetime >= now],
         key=lambda e: e.begin
@@ -507,13 +621,13 @@ def scrape_celebrations():
             for e in upcoming_all[:12]
         ],
         "feeds": feed_summaries,
-        "daily_prayers": daily_prayers,
+        "ordo_days": ordo_days,
         "upcoming_saints": upcoming_saints,
     }
 
     with open("events.json", "w", encoding="utf-8") as jf:
         json.dump(status_payload, jf, ensure_ascii=False, indent=2)
-    print(f"Saved live summary, daily prayers and {len(upcoming_saints)} saints to events.json")
+    print(f"Saved live summary, ordo data and {len(upcoming_saints)} saints to events.json")
 
 
 if __name__ == "__main__":
