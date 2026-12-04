@@ -9,7 +9,8 @@ from ics import Calendar, Event
 URL = "https://rkhaarlem.nl/vieringen/"
 CAL_API_BASE = "https://calapi.inadiutorium.cz/api/v0/en/calendars/general-en"
 UNIVERSALIS_MASS_BASE = "https://universalis.com"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/3.0)"}
+EVANGELIZO_READER_URL = "https://feed.evangelizo.org/v2/reader.php"
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RKHaarlemCalendarBot/3.2)"}
 
 DUTCH_MONTHS = {
     "januari": 1, "februari": 2, "maart": 3, "april": 4,
@@ -131,36 +132,6 @@ CHURCH_FEEDS = {
     ),
 }
 
-BIBLE_BOOKS_NL = {
-    "Gen": "Genesis", "Ex": "Exodus", "Lev": "Leviticus", "Num": "Numeri", "Deut": "Deuteronomium",
-    "Josh": "Jozua", "Judg": "Rechters", "Ruth": "Ruth", "1 Sam": "1 Samuël", "2 Sam": "2 Samuël",
-    "1 Kings": "1 Koningen", "2 Kings": "2 Koningen", "1 Chron": "1 Kronieken", "2 Chron": "2 Kronieken",
-    "Ezra": "Ezra", "Neh": "Nehemia", "Tob": "Tobit", "Jdt": "Judit", "Esth": "Ester",
-    "1 Macc": "1 Makkabeeën", "2 Macc": "2 Makkabeeën", "Job": "Job", "Ps": "Psalm", "Prov": "Spreuken",
-    "Eccles": "Prediker", "Song": "Hooglied", "Wis": "Wijsheid", "Sir": "Sirach", "Isa": "Jesaja",
-    "Jer": "Jeremia", "Lam": "Klaagliederen", "Bar": "Baruch", "Ezek": "Ezechiël", "Dan": "Daniël",
-    "Hos": "Hosea", "Joel": "Joël", "Amos": "Amos", "Obad": "Obadja", "Jonah": "Jona",
-    "Mic": "Micha", "Nah": "Nahum", "Hab": "Habakuk", "Zeph": "Sefanja", "Hag": "Haggai",
-    "Zech": "Zacharia", "Mal": "Maleachi", "Matt": "Matteüs", "Mark": "Marcus", "Luke": "Lucas",
-    "John": "Johannes", "Acts": "Handelingen", "Rom": "Romeinen", "1 Cor": "1 Korintiërs",
-    "2 Cor": "2 Korintiërs", "Gal": "Galaten", "Eph": "Efeziërs", "Phil": "Filippenzen",
-    "Col": "Kolossenzen", "1 Thess": "1 Tessalonicenzen", "2 Thess": "2 Tessalonicenzen",
-    "1 Tim": "1 Timoteüs", "2 Tim": "2 Timoteüs", "Titus": "Titus", "Philem": "Filemon",
-    "Heb": "Hebreeën", "Jas": "Jakobus", "1 Pet": "1 Petrus", "2 Pet": "2 Petrus",
-    "1 John": "1 Johannes", "2 John": "2 Johannes", "3 John": "3 Johannes", "Jude": "Judas",
-    "Rev": "Openbaring"
-}
-
-
-def translate_bible_ref(ref_str: str) -> str:
-    if not ref_str:
-        return ""
-    cleaned = BeautifulSoup(ref_str, "html.parser").get_text(" ", strip=True)
-    cleaned = cleaned.replace(":", ", ")
-    for en_abbr, nl_name in sorted(BIBLE_BOOKS_NL.items(), key=lambda x: -len(x[0])):
-        cleaned = re.sub(r"\b" + re.escape(en_abbr) + r"\.?\b", nl_name, cleaned)
-    return cleaned
-
 
 def compute_ordo_rules(target: date, raw_season: str, rank_nl: str, title: str) -> dict:
     """Berekent vasten/onthouding, quatertemperdagen en Gloria/Credo volgens het Romeins ordo."""
@@ -169,21 +140,19 @@ def compute_ordo_rules(target: date, raw_season: str, rank_nl: str, title: str) 
     low_title = title.lower()
     low_rank = rank_nl.lower()
 
-    # 1. Vasten, onthouding & quatertemperdagen
     fasting = ""
     if "aswoensdag" in low_title or "ash wednesday" in low_title or "goede vrijdag" in low_title or "good friday" in low_title:
         fasting = "Strenge vasten- en onthoudingsdag"
     elif is_friday and "hoogfeest" not in low_rank:
         fasting = "Wekelijkse onthoudingsdag (vrijdag)"
 
-    # Quatertemperdagen (woensdag, vrijdag en zaterdag na St. Lucia in dec, na 1e zondag Veertigdagentijd, na Pinksteren, en na Kruisverheffing in sept)
+    # Quatertemperdagen (Advent in dec, en september)
     if target.weekday() in (2, 4, 5):
         if target.month == 12 and 14 <= target.day <= 23:
             fasting = (fasting + " • " if fasting else "") + "Quatertemperdag van de Advent"
         elif target.month == 9 and 15 <= target.day <= 24:
             fasting = (fasting + " • " if fasting else "") + "Quatertemperdag van september"
 
-    # 2. Gloria & Credo regels (Romeinse ritus)
     is_solemnity = "hoogfeest" in low_rank
     is_feast = low_rank == "feest"
     is_penitential_sunday = is_sunday and raw_season in ("advent", "lent")
@@ -231,8 +200,15 @@ def save_calendar(events: list, filename: str):
 
 
 def fetch_daily_liturgical_data(start_date: date, days_back: int = 3, days_ahead: int = 14) -> dict:
-    """Haalt voor elke dag de mislezingen (Bijbelverwijzingen) en Latijnse Collecta op."""
+    """Haalt voor elke dag de volledige Nederlandse mislezingen (Evangelizo NL) en Latijnse Collecta op."""
     daily_data = {}
+    evangelizo_map = [
+        ("first", "FR", "lt"),
+        ("psalm", "PS", "sr"),
+        ("second", "SR", "lt"),
+        ("gospel", "GSP", "lt"),
+    ]
+
     for offset in range(-days_back, days_ahead + 1):
         target = start_date + timedelta(days=offset)
         date_str = target.strftime("%Y%m%d")
@@ -240,7 +216,7 @@ def fetch_daily_liturgical_data(start_date: date, days_back: int = 3, days_ahead
 
         entry = {}
 
-        # 1. Probeer Latijnse Collecta
+        # 1. Latijnse Collecta (openingsgebed) via Universalis
         try:
             r_la = requests.get(f"{UNIVERSALIS_MASS_BASE}/L/{date_str}/jsonpmass.js", headers=HEADERS, timeout=8)
             if r_la.ok:
@@ -253,34 +229,34 @@ def fetch_daily_liturgical_data(start_date: date, days_back: int = 3, days_ahead
         except Exception:
             pass
 
-        # 2. Haal de Bijbelverwijzingen (Eerste lezing, Psalm, Tweede lezing, Evangelie) op
-        try:
-            r_en = requests.get(f"{UNIVERSALIS_MASS_BASE}/Europe/{date_str}/jsonpmass.js", headers=HEADERS, timeout=8)
-            if r_en.ok:
-                json_str = re.sub(r"^[^(]+\(|\);?\s*$", "", r_en.text.strip())
-                data_en = json.loads(json_str)
-                readings = {}
-                r1 = translate_bible_ref(data_en.get("Mass_R1", {}).get("source", "") if isinstance(data_en.get("Mass_R1"), dict) else "")
-                ps = translate_bible_ref(data_en.get("Mass_Ps", {}).get("source", "") if isinstance(data_en.get("Mass_Ps"), dict) else "")
-                r2 = translate_bible_ref(data_en.get("Mass_R2", {}).get("source", "") if isinstance(data_en.get("Mass_R2"), dict) else "")
-                ev = translate_bible_ref(data_en.get("Mass_G", {}).get("source", "") if isinstance(data_en.get("Mass_G"), dict) else "")
-                if r1:
-                    readings["first"] = r1
-                if ps:
-                    readings["psalm"] = ps
-                if r2:
-                    readings["second"] = r2
-                if ev:
-                    readings["gospel"] = ev
-                if readings:
-                    entry["readings"] = readings
-        except Exception:
-            pass
+        # 2. Volledige Nederlandse mislezingen via Evangelizo (lang=NL)
+        readings = {}
+        reading_texts = {}
+        for key, r_code, r_type in evangelizo_map:
+            try:
+                ref_url = f"{EVANGELIZO_READER_URL}?date={date_str}&type=reading_{r_type}&lang=NL&content={r_code}"
+                txt_url = f"{EVANGELIZO_READER_URL}?date={date_str}&type=reading&lang=NL&content={r_code}"
+                r_ref = requests.get(ref_url, headers=HEADERS, timeout=8)
+                r_txt = requests.get(txt_url, headers=HEADERS, timeout=8)
+                if r_ref.ok and r_txt.ok:
+                    clean_ref = BeautifulSoup(r_ref.text, "html.parser").get_text(" ", strip=True)
+                    clean_txt = BeautifulSoup(r_txt.text, "html.parser").get_text("\n", strip=True)
+                    if clean_ref and "not available" not in clean_ref.lower() and len(clean_ref) < 120:
+                        readings[key] = clean_ref
+                    if clean_txt and "not available" not in clean_txt.lower() and len(clean_txt) > 20:
+                        reading_texts[key] = clean_txt
+            except Exception:
+                continue
+
+        if readings:
+            entry["readings"] = readings
+        if reading_texts:
+            entry["reading_texts"] = reading_texts
 
         if entry:
             daily_data[iso_key] = entry
 
-    print(f"Fetched liturgical readings/prayers for {len(daily_data)} days")
+    print(f"Fetched Dutch readings and prayers for {len(daily_data)} days")
     return daily_data
 
 
@@ -361,6 +337,7 @@ def generate_liturgical_calendar(today: date, daily_data: dict, filename: str = 
                 "gloria": ordo_info["gloria"],
                 "credo": ordo_info["credo"],
                 "readings": day_extra.get("readings", {}),
+                "reading_texts": day_extra.get("reading_texts", {}),
                 "collect_la": day_extra.get("collect_la", ""),
                 "collect_title": day_extra.get("title", ""),
             }
@@ -432,7 +409,7 @@ def generate_liturgical_calendar(today: date, daily_data: dict, filename: str = 
 
 
 def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, existing_slots: set):
-    """Leest het vaste weekrooster onderaan /vieringen/ (Maandag t/m Zaterdag) en genereert 12 weken vooruit."""
+    """Leest het vaste weekrooster onderaan /vieringen/ (Maandag t/m Zondag) en genereert 12 weken vooruit."""
     lines = [l.strip() for l in soup.get_text("\n").splitlines() if l.strip()]
     weekly_items = []
     current_day = None
@@ -450,7 +427,7 @@ def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, exis
         if low.startswith("20 minuten voorafgaand") or low.startswith("wilt u op de hoogte"):
             break
 
-        if current_day is not None and current_day <= 5:
+        if current_day is not None and current_day <= 6:
             m = re.match(r"^(\d{1,2})[:.](\d{2})\s*uur\s*:?\s*(.*)$", line, re.IGNORECASE)
             if m:
                 hour, minute, rest = int(m.group(1)), int(m.group(2)), m.group(3).strip()
@@ -492,7 +469,7 @@ def parse_weekly_schedule(soup: BeautifulSoup, tz: ZoneInfo, now: datetime, exis
 
             clean_title = f"{title} ({extra_note})" if extra_note else title
             desc_lines = [clean_title, f"Adres: {full_location}"]
-            if "angelus" not in title.lower():
+            if "angelus" not in title.lower() and weekday <= 5:
                 desc_lines.append("20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.")
             desc_lines.append(f"Bron: {URL}")
 
@@ -627,7 +604,7 @@ def scrape_celebrations():
 
     with open("events.json", "w", encoding="utf-8") as jf:
         json.dump(status_payload, jf, ensure_ascii=False, indent=2)
-    print(f"Saved live summary, ordo data and {len(upcoming_saints)} saints to events.json")
+    print(f"Saved live summary, Dutch readings, ordo data and {len(upcoming_saints)} saints to events.json")
 
 
 if __name__ == "__main__":
