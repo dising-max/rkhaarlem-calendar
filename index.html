@@ -129,7 +129,7 @@
       padding: 0 18px;
     }
 
-    /* VOLLE BREEDTE: Liturgische weekbalk met VANDAAG groot in het midden */
+    /* VOLLE BREEDTE: Liturgische weekbalk met VANDAAG altijd in het midden */
     .liturgy-full-section {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -156,24 +156,6 @@
       color: var(--text-muted);
     }
 
-    .today-reset-btn {
-      background: var(--diocese-red-soft);
-      color: var(--diocese-red);
-      border: 1px solid rgba(200, 16, 46, 0.25);
-      border-radius: 999px;
-      padding: 3px 11px;
-      font-size: 0.76rem;
-      font-weight: 500;
-      cursor: pointer;
-      font-family: inherit;
-      display: none;
-    }
-
-    .today-reset-btn:hover {
-      background: var(--diocese-red);
-      color: #ffffff;
-    }
-
     /* 7 kolommen: 3 verleden (1fr) | 1 vandaag/midden (2.2fr) | 3 toekomst (1fr) */
     .liturgy-timeline {
       display: grid;
@@ -186,19 +168,21 @@
       background: var(--bg-page);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 10px 11px;
-      text-align: left;
+      padding: 10px 10px;
+      min-height: 155px;
+      text-align: center;
       cursor: pointer;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      align-items: center;
       gap: 6px;
       font-family: inherit;
       transition: border-color 0.15s ease, background 0.15s ease, transform 0.1s ease;
     }
 
     .day-side-card.past {
-      opacity: 0.84;
+      opacity: 0.86;
     }
 
     .day-side-card:hover {
@@ -216,6 +200,7 @@
     }
 
     .side-top {
+      width: 100%;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -225,29 +210,49 @@
       color: var(--text-muted);
     }
 
+    .side-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+    }
+
     .side-title {
-      font-size: 0.79rem;
+      font-size: 0.8rem;
       line-height: 1.32;
       color: var(--text-main);
       font-weight: 500;
+      text-align: center;
       word-break: break-word;
     }
 
-    /* Grote centrale kaart in het midden */
+    .side-rank {
+      font-size: 0.69rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* Grote centrale kaart in het midden: ALTIJD VANDAAG */
     .day-center-card {
       background: #ffffff;
       border: 1.5px solid var(--diocese-red);
       border-top: 5px solid #6b21a8;
       border-radius: 9px;
       padding: 14px 18px;
+      min-height: 155px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      align-items: center;
+      text-align: center;
       gap: 8px;
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
     }
 
     .center-top {
+      width: 100%;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -256,11 +261,22 @@
     }
 
     .center-date {
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--diocese-red);
+    }
+
+    .center-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 4px;
+      padding: 4px 0;
     }
 
     .liturgy-color-pill {
@@ -288,24 +304,67 @@
 
     .center-feast {
       font-family: 'Droid Serif', Georgia, serif;
-      font-size: 1.22rem;
+      font-size: 1.24rem;
       font-weight: 700;
       color: var(--text-main);
       line-height: 1.3;
     }
 
     .center-season {
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .center-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+      max-width: 95%;
     }
 
     .center-secondary {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--diocese-red);
       background: var(--diocese-red-soft);
-      padding: 4px 9px;
+      padding: 3px 10px;
       border-radius: 5px;
+    }
+
+    /* Compacte detailbalk onderaan de weekstrip wanneer op een andere dag wordt geklikt */
+    .selected-day-banner {
+      margin-top: 12px;
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--diocese-red);
+      border-radius: 7px;
+      padding: 10px 14px;
       display: none;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+    }
+
+    .selected-day-banner strong {
+      color: var(--diocese-red);
+    }
+
+    .close-banner-btn {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 0.76rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .close-banner-btn:hover {
+      border-color: var(--diocese-red);
+      color: var(--diocese-red);
     }
 
     /* 2-koloms hoofdgedeelte onder de weekbalk */
@@ -705,6 +764,9 @@
       .liturgy-timeline {
         grid-template-columns: 1fr 1fr;
       }
+      .day-side-card {
+        min-height: 120px;
+      }
       .card {
         flex-direction: column;
         align-items: stretch;
@@ -737,13 +799,16 @@
   </header>
 
   <div class="page-wrap">
-    <!-- VOLLE BREEDTE: Liturgische weekbalk met VANDAAG in het midden (-3 | VANDAAG | +3) -->
+    <!-- VOLLE BREEDTE: Liturgische weekbalk met VANDAAG altijd vast in het midden -->
     <section class="liturgy-full-section" aria-label="Liturgische weekkalender">
       <div class="liturgy-bar-header">
         <span class="liturgy-bar-title">Liturgische kalender &bull; Afgelopen 3 dagen, vandaag &amp; komende 3 dagen</span>
-        <button type="button" class="today-reset-btn" id="today-reset-btn" onclick="selectLiturgicalDay(3)">Terug naar vandaag</button>
       </div>
       <div class="liturgy-timeline" id="liturgy-timeline"></div>
+      <div class="selected-day-banner" id="selected-day-banner">
+        <div id="selected-day-text"></div>
+        <button type="button" class="close-banner-btn" onclick="clearSideSelection()">Sluiten</button>
+      </div>
     </section>
 
     <!-- 2-KOLOMS HOOFDINHOUD -->
@@ -866,27 +931,107 @@
     };
 
     const FIXED_FEASTS_NL = {
-      "07-09": { title: "HH. Martelaren van Gorcum", color: "red", rank: "Feest" },
-      "10-01": { title: "H. Bavo, patroon van het bisdom", color: "white", rank: "Hoogfeest" },
-      "11-30": { title: "H. Andreas, apostel", color: "red", rank: "Feest" },
-      "12-03": { title: "H. Franciscus Xaverius, priester", color: "white", rank: "Verplichte gedachtenis" },
-      "12-04": { title: "H. Johannes van Damascus, priester en kerkleraar", color: "violet", rank: "Vrije gedachtenis" },
-      "12-06": { title: "H. Nicolaas, bisschop", color: "violet", rank: "Vrije gedachtenis" },
-      "12-07": { title: "H. Ambrosius, bisschop en kerkleraar", color: "white", rank: "Verplichte gedachtenis" },
-      "12-08": { title: "Onbevlekte Ontvangenis van de H. Maagd Maria", color: "white", rank: "Hoogfeest" },
-      "12-13": { title: "H. Lucia, maagd en martelares", color: "red", rank: "Verplichte gedachtenis" },
-      "12-14": { title: "H. Johannes van het Kruis, priester en kerkleraar", color: "white", rank: "Verplichte gedachtenis" },
-      "12-25": { title: "Geboorte van de Heer – Kerstmis", color: "white", rank: "Hoogfeest" },
-      "12-26": { title: "H. Stefanus, eerste martelaar", color: "red", rank: "Feest" },
-      "12-27": { title: "H. Johannes, apostel en evangelist", color: "white", rank: "Feest" },
-      "12-28": { title: "HH. Onnozele Kinderen, martelaren", color: "red", rank: "Feest" },
-      "01-01": { title: "H. Maria Moeder van God", color: "white", rank: "Hoogfeest" },
-      "01-06": { title: "Openbaring des Heren – Driekoningen", color: "white", rank: "Hoogfeest" }
+      "07-09": {
+        title: "HH. Martelaren van Gorcum",
+        color: "red",
+        rank: "Feest",
+        note: "Negentien priesters en religieuzen die in 1572 stierven voor hun trouw aan het katholiek geloof en de paus."
+      },
+      "10-01": {
+        title: "H. Bavo, patroon van het bisdom",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Patroonheilige van het Bisdom Haarlem-Amsterdam en van de kathedrale basiliek."
+      },
+      "11-30": {
+        title: "H. Andreas, apostel",
+        color: "red",
+        rank: "Feest",
+        note: "Eerstgeroepen apostel van Jezus en broer van Simon Petrus."
+      },
+      "12-03": {
+        title: "H. Franciscus Xaverius, priester",
+        color: "white",
+        rank: "Verplichte gedachtenis",
+        note: "Medestichter van de jezuïeten en groot missionaris in Azië (India en Japan)."
+      },
+      "12-04": {
+        title: "H. Johannes van Damascus, priester en kerkleraar",
+        color: "violet",
+        rank: "Vrije gedachtenis",
+        note: "Syrische monnik en theoloog (8e eeuw), verdediger van de verering van heilige iconen."
+      },
+      "12-06": {
+        title: "H. Nicolaas, bisschop",
+        color: "violet",
+        rank: "Vrije gedachtenis",
+        note: "Bisschop van Myra (4e eeuw), bekend om zijn naastenliefde en zorg voor kinderen en armen."
+      },
+      "12-07": {
+        title: "H. Ambrosius, bisschop en kerkleraar",
+        color: "white",
+        rank: "Verplichte gedachtenis",
+        note: "Bisschop van Milaan (4e eeuw), kerkvader en leermeester die de H. Augustinus doopte."
+      },
+      "12-08": {
+        title: "Onbevlekte Ontvangenis van de H. Maagd Maria",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Hoogfeest ter ere van Maria, die vanaf het eerste ogenblik van haar bestaan gevrijwaard bleef van de erfzonde."
+      },
+      "12-13": {
+        title: "H. Lucia, maagd en martelares",
+        color: "red",
+        rank: "Verplichte gedachtenis",
+        note: "Martelares uit Syracuse (Sicilië, 304), wier naam 'licht' betekent."
+      },
+      "12-14": {
+        title: "H. Johannes van het Kruis, priester en kerkleraar",
+        color: "white",
+        rank: "Verplichte gedachtenis",
+        note: "Spaanse karmeliet, mysticus en hervormer samen met de H. Teresia van Avila."
+      },
+      "12-25": {
+        title: "Geboorte van de Heer – Kerstmis",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Hoogfeest van de menswording van Jezus Christus te Betlehem."
+      },
+      "12-26": {
+        title: "H. Stefanus, eerste martelaar",
+        color: "red",
+        rank: "Feest",
+        note: "Een van de zeven eerste diakens van Jeruzalem en de eerste martelaar van de Kerk."
+      },
+      "12-27": {
+        title: "H. Johannes, apostel en evangelist",
+        color: "white",
+        rank: "Feest",
+        note: "De leerling die Jezus liefhad, schrijver van het vierde evangelie."
+      },
+      "12-28": {
+        title: "HH. Onnozele Kinderen, martelaren",
+        color: "red",
+        rank: "Feest",
+        note: "Gedachtenis van de jonge kinderen van Betlehem die door koning Herodes werden gedood."
+      },
+      "01-01": {
+        title: "H. Maria Moeder van God",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Octaafdag van Kerstmis en Wereldgebedsdag voor de Vrede."
+      },
+      "01-06": {
+        title: "Openbaring des Heren – Driekoningen",
+        color: "white",
+        rank: "Hoogfeest",
+        note: "Feest van de verschijning van Christus aan de wijzen uit het Oosten."
+      }
     };
 
-    // Index 0,1,2 = -3,-2,-1 dagen terug | Index 3 = VANDAAG (midden) | Index 4,5,6 = +1,+2,+3 dagen vooruit
+    // Index 0,1,2 = -3,-2,-1 dagen terug | Index 3 = VANDAAG (altijd in het midden) | Index 4,5,6 = +1,+2,+3 dagen vooruit
     let timelineDays = [];
-    let activeDayIndex = 3;
+    let selectedSideIndex = null;
 
     function formatLongDate(d) {
       const s = d.toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -907,13 +1052,15 @@
       const day = d.getDate();
       const mmdd = String(m).padStart(2, "0") + "-" + String(day).padStart(2, "0");
       const isSunday = d.getDay() === 0;
+      const fixed = FIXED_FEASTS_NL[mmdd];
 
-      if (FIXED_FEASTS_NL[mmdd] && !(isSunday && (m === 12 || m === 3))) {
-        const f = FIXED_FEASTS_NL[mmdd];
+      if (fixed && !(isSunday && (m === 12 || m === 3))) {
         return {
-          title: f.title,
-          season: f.rank + " • Romeinse kalender",
-          color: f.color,
+          title: fixed.title,
+          rank: fixed.rank,
+          season: fixed.rank + " • Romeinse kalender",
+          color: fixed.color,
+          note: fixed.note || "",
           secondary: ""
         };
       }
@@ -921,91 +1068,124 @@
       if ((m === 11 && day >= 27) || (m === 12 && day <= 24)) {
         return {
           title: isSunday ? "Zondag van de Advent" : "Feria van de Advent",
+          rank: isSunday ? "Zondag" : "Feria",
           season: "Advent • Kerkelijk jaar",
           color: "violet",
-          secondary: ""
+          note: "Tijd van verwachting en voorbereiding op de komst van de Heer met Kerstmis.",
+          secondary: fixed ? fixed.title : ""
         };
       }
       if ((m === 12 && day >= 25) || (m === 1 && day <= 12)) {
         return {
           title: isSunday ? "Zondag in de Kersttijd" : "Dag in de Kersttijd",
+          rank: isSunday ? "Zondag" : "Feria",
           season: "Kersttijd • Kerkelijk jaar",
           color: "white",
+          note: "Viering van de geboorte en openbaring van Jezus Christus.",
           secondary: ""
         };
       }
       if (m === 3 || (m === 4 && day <= 10)) {
         return {
           title: isSunday ? "Zondag in de Veertigdagentijd" : "Feria in de Veertigdagentijd",
+          rank: isSunday ? "Zondag" : "Feria",
           season: "Veertigdagentijd • Kerkelijk jaar",
           color: "violet",
+          note: "Periode van gebed, vasten en naastenliefde op weg naar Pasen.",
           secondary: ""
         };
       }
       if ((m === 4 && day > 10) || m === 5) {
         return {
           title: isSunday ? "Zondag van Pasen" : "Dag in de Paastijd",
+          rank: isSunday ? "Zondag" : "Feria",
           season: "Paastijd • Kerkelijk jaar",
           color: "white",
+          note: "Vreugdetijd van de Verrijzenis van de Heer.",
           secondary: ""
         };
       }
       return {
         title: isSunday ? "Zondag door het jaar" : "Feria door het jaar",
+        rank: isSunday ? "Zondag" : "Feria",
         season: "Romeinse kalender",
         color: "green",
+        note: "",
         secondary: ""
       };
     }
 
     function renderTimeline() {
       const container = document.getElementById("liturgy-timeline");
-      const resetBtn = document.getElementById("today-reset-btn");
-      resetBtn.style.display = activeDayIndex === 3 ? "none" : "inline-block";
+      const banner = document.getElementById("selected-day-banner");
+      const bannerText = document.getElementById("selected-day-text");
 
       container.innerHTML = timelineDays.map(function(item, idx) {
         const cInfo = COLOR_MAP[item.color] || COLOR_MAP.green;
 
-        // Middenkolom (index 3): Altijd de grote uitgelichte kaart (standaard Vandaag, of geselecteerde dag)
+        // Middenkolom (index 3): ALTIJD VANDAAG
         if (idx === 3) {
-          const displayed = timelineDays[activeDayIndex] || item;
-          const dColor = COLOR_MAP[displayed.color] || COLOR_MAP.green;
-          const topBorder = displayed.color === "white" ? "#b8924a" : dColor.hex;
-          const prefix = activeDayIndex === 3 ? "Vandaag • " : "";
-          const secHtml = displayed.secondary
-            ? '<div class="center-secondary" style="display:block;">Tevens gedachtenis: ' + displayed.secondary + '</div>'
+          const topBorder = item.color === "white" ? "#b8924a" : cInfo.hex;
+          const noteHtml = item.note ? '<div class="center-note">' + item.note + '</div>' : '';
+          const secHtml = item.secondary
+            ? '<div class="center-secondary">Tevens gedachtenis: ' + item.secondary + '</div>'
             : '';
 
           return '<div class="day-center-card" style="border-top-color:' + topBorder + ';">' +
             '<div class="center-top">' +
-              '<span class="center-date">' + prefix + displayed.longDate + '</span>' +
+              '<span class="center-date">Vandaag &bull; ' + item.longDate + '</span>' +
               '<span class="liturgy-color-pill">' +
-                '<span class="liturgy-swatch" style="background:' + dColor.hex + ';"></span>' +
-                '<span>Kleur: ' + dColor.label + '</span>' +
+                '<span class="liturgy-swatch" style="background:' + cInfo.hex + ';"></span>' +
+                '<span>Kleur: ' + cInfo.label + '</span>' +
               '</span>' +
             '</div>' +
-            '<div class="center-feast">' + displayed.title + '</div>' +
-            '<div class="center-season">' + displayed.season + '</div>' +
+            '<div class="center-body">' +
+              '<div class="center-feast">' + item.title + '</div>' +
+              '<div class="center-season">' + item.season + '</div>' +
+              noteHtml +
+            '</div>' +
             secHtml +
           '</div>';
         }
 
         // Zijvakken (-3, -2, -1 links | +1, +2, +3 rechts)
         const pastClass = item.offset < 0 ? " past" : "";
-        const selectedClass = idx === activeDayIndex ? " selected-side" : "";
+        const selectedClass = idx === selectedSideIndex ? " selected-side" : "";
+        const rankBadge = item.rank ? '<span class="side-rank">' + item.rank + '</span>' : '';
 
-        return '<button type="button" class="day-side-card' + pastClass + selectedClass + '" onclick="selectLiturgicalDay(' + idx + ')">' +
+        return '<button type="button" class="day-side-card' + pastClass + selectedClass + '" onclick="selectSideDay(' + idx + ')">' +
           '<div class="side-top">' +
             '<span>' + item.shortDate + '</span>' +
             '<span class="liturgy-swatch" style="background:' + cInfo.hex + ';"></span>' +
           '</div>' +
-          '<span class="side-title">' + item.title + '</span>' +
+          '<div class="side-body">' +
+            '<span class="side-title">' + item.title + '</span>' +
+            rankBadge +
+          '</div>' +
         '</button>';
       }).join("");
+
+      // Toon een compact detailbalkje onderaan als de gebruiker een andere dag aanklikt (terwijl Vandaag in het midden blijft)
+      if (selectedSideIndex !== null && timelineDays[selectedSideIndex]) {
+        const sel = timelineDays[selectedSideIndex];
+        const sColor = COLOR_MAP[sel.color] || COLOR_MAP.green;
+        const extraNote = sel.note ? " — " + sel.note : "";
+        bannerText.innerHTML =
+          "<strong>" + sel.longDate + ":</strong> " + sel.title +
+          " (" + sel.season + ", kleur: " + sColor.label + ")" + extraNote;
+        banner.style.display = "flex";
+      } else {
+        banner.style.display = "none";
+      }
     }
 
-    function selectLiturgicalDay(idx) {
-      activeDayIndex = idx;
+    function selectSideDay(idx) {
+      selectedSideIndex = selectedSideIndex === idx ? null : idx;
+      renderTimeline();
+    }
+
+    function clearSideSelection() {
+      selectedSideIndex = null;
       renderTimeline();
     }
 
@@ -1017,14 +1197,18 @@
         const d = new Date(baseDate);
         d.setDate(baseDate.getDate() + offset);
         const fb = computeFallbackForDate(d);
+        const mmdd = String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
         timelineDays.push({
           offset: offset,
+          mmdd: mmdd,
           dateObj: d,
           longDate: formatLongDate(d),
           shortDate: formatShortChipDate(d, offset),
           title: fb.title,
+          rank: fb.rank,
           season: fb.season,
           color: fb.color,
+          note: fb.note,
           secondary: fb.secondary
         });
       }
@@ -1045,13 +1229,18 @@
             const seasonNl = SEASON_MAP[(data.season || "").toLowerCase()] || "Romeinse kalender";
             const weekPart = data.season_week ? " (week " + data.season_week + ")" : "";
             const rankKey = (mainCel.rank || "").toLowerCase();
-            const rankNl = RANK_MAP[rankKey] || mainCel.rank || "";
+            const rankNl = RANK_MAP[rankKey] || mainCel.rank || item.rank;
             const secondaryCels = data.celebrations.slice(1).map(function(c) { return c.title; }).join(", ");
+            const fixedInfo = FIXED_FEASTS_NL[item.mmdd];
 
             timelineDays[idx].title = mainCel.title;
+            timelineDays[idx].rank = rankNl;
             timelineDays[idx].season = seasonNl + weekPart + (rankNl ? " • " + rankNl : "");
             timelineDays[idx].color = colorKey;
             timelineDays[idx].secondary = secondaryCels;
+            if (fixedInfo && fixedInfo.note) {
+              timelineDays[idx].note = fixedInfo.note;
+            }
             renderTimeline();
           })
           .catch(function() {});
