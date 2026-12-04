@@ -329,7 +329,6 @@
       margin-bottom: 0;
     }
 
-    /* Gecentreerde horizontale balk met kerkelijke tijden onder de kalender */
     .seasons-horizontal-bar {
       margin-top: 16px;
       padding: 9px 16px;
@@ -814,7 +813,7 @@
       color: var(--diocese-red);
     }
 
-    /* VOLLE BREEDTE RAIL: De komende dagen (tussen jaarcirkel en onderste 2 blokken) */
+    /* TUSSENBLOK OVER VOLLE BREEDTE: De komende dagen */
     .upcoming-days-rail {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -974,6 +973,7 @@
       grid-template-columns: 350px 1fr;
       gap: 24px;
       align-items: start;
+      margin-bottom: 28px;
     }
 
     .left-column {
@@ -1226,6 +1226,59 @@
       font-size: 0.8rem;
     }
 
+    /* Fotogalerij van geselecteerde kerken */
+    .selected-churches-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .selected-church-photo-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .selected-church-photo-frame {
+      width: 100%;
+      height: 145px;
+      background: #eceae4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .selected-church-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .selected-church-photo-body {
+      padding: 10px 12px;
+    }
+
+    .selected-church-photo-body strong {
+      display: block;
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .selected-church-photo-body span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
     .upcoming-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -1323,7 +1376,7 @@
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 15px 18px;
+      padding: 14px 16px;
       margin-bottom: 10px;
       display: flex;
       justify-content: space-between;
@@ -1345,6 +1398,34 @@
       border-left: 4px solid #6b21a8;
     }
 
+    .church-card-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .church-thumb {
+      width: 96px;
+      height: 70px;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #eceae4;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .church-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
     .church-info {
       display: flex;
       flex-direction: column;
@@ -1355,13 +1436,13 @@
     .church-name {
       font-family: 'Droid Serif', Georgia, serif;
       font-weight: 700;
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       color: var(--text-main);
       line-height: 1.3;
     }
 
     .church-address {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--text-muted);
       margin-top: 2px;
     }
@@ -1369,7 +1450,7 @@
     .next-pill {
       display: inline-block;
       margin-top: 6px;
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       color: var(--diocese-red);
       background: var(--diocese-red-soft);
       padding: 3px 10px;
@@ -1435,6 +1516,104 @@
       background: var(--green-soft);
       color: var(--green-text);
       border-color: #10b981;
+    }
+
+    /* ONDERSTE SECTIE: Optredens Koorschool Haarlem */
+    .koorschool-section {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-top: 4px solid #b45309;
+      border-radius: 10px;
+      padding: 20px 22px 22px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+
+    .koorschool-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .koorschool-title-wrap h2 {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 2px;
+    }
+
+    .koorschool-title-wrap span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .koorschool-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 12px;
+    }
+
+    .koorschool-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .koorschool-date {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #b45309;
+    }
+
+    .koorschool-event-title {
+      font-family: 'Droid Serif', Georgia, serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.32;
+      margin: 3px 0;
+    }
+
+    .koorschool-location {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--diocese-red);
+    }
+
+    .koorschool-summary {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.42;
+      margin-top: 3px;
+    }
+
+    .koorschool-card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.82rem;
+    }
+
+    .koorschool-card-footer a {
+      color: var(--diocese-red);
+      text-decoration: none;
+      font-weight: 500;
     }
 
     footer {
@@ -1617,6 +1796,10 @@
         flex-direction: column;
         align-items: stretch;
       }
+      .church-thumb {
+        width: 78px;
+        height: 62px;
+      }
       .actions {
         width: 100%;
         display: grid;
@@ -1755,7 +1938,7 @@
       </div>
     </section>
 
-    <!-- TUSSENBLOK OVER VOLLE BREEDTE: De komende dagen (7-daagse of 28-daagse rail) -->
+    <!-- TUSSENBLOK OVER VOLLE BREEDTE: De komende dagen -->
     <section class="upcoming-days-rail" aria-label="De komende dagen in het kerkelijk jaar">
       <div class="rail-header">
         <span class="rail-title" id="rail-heading-label">De komende dagen</span>
@@ -1818,6 +2001,9 @@
           <div class="parish-chips" id="parish-chips"></div>
         </section>
 
+        <!-- Fotogalerij bij geselecteerde kerken -->
+        <div class="selected-churches-gallery" id="selected-churches-gallery" style="display:none;"></div>
+
         <section class="upcoming-box" id="upcoming-box" style="display:none;">
           <div class="upcoming-header">
             <h2 class="upcoming-title">Eerstvolgende vieringen</h2>
@@ -1829,6 +2015,18 @@
         <div id="list"></div>
       </div>
     </main>
+
+    <!-- ONDERSTE SECTIE OVER VOLLE BREEDTE: Optredens Koorschool Haarlem -->
+    <section class="koorschool-section" aria-label="Optredens Koorschool Haarlem">
+      <div class="koorschool-header">
+        <div class="koorschool-title-wrap">
+          <h2>Optredens Koorschool Haarlem</h2>
+          <span>Concerten en koorvieringen van De Muzikale Basisschool in de Kathedrale Basiliek St. Bavo en regio</span>
+        </div>
+        <a class="mini-btn" href="https://www.koorschoolhaarlem.nl/agenda/" target="_blank" rel="noopener">Volledige agenda koorschool &rarr;</a>
+      </div>
+      <div class="koorschool-grid" id="koorschool-grid"></div>
+    </section>
   </div>
 
   <footer>
@@ -1898,18 +2096,161 @@
     let lastSyncTimestamp = "onbekend";
     let cachedLiveData = null;
 
+    const FALLBACK_CHURCH_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">' +
+      '<rect width="240" height="160" fill="#efeae1"/>' +
+      '<path d="M120 22v18M112 30h16" stroke="#c8102e" stroke-width="3" stroke-linecap="round"/>' +
+      '<path d="M96 64l24-22 24 22v68H96V64z" fill="#dfd7c8" stroke="#b5a996" stroke-width="2"/>' +
+      '<path d="M62 86l34-18v64H62V86zM144 68l34 18v46h-34V68z" fill="#e6dfd2" stroke="#b5a996" stroke-width="2"/>' +
+      '<path d="M111 132v-22a9 9 0 0 1 18 0v22z" fill="#9e0b23"/>' +
+      '</svg>'
+    );
+
     const PARISH_OPTIONS = [
-      { id: "st-bavo", label: "St. Bavo Kathedraal", file: "st-bavo-kathedraal.ics", keywords: ["bavo"] },
-      { id: "st-joseph", label: "St. Josephkerk", file: "st-joseph.ics", keywords: ["joseph"] },
-      { id: "moeder-verlosser", label: "Moeder van de Verlosser", file: "moeder-van-de-verlosser.ics", keywords: ["verlosser"] },
-      { id: "bloemendaal", label: "Bloemendaal", file: "drie-eenheid-bloemendaal.ics", keywords: ["drie-eenheid", "bloemendaal"] },
-      { id: "overveen", label: "Overveen", file: "olv-overveen.ics", keywords: ["onbevlekt", "overveen"] },
-      { id: "aerdenhout", label: "Aerdenhout", file: "antonius-aerdenhout.ics", keywords: ["antonius", "aerdenhout"] },
-      { id: "zandvoort", label: "Zandvoort", file: "st-agatha-zandvoort.ics", keywords: ["agatha", "zandvoort"] },
-      { id: "english", label: "English Mass", file: "english-mass.ics", keywords: ["english", "engels"] }
+      {
+        id: "st-bavo",
+        label: "St. Bavo Kathedraal",
+        fullName: "Kathedrale Basiliek St. Bavo",
+        address: "Leidsevaart 146, Haarlem",
+        wiki: "Cathedral_of_Saint_Bavo",
+        file: "st-bavo-kathedraal.ics",
+        keywords: ["bavo"]
+      },
+      {
+        id: "st-joseph",
+        label: "St. Josephkerk",
+        fullName: "St. Josephkerk",
+        address: "Jansstraat 43, Haarlem Centrum",
+        wiki: "Sint-Josephkerk_(Haarlem)",
+        wikiLang: "nl",
+        file: "st-joseph.ics",
+        keywords: ["joseph"]
+      },
+      {
+        id: "moeder-verlosser",
+        label: "Moeder van de Verlosser",
+        fullName: "Moeder van de Verlosser",
+        address: "Professor Eijkmanlaan 48, Haarlem Schalkwijk",
+        wiki: "Moeder_van_de_Verlosserkerk_(Haarlem)",
+        wikiLang: "nl",
+        file: "moeder-van-de-verlosser.ics",
+        keywords: ["verlosser"]
+      },
+      {
+        id: "bloemendaal",
+        label: "Bloemendaal",
+        fullName: "H. Drie-Eenheid",
+        address: "Zomerzorgerlaan 32, Bloemendaal",
+        wiki: "Heilige_Drie-eenheidskerk_(Bloemendaal)",
+        wikiLang: "nl",
+        file: "drie-eenheid-bloemendaal.ics",
+        keywords: ["drie-eenheid", "bloemendaal"]
+      },
+      {
+        id: "overveen",
+        label: "Overveen",
+        fullName: "O.L.V. Onbevlekt Ontvangen",
+        address: "Korte Zijlweg 7, Overveen",
+        wiki: "Onze-Lieve-Vrouw_Onbevlekt_Ontvangenkerk_(Overveen)",
+        wikiLang: "nl",
+        file: "olv-overveen.ics",
+        keywords: ["onbevlekt", "overveen"]
+      },
+      {
+        id: "aerdenhout",
+        label: "Aerdenhout",
+        fullName: "H. Antonius (Aerdenhout)",
+        address: "Sparrenlaan 9, Aerdenhout",
+        wiki: "Sint-Antonius_van_Paduakerk_(Aerdenhout)",
+        wikiLang: "nl",
+        file: "antonius-aerdenhout.ics",
+        keywords: ["antonius", "aerdenhout"]
+      },
+      {
+        id: "zandvoort",
+        label: "Zandvoort",
+        fullName: "St. Agatha",
+        address: "Grote Krocht 45, Zandvoort",
+        wiki: "Sint-Agathakerk_(Zandvoort)",
+        wikiLang: "nl",
+        file: "st-agatha-zandvoort.ics",
+        keywords: ["agatha", "zandvoort"]
+      },
+      {
+        id: "english",
+        label: "English Mass",
+        fullName: "English Mass / Engelstalige vieringen",
+        address: "Parochieverband Haarlem & BOAZ",
+        wiki: "Cathedral_of_Saint_Bavo",
+        file: "english-mass.ics",
+        keywords: ["english", "engels"]
+      }
     ];
 
+    const DEFAULT_KOORSCHOOL_EVENTS = [
+      {
+        date: "za 12 dec 2026",
+        iso_date: "2026-12-12",
+        title: "Kerstconcert",
+        summary: "Betoverend klassiek kerstconcert in de Kathedraal",
+        location: "Kathedrale Basiliek St. Bavo, Leidsevaart 146, Haarlem",
+        url: "https://www.koorschoolhaarlem.nl/agenda/"
+      },
+      {
+        date: "do 17 dec 2026",
+        iso_date: "2026-12-17",
+        title: "Kerstmis met The College Choir of Jesus College Cambridge",
+        summary: "Bijzonder kerstconcert samen met The College Choir of Jesus College Cambridge",
+        location: "Kathedrale Basiliek St. Bavo, Leidsevaart 146, Haarlem",
+        url: "https://www.koorschoolhaarlem.nl/agenda/"
+      },
+      {
+        date: "wo 23 dec 2026",
+        iso_date: "2026-12-23",
+        title: "Festival of Nine Lessons and Carols",
+        summary: "Traditionele Engelse kerstviering met lezingen en carols",
+        location: "Kathedrale Basiliek St. Bavo, Leidsevaart 146, Haarlem",
+        url: "https://www.koorschoolhaarlem.nl/agenda/"
+      },
+      {
+        date: "do 24 dec 2026",
+        iso_date: "2026-12-24",
+        title: "Kerstnachtmissen",
+        summary: "Muzikale opluistering van de Kerstnachtmissen door de koren van de Koorschool",
+        location: "Kathedrale Basiliek St. Bavo, Leidsevaart 146, Haarlem",
+        url: "https://www.koorschoolhaarlem.nl/agenda/"
+      }
+    ];
+
+    let churchPhotoCache = {};
     let selectedParishes = new Set();
+
+    function fetchChurchPhoto(parishObj, callback) {
+      if (!parishObj || !parishObj.wiki) {
+        callback(FALLBACK_CHURCH_SVG);
+        return;
+      }
+      const cacheKey = (parishObj.wikiLang || "en") + ":" + parishObj.wiki;
+      if (churchPhotoCache[cacheKey]) {
+        callback(churchPhotoCache[cacheKey]);
+        return;
+      }
+      const lang = parishObj.wikiLang || "en";
+      fetch("https://" + lang + ".wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(parishObj.wiki))
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(data) {
+          if (data && data.thumbnail && data.thumbnail.source) {
+            churchPhotoCache[cacheKey] = data.thumbnail.source;
+            callback(data.thumbnail.source);
+          } else {
+            churchPhotoCache[cacheKey] = FALLBACK_CHURCH_SVG;
+            callback(FALLBACK_CHURCH_SVG);
+          }
+        })
+        .catch(function() {
+          callback(FALLBACK_CHURCH_SVG);
+        });
+    }
 
     function toggleOrdoHelp() {
       const box = document.getElementById("ordo-help-box");
@@ -1948,6 +2289,7 @@
       }
       saveSelectedParishes();
       renderParishChips();
+      renderSelectedChurchesGallery();
       renderUpcoming(cachedLiveData);
       renderCards(cachedLiveData);
     }
@@ -1956,6 +2298,7 @@
       selectedParishes.clear();
       saveSelectedParishes();
       renderParishChips();
+      renderSelectedChurchesGallery();
       renderUpcoming(cachedLiveData);
       renderCards(cachedLiveData);
     }
@@ -1977,6 +2320,38 @@
       if (resetBtn) {
         resetBtn.style.display = selectedParishes.size > 0 ? "inline-block" : "none";
       }
+    }
+
+    function renderSelectedChurchesGallery() {
+      const galleryEl = document.getElementById("selected-churches-gallery");
+      if (!galleryEl) return;
+
+      if (selectedParishes.size === 0) {
+        galleryEl.style.display = "none";
+        galleryEl.innerHTML = "";
+        return;
+      }
+
+      const chosen = PARISH_OPTIONS.filter(function(p) { return selectedParishes.has(p.id); });
+      galleryEl.innerHTML = chosen.map(function(p) {
+        return '<div class="selected-church-photo-card">' +
+          '<div class="selected-church-photo-frame">' +
+            '<img id="gallery-img-' + p.id + '" src="' + FALLBACK_CHURCH_SVG + '" alt="' + p.fullName + '" onerror="this.onerror=null; this.src=\'' + FALLBACK_CHURCH_SVG + '\';">' +
+          '</div>' +
+          '<div class="selected-church-photo-body">' +
+            '<strong>' + p.fullName + '</strong>' +
+            '<span>' + p.address + '</span>' +
+          '</div>' +
+        '</div>';
+      }).join("");
+      galleryEl.style.display = "grid";
+
+      chosen.forEach(function(p) {
+        fetchChurchPhoto(p, function(url) {
+          const img = document.getElementById("gallery-img-" + p.id);
+          if (img) img.src = url;
+        });
+      });
     }
 
     const COLOR_MAP = {
@@ -2049,171 +2424,39 @@
 
     const FIXED_FEASTS_NL = {
       "01-01": { date: "1 jan", title: "H. Maria Moeder van God", wiki: "Theotokos", color: "white", rank: "Hoogfeest", note: "Octaafdag van Kerstmis en Wereldgebedsdag voor de Vrede." },
-      "01-02": { date: "2 jan", title: "HH. Basilius de Grote en Gregorius van Nazianze", wiki: "Basil_of_Caesarea", color: "white", rank: "Verplichte gedachtenis", note: "Kerkvaders en bisschoppen uit Cappadocië (4e eeuw)." },
-      "01-03": { date: "3 jan", title: "Allerheiligste Naam van Jezus / H. Genoveva", wiki: "Holy_Name_of_Jesus", color: "white", rank: "Vrije gedachtenis", note: "Verering van de heilige naam van Jezus; H. Genoveva is patrones van Parijs." },
       "01-06": { date: "6 jan", title: "Openbaring des Heren – Driekoningen", wiki: "Adoration_of_the_Magi", color: "white", rank: "Hoogfeest", note: "Feest van de verschijning van Christus aan de wijzen uit het Oosten." },
-      "01-07": { date: "7 jan", title: "H. Raymundus van Peñafort, priester", wiki: "Raymond_of_Penyafort", color: "white", rank: "Vrije gedachtenis", note: "Dominicaan, patroon van kerkjuristen (13e eeuw)." },
-      "01-13": { date: "13 jan", title: "H. Hilarius, bisschop en kerkleraar", wiki: "Hilary_of_Poitiers", color: "white", rank: "Vrije gedachtenis", note: "Bisschop van Poitiers en verdediger van het geloof in de Drie-eenheid." },
-      "01-17": { date: "17 jan", title: "H. Antonius, abt", wiki: "Anthony_the_Great", color: "white", rank: "Verplichte gedachtenis", note: "Vader van het monnikendom in de Egyptische woestijn (3e-4e eeuw)." },
-      "01-20": { date: "20 jan", title: "HH. Fabianus, paus, en Sebastianus, martelaren", wiki: "Saint_Sebastian", color: "red", rank: "Vrije gedachtenis", note: "Romeinse martelaren uit de 3e eeuw." },
-      "01-21": { date: "21 jan", title: "H. Agnes, maagd en martelares", wiki: "Agnes_of_Rome", color: "red", rank: "Verplichte gedachtenis", note: "Jonge Romeinse martelares (304), symbool van zuiverheid." },
-      "01-22": { date: "22 jan", title: "H. Vincentius, diaken en martelaar", wiki: "Vincent_of_Saragossa", color: "red", rank: "Vrije gedachtenis", note: "Spaanse diaken en martelaar, patroon van wijnbouwers." },
-      "01-24": { date: "24 jan", title: "H. Franciscus van Sales, bisschop en kerkleraar", wiki: "Francis_de_Sales", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Genève, patroon van schrijvers en journalisten." },
-      "01-25": { date: "25 jan", title: "Bekering van de H. apostel Paulus", wiki: "Conversion_of_Paul_the_Apostle", color: "white", rank: "Feest", note: "Gedachtenis van de bekering van Saulus op weg naar Damascus." },
-      "01-26": { date: "26 jan", title: "HH. Timoteüs en Titus, bisschoppen", wiki: "Saint_Timothy", color: "white", rank: "Verplichte gedachtenis", note: "Trouwe leerlingen en medewerkers van de apostel Paulus." },
-      "01-27": { date: "27 jan", title: "H. Angela Merici, maagd", wiki: "Angela_Merici", color: "white", rank: "Vrije gedachtenis", note: "Stichteres van de Ursulinen, toegewijd aan het onderwijs voor meisjes." },
-      "01-28": { date: "28 jan", title: "H. Thomas van Aquino, priester en kerkleraar", wiki: "Thomas_Aquinas", color: "white", rank: "Verplichte gedachtenis", note: "Dominicaan, groot filosoof en theoloog (Summa Theologiae)." },
-      "01-31": { date: "31 jan", title: "H. Johannes Bosco (Don Bosco), priester", wiki: "John_Bosco", color: "white", rank: "Verplichte gedachtenis", note: "Italiaanse priester, opvoeder en stichter van de Salesianen." },
-      "02-02": { date: "2 feb", title: "Opdracht van de Heer (Maria Lichtmis)", wiki: "Presentation_of_Jesus_at_the_Temple", color: "white", rank: "Feest", note: "Veertig dagen na Kerstmis wordt Jezus in de tempel opgedragen; zegening van de kaarsen." },
-      "02-03": { date: "3 feb", title: "H. Blasius, bisschop / H. Ansgarius, bisschop", wiki: "Saint_Blaise", color: "red", rank: "Vrije gedachtenis", note: "Traditionele Blasiuszegen voor bescherming tegen keelziekten; Ansgarius is apostel van het Noorden." },
       "02-05": { date: "5 feb", title: "H. Agatha, maagd en martelares", wiki: "Agatha_of_Sicily", color: "red", rank: "Verplichte gedachtenis", note: "Patrones van de St. Agathakerk in Zandvoort en martelares uit Sicilië (3e eeuw)." },
-      "02-06": { date: "6 feb", title: "HH. Paulus Miki en gezellen, martelaren", wiki: "Paul_Miki", color: "red", rank: "Verplichte gedachtenis", note: "Zesentwintig martelaren van Nagasaki in Japan (1597)." },
-      "02-08": { date: "8 feb", title: "H. Hiëronymus Emiliani / H. Jozefina Bakhita", wiki: "Josephine_Bakhita", color: "white", rank: "Vrije gedachtenis", note: "Bakhita was een Soedanese slavin die in Italië kloosterlinge werd." },
-      "02-10": { date: "10 feb", title: "H. Scholastica, maagd", wiki: "Scholastica", color: "white", rank: "Verplichte gedachtenis", note: "Tweelingzus van de H. Benedictus en patrones van de benedictinessen." },
-      "02-11": { date: "11 feb", title: "O.L. Vrouw van Lourdes", wiki: "Our_Lady_of_Lourdes", color: "white", rank: "Vrije gedachtenis", note: "Gedachtenis van de verschijningen van Maria aan Bernadette Soubirous (1858); Wereldziekendag." },
-      "02-14": { date: "14 feb", title: "HH. Cyrillus en Methodius, patronen van Europa / H. Valentinus", wiki: "Saints_Cyril_and_Methodius", color: "white", rank: "Feest", note: "Apostelen van de Slavische volkeren en medepatronen van Europa." },
-      "02-21": { date: "21 feb", title: "H. Petrus Damiani, bisschop en kerkleraar", wiki: "Peter_Damian", color: "white", rank: "Vrije gedachtenis", note: "Benedictijner monnik en kerkhervormer (11e eeuw)." },
-      "02-22": { date: "22 feb", title: "Sint-Petrus' Stoel", wiki: "Chair_of_Saint_Peter", color: "white", rank: "Feest", note: "Feest van het leergezag en de eenheid van de Kerk onder de opvolger van Petrus." },
-      "02-23": { date: "23 feb", title: "H. Polycarpus, bisschop en martelaar", wiki: "Polycarp", color: "red", rank: "Verplichte gedachtenis", note: "Bisschop van Smyrna en leerling van de apostel Johannes." },
-      "03-04": { date: "4 mrt", title: "H. Casimir, prins", wiki: "Saint_Casimir", color: "white", rank: "Vrije gedachtenis", note: "Poolse koningszoon (15e eeuw), patroon van Polen en Litouwen." },
-      "03-07": { date: "7 mrt", title: "HH. Perpetua en Felicitas, martelaressen", wiki: "Perpetua_and_Felicity", color: "red", rank: "Verplichte gedachtenis", note: "Jonge moeders en martelaressen in Carthago (203)." },
-      "03-08": { date: "8 mrt", title: "H. Johannes de Deo, kloosterstichter", wiki: "John_of_God", color: "white", rank: "Vrije gedachtenis", note: "Stichter van de Broeders van Liefde, patroon van ziekenhuizen en verpleegkundigen." },
-      "03-09": { date: "9 mrt", title: "H. Francisca van Rome, kloosterlinge", wiki: "Frances_of_Rome", color: "white", rank: "Vrije gedachtenis", note: "Echtgenote, moeder en weldoenster voor de armen in Rome (15e eeuw)." },
-      "03-17": { date: "17 mrt", title: "H. Patricius (Saint Patrick), bisschop", wiki: "Saint_Patrick", color: "white", rank: "Vrije gedachtenis", note: "Geloofsverkondiger en patroonheilige van Ierland (5e eeuw)." },
-      "03-18": { date: "18 mrt", title: "H. Cyrillus van Jeruzalem, bisschop en kerkleraar", wiki: "Cyril_of_Jerusalem", color: "white", rank: "Vrije gedachtenis", note: "Bisschop van Jeruzalem (4e eeuw), bekend om zijn doopcatecheses." },
       "03-19": { date: "19 mrt", title: "H. Jozef, bruidegom van de H. Maagd Maria", wiki: "Saint_Joseph", color: "white", rank: "Hoogfeest", note: "Patroon van de Universele Kerk en van de St. Josephkerk in Haarlem." },
       "03-25": { date: "25 mrt", title: "Aankondiging van de Heer (Maria Boodschap)", wiki: "Annunciation", color: "white", rank: "Hoogfeest", note: "Gedachtenis van de boodschap van de engel Gabriël aan Maria te Nazaret." },
-      "04-02": { date: "2 apr", title: "H. Franciscus van Paola, kluizenaar", wiki: "Francis_of_Paola", color: "white", rank: "Vrije gedachtenis", note: "Stichter van de Orde der Miniemen (15e eeuw)." },
-      "04-04": { date: "4 apr", title: "H. Isidorus van Sevilla, bisschop en kerkleraar", wiki: "Isidore_of_Seville", color: "white", rank: "Vrije gedachtenis", note: "Kerkleraar en geleerde (7e eeuw)." },
-      "04-07": { date: "7 apr", title: "H. Johannes Baptist de la Salle, priester", wiki: "Jean-Baptiste_de_La_Salle", color: "white", rank: "Verplichte gedachtenis", note: "Stichter van de Broeders van de Christelijke Scholen." },
-      "04-11": { date: "11 apr", title: "H. Stanislaus, bisschop en martelaar", wiki: "Stanislaus_of_Szczepan%C3%B3w", color: "red", rank: "Verplichte gedachtenis", note: "Bisschop van Krakau en martelaar (1079)." },
       "04-14": { date: "14 apr", title: "H. Lidwina van Schiedam, maagd", wiki: "Lydwine", color: "white", rank: "Vrije gedachtenis", note: "Nederlandse mystica uit Schiedam (1380-1433), patrones van zieken en schaatsers." },
-      "04-21": { date: "21 apr", title: "H. Anselmus, bisschop en kerkleraar", wiki: "Anselm_of_Canterbury", color: "white", rank: "Vrije gedachtenis", note: "Aartsbisschop van Canterbury en groot middeleeuws theoloog." },
-      "04-23": { date: "23 apr", title: "H. Georgius (Sint-Joris), martelaar / H. Adalbert", wiki: "Saint_George", color: "red", rank: "Vrije gedachtenis", note: "Martelaar uit de 4e eeuw, patroon van scouting en ridders." },
-      "04-25": { date: "25 apr", title: "H. Marcus, evangelist", wiki: "Mark_the_Evangelist", color: "red", rank: "Feest", note: "Schrijver van het tweede evangelie en metgezel van Petrus." },
-      "04-28": { date: "28 apr", title: "H. Louis-Marie Grignion de Montfort / H. Petrus Chanel", wiki: "Louis_de_Montfort", color: "white", rank: "Vrije gedachtenis", note: "Franse volksprediker en schrijver over de Mariadevotie." },
       "04-29": { date: "29 apr", title: "H. Catharina van Siena, maagd en kerklerares", wiki: "Catherine_of_Siena", color: "white", rank: "Feest", note: "Medepatrones van Europa, mystica en kerklerares uit Italië (14e eeuw)." },
-      "04-30": { date: "30 apr", title: "H. Pius V, paus", wiki: "Pope_Pius_V", color: "white", rank: "Vrije gedachtenis", note: "Dominicaanse paus van het Concilie van Trente (16e eeuw)." },
-      "05-01": { date: "1 mei", title: "H. Jozef, arbeider", wiki: "Saint_Joseph", color: "white", rank: "Vrije gedachtenis", note: "Patroon van alle werkenden en ambachtslieden." },
-      "05-02": { date: "2 mei", title: "H. Athanasius, bisschop en kerkleraar", wiki: "Athanasius_of_Alexandria", color: "white", rank: "Verplichte gedachtenis", note: "Patriarch van Alexandrië en verdediger van het geloof van Nicea (4e eeuw)." },
-      "05-03": { date: "3 mei", title: "HH. Filippus en Jakobus, apostelen", wiki: "Philip_the_Apostle", color: "red", rank: "Feest", note: "Feest van twee van de twaalf apostelen van Jezus." },
-      "05-12": { date: "12 mei", title: "H. Pancratius, martelaar / HH. Nereus en Achilleus", wiki: "Pancras_of_Rome", color: "red", rank: "Vrije gedachtenis", note: "Romeinse martelaren en ijsheilige." },
-      "05-13": { date: "13 mei", title: "O.L. Vrouw van Fatima / H. Servatius, bisschop", wiki: "Our_Lady_of_F%C3%A1tima", color: "white", rank: "Vrije gedachtenis", note: "Verschijningen van Maria in Fatima (1917); H. Servatius is eerste bisschop van Maastricht." },
       "05-14": { date: "14 mei", title: "H. Matthias, apostel", wiki: "Matthias_the_Apostle", color: "red", rank: "Feest", note: "Door het lot gekozen om de plaats van Judas in het college van de twaalf apostelen in te nemen." },
-      "05-20": { date: "20 mei", title: "H. Bernardinus van Siena, priester", wiki: "Bernardino_of_Siena", color: "white", rank: "Vrije gedachtenis", note: "Franciscaanse prediker en bevorderaar van de verering van de Naam van Jezus (IHS)." },
-      "05-22": { date: "22 mei", title: "H. Rita van Cascia, kloosterlinge", wiki: "Rita_of_Cascia", color: "white", rank: "Vrije gedachtenis", note: "Augustines, patrones van hopeloze en moeilijke zaken." },
-      "05-25": { date: "25 mei", title: "H. Beda de Eerbiedwaardige / H. Gregorius VII", wiki: "Bede", color: "white", rank: "Vrije gedachtenis", note: "Engelse monnik en kerkhistoricus (8e eeuw)." },
-      "05-26": { date: "26 mei", title: "H. Filippus Neri, priester", wiki: "Philip_Neri", color: "white", rank: "Verplichte gedachtenis", note: "Apostel van Rome en stichter van het Oratorium (16e eeuw)." },
-      "05-27": { date: "27 mei", title: "H. Augustinus van Canterbury, bisschop", wiki: "Augustine_of_Canterbury", color: "white", rank: "Vrije gedachtenis", note: "Benedictijner monnik en geloofsverkondiger van Engeland (6e eeuw)." },
-      "05-31": { date: "31 mei", title: "Maria Visitatie (Maria Bezoek)", wiki: "Visitation_(Christianity)", color: "white", rank: "Feest", note: "Bezoek van Maria aan haar nicht Elisabeth, waarbij het Magnificat klonk." },
-      "06-01": { date: "1 jun", title: "H. Justinus, martelaar", wiki: "Justin_Martyr", color: "red", rank: "Verplichte gedachtenis", note: "Filosoof en vroege christelijke apologeet in Rome (2e eeuw)." },
-      "06-03": { date: "3 jun", title: "HH. Carolus Lwanga en gezellen, martelaren", wiki: "Charles_Lwanga", color: "red", rank: "Verplichte gedachtenis", note: "Martelaren van Oeganda (1886)." },
       "06-05": { date: "5 jun", title: "H. Bonifatius, bisschop en martelaar", wiki: "Saint_Boniface", color: "red", rank: "Feest", note: "Apostel van de Germanen, bij Dokkum gestorven als martelaar in 754." },
-      "06-06": { date: "6 jun", title: "H. Norbertus, bisschop", wiki: "Norbert_of_Xanten", color: "white", rank: "Vrije gedachtenis", note: "Stichter van de Norbertijnen (Premonstratenzers) en prediker in de Lage Landen." },
-      "06-09": { date: "9 jun", title: "H. Efrem de Syriër, diaken en kerkleraar", wiki: "Ephrem_the_Syrian", color: "white", rank: "Vrije gedachtenis", note: "Dichter en kerkleraar uit Syrië (4e eeuw), 'de Harp van de Heilige Geest'." },
-      "06-11": { date: "11 jun", title: "H. Barnabas, apostel", wiki: "Barnabas", color: "red", rank: "Verplichte gedachtenis", note: "Medewerker van Paulus op zijn eerste missiereis." },
       "06-13": { date: "13 jun", title: "H. Antonius van Padua, priester en kerkleraar", wiki: "Anthony_of_Padua", color: "white", rank: "Verplichte gedachtenis", note: "Patroon van de H. Antoniuskerken in Haarlem en Aerdenhout; franciscaan en volksprediker." },
-      "06-21": { date: "21 jun", title: "H. Aloysius Gonzaga, kloosterling", wiki: "Aloysius_Gonzaga", color: "white", rank: "Verplichte gedachtenis", note: "Jonge jezuïet die stierf bij het verzorgen van pestlijders in Rome (1591)." },
-      "06-22": { date: "22 jun", title: "HH. John Fisher en Thomas More, martelaren", wiki: "Thomas_More", color: "red", rank: "Vrije gedachtenis", note: "Engelse martelaren voor hun trouw aan het geweten en de Kerk (1535)." },
       "06-24": { date: "24 jun", title: "Geboorte van de H. Johannes de Doper", wiki: "John_the_Baptist", color: "white", rank: "Hoogfeest", note: "Voorloper van de Heer die Jezus doopte in de Jordaan." },
-      "06-27": { date: "27 jun", title: "H. Cyrillus van Alexandrië, bisschop en kerkleraar", wiki: "Cyril_of_Alexandria", color: "white", rank: "Vrije gedachtenis", note: "Patriarch van Alexandrië op het Concilie van Efeze (431)." },
-      "06-28": { date: "28 jun", title: "H. Ireneüs, bisschop en martelaar", wiki: "Irenaeus", color: "red", rank: "Verplichte gedachtenis", note: "Bisschop van Lyon en kerkvader (2e eeuw)." },
       "06-29": { date: "29 jun", title: "HH. Petrus en Paulus, apostelen", wiki: "Saint_Peter", color: "red", rank: "Hoogfeest", note: "Hoogfeest van de twee voornaamste apostelen en grondleggers van de Kerk van Rome." },
-      "06-30": { date: "30 jun", title: "Eerste martelaren van de Kerk van Rome", wiki: "First_Martyrs_of_the_Church_of_Rome", color: "red", rank: "Vrije gedachtenis", note: "Christenen die in Rome stierven onder keizer Nero (64)." },
-      "07-03": { date: "3 jul", title: "H. Thomas, apostel", wiki: "Thomas_the_Apostle", color: "red", rank: "Feest", note: "De apostel die de verrezen Heer beleed met: 'Mijn Heer en mijn God!'." },
-      "07-04": { date: "4 jul", title: "H. Elisabeth van Portugal", wiki: "Elizabeth_of_Portugal", color: "white", rank: "Vrije gedachtenis", note: "Koningin en vredestichtster (14e eeuw)." },
-      "07-06": { date: "6 jul", title: "H. Maria Goretti, maagd en martelares", wiki: "Maria_Goretti", color: "red", rank: "Vrije gedachtenis", note: "Jonge Italiaanse martelares (1902), patroonheilige van de jeugd." },
       "07-09": { date: "9 jul", title: "HH. Martelaren van Gorcum", wiki: "Martyrs_of_Gorkum", color: "red", rank: "Feest", note: "Negentien priesters en religieuzen die in 1572 stierven voor hun trouw aan het katholiek geloof en de paus." },
-      "07-11": { date: "11 jul", title: "H. Benedictus, abt, patroon van Europa", wiki: "Benedict_of_Nursia", color: "white", rank: "Feest", note: "Stichter van de Benedictijnen ('Ora et labora') en patroon van Europa." },
-      "07-13": { date: "13 jul", title: "H. Hendrik, keizer", wiki: "Henry_II,_Holy_Roman_Emperor", color: "white", rank: "Vrije gedachtenis", note: "Keizer Hendrik II (11e eeuw)." },
-      "07-14": { date: "14 jul", title: "H. Camillus de Lellis, priester", wiki: "Camillus_de_Lellis", color: "white", rank: "Vrije gedachtenis", note: "Patroon van zieken en verpleegkundigen (16e eeuw)." },
-      "07-15": { date: "15 jul", title: "H. Bonaventura, bisschop en kerkleraar", wiki: "Bonaventure", color: "white", rank: "Verplichte gedachtenis", note: "Franciscaanse theoloog en generaal-overste (13e eeuw)." },
-      "07-16": { date: "16 jul", title: "O.L. Vrouw van de berg Karmel", wiki: "Our_Lady_of_Mount_Carmel", color: "white", rank: "Vrije gedachtenis", note: "Feest van de Karmelietenorde en het scapulier." },
-      "07-21": { date: "21 jul", title: "H. Laurentius van Brindisi, priester en kerkleraar", wiki: "Lawrence_of_Brindisi", color: "white", rank: "Vrije gedachtenis", note: "Kapucijner prediker en kerkleraar (16e-17e eeuw)." },
       "07-22": { date: "22 jul", title: "H. Maria Magdalena", wiki: "Mary_Magdalene", color: "white", rank: "Feest", note: "Eerste getuige van de verrijzenis van Christus bij het lege graf." },
-      "07-23": { date: "23 jul", title: "H. Birgitta van Zweden, patrones van Europa", wiki: "Bridget_of_Sweden", color: "white", rank: "Feest", note: "Mystica, stichteres van de Birgittinessen en medepatrones van Europa." },
-      "07-24": { date: "24 jul", title: "H. Sharbel Makhlouf, priester", wiki: "Charbel_Makhlouf", color: "white", rank: "Vrije gedachtenis", note: "Libanese maronitische monnik en kluizenaar (19e eeuw)." },
-      "07-25": { date: "25 jul", title: "H. Jakobus, apostel", wiki: "James_the_Great", color: "red", rank: "Feest", note: "Apostel van Christus, wiens graf in Santiago de Compostela vereerd wordt." },
-      "07-26": { date: "26 jul", title: "HH. Joachim en Anna, ouders van de H. Maagd Maria", wiki: "Saint_Anne", color: "white", rank: "Verplichte gedachtenis", note: "Grootouders van Jezus en patronen van grootouders." },
-      "07-29": { date: "29 jul", title: "HH. Marta, Maria en Lazarus", wiki: "Martha", color: "white", rank: "Verplichte gedachtenis", note: "Vrienden van Jezus uit Betanië." },
-      "07-31": { date: "31 jul", title: "H. Ignatius van Loyola, priester", wiki: "Ignatius_of_Loyola", color: "white", rank: "Verplichte gedachtenis", note: "Stichter van de Sociëteit van Jezus (Jezuïeten) en schrijver van de Geestelijke Oefeningen." },
-      "08-01": { date: "1 aug", title: "H. Alfonsus van Liguori, bisschop en kerkleraar", wiki: "Alphonsus_Liguori", color: "white", rank: "Verplichte gedachtenis", note: "Stichter van de Redemptoristen en moraaltheoloog (18e eeuw)." },
-      "08-04": { date: "4 aug", title: "H. Johannes Maria Vianney (Pastoor van Ars)", wiki: "John_Vianney", color: "white", rank: "Verplichte gedachtenis", note: "Patroonheilige van alle parochiepriesters (19e eeuw)." },
-      "08-06": { date: "6 aug", title: "Gedaanteverandering van de Heer", wiki: "Transfiguration_of_Jesus", color: "white", rank: "Feest", note: "Verheerlijking van Jezus op de berg Tabor in aanwezigheid van Mozes en Elia." },
-      "08-08": { date: "8 aug", title: "H. Dominicus, priester", wiki: "Saint_Dominic", color: "white", rank: "Verplichte gedachtenis", note: "Stichter van de Orde der Predikheren (Dominicanen)." },
-      "08-09": { date: "9 aug", title: "H. Teresia Benedicta van het Kruis (Edith Stein)", wiki: "Edith_Stein", color: "red", rank: "Feest", note: "Karmelites, filosofe, martelares in Auschwitz (1942) en medepatrones van Europa." },
-      "08-10": { date: "10 aug", title: "H. Laurentius, diaken en martelaar", wiki: "Lawrence_of_Rome", color: "red", rank: "Feest", note: "Romeinse diaken en martelaar (258)." },
-      "08-11": { date: "11 aug", title: "H. Clara van Assisi, maagd", wiki: "Clare_of_Assisi", color: "white", rank: "Verplichte gedachtenis", note: "Volgelinge van Sint-Franciscus en stichteres van de Clarissen." },
-      "08-14": { date: "14 aug", title: "H. Maximiliaan Maria Kolbe, priester en martelaar", wiki: "Maximilian_Kolbe", color: "red", rank: "Verplichte gedachtenis", note: "Poolse franciscaan die in Auschwitz zijn leven gaf voor een medegevangene (1941)." },
       "08-15": { date: "15 aug", title: "Maria Tenhemelopneming", wiki: "Assumption_of_Mary", color: "white", rank: "Hoogfeest", note: "Hoogfeest van de opneming van de Maagd Maria met ziel en lichaam in de hemelse heerlijkheid." },
-      "08-16": { date: "16 aug", title: "H. Stefanus van Hongarije / H. Rochus", wiki: "Stephen_I_of_Hungary", color: "white", rank: "Vrije gedachtenis", note: "Eerste christelijke koning van Hongarije (11e eeuw)." },
-      "08-20": { date: "20 aug", title: "H. Bernardus van Clairvaux, abt en kerkleraar", wiki: "Bernard_of_Clairvaux", color: "white", rank: "Verplichte gedachtenis", note: "Cisterciënzer abt, mysticus en kerkleraar (12e eeuw)." },
-      "08-21": { date: "21 aug", title: "H. Pius X, paus", wiki: "Pope_Pius_X", color: "white", rank: "Verplichte gedachtenis", note: "Paus van de veelvuldige heilige Communie en kerkmuziek (1903-1914)." },
-      "08-22": { date: "22 aug", title: "Maria Koningin", wiki: "Queenship_of_Mary", color: "white", rank: "Verplichte gedachtenis", note: "Octaafdag van Maria Tenhemelopneming." },
-      "08-23": { date: "23 aug", title: "H. Rosa van Lima, maagd", wiki: "Rose_of_Lima", color: "white", rank: "Vrije gedachtenis", note: "Eerste heilige van het Amerikaanse continent (Peru, 17e eeuw)." },
-      "08-24": { date: "24 aug", title: "H. Bartolomeüs, apostel", wiki: "Bartholomew_the_Apostle", color: "red", rank: "Feest", note: "Apostel van Jezus (ook Natanaël genoemd)." },
-      "08-25": { date: "25 aug", title: "H. Lodewijk IX, koning", wiki: "Louis_IX_of_France", color: "white", rank: "Vrije gedachtenis", note: "Koning van Frankrijk en tertiaris van Sint-Franciscus (13e eeuw)." },
-      "08-27": { date: "27 aug", title: "H. Monica", wiki: "Saint_Monica", color: "white", rank: "Verplichte gedachtenis", note: "Moeder van de H. Augustinus, voorbeeld van volhardend gebed." },
-      "08-28": { date: "28 aug", title: "H. Augustinus, bisschop en kerkleraar", wiki: "Augustine_of_Hippo", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Hippo, groot kerkvader en schrijver van de Belijdenissen." },
-      "08-29": { date: "29 aug", title: "Marteldood van de H. Johannes de Doper", wiki: "Beheading_of_John_the_Baptist", color: "red", rank: "Verplichte gedachtenis", note: "Gedachtenis van de onthoofding van de Voorloper van Christus." },
-      "09-03": { date: "3 sep", title: "H. Gregorius de Grote, paus en kerkleraar", wiki: "Pope_Gregory_I", color: "white", rank: "Verplichte gedachtenis", note: "Paus en kerkvader (6e eeuw), naamgever van het gregoriaans." },
-      "09-08": { date: "8 sep", title: "Maria Geboorte", wiki: "Nativity_of_Mary", color: "white", rank: "Feest", note: "Feest van de geboorte van de Heilige Maagd Maria." },
-      "09-09": { date: "9 sep", title: "H. Petrus Claver, priester", wiki: "Peter_Claver", color: "white", rank: "Vrije gedachtenis", note: "Jezuïet en beschermer van de slaven in Cartagena (17e eeuw)." },
-      "09-12": { date: "12 sep", title: "Allerheiligste Naam van Maria", wiki: "Holy_Name_of_Mary", color: "white", rank: "Vrije gedachtenis", note: "Feest ter ere van de naam van de Moeder Gods." },
-      "09-13": { date: "13 sep", title: "H. Johannes Chrysostomus, bisschop en kerkleraar", wiki: "John_Chrysostom", color: "white", rank: "Verplichte gedachtenis", note: "Patriarch van Constantinopel ('Guldenmond', 4e-5e eeuw)." },
-      "09-14": { date: "14 sep", title: "Kruisverheffing", wiki: "Feast_of_the_Cross", color: "red", rank: "Feest", note: "Verering van het Heilig Kruis van onze Verlosser Jezus Christus." },
-      "09-15": { date: "15 sep", title: "O.L. Vrouw van Smarten", wiki: "Our_Lady_of_Sorrows", color: "white", rank: "Verplichte gedachtenis", note: "Gedachtenis van het medelijden van Maria onder het kruis van haar Zoon." },
-      "09-16": { date: "16 sep", title: "HH. Cornelius, paus, en Cyprianus, bisschop, martelaren", wiki: "Cyprian", color: "red", rank: "Verplichte gedachtenis", note: "Bisschoppen en martelaren uit de 3e eeuw." },
-      "09-17": { date: "17 sep", title: "H. Hildegard van Bingen / H. Lambertus, bisschop", wiki: "Hildegard_of_Bingen", color: "white", rank: "Vrije gedachtenis", note: "Mystica en kerklerares; H. Lambertus is patroon van Maastricht en Luik." },
-      "09-21": { date: "21 sep", title: "H. Matteüs, apostel en evangelist", wiki: "Matthew_the_Apostle", color: "red", rank: "Feest", note: "Tollenaarsapostel en schrijver van het eerste evangelie." },
-      "09-23": { date: "23 sep", title: "H. Pius van Pietrelcina (Pater Pio), priester", wiki: "Padre_Pio", color: "white", rank: "Verplichte gedachtenis", note: "Italiaanse kapucijn, biechtvader en drager van de wondtekenen (1887-1968)." },
-      "09-26": { date: "26 sep", title: "HH. Cosmas en Damianus, martelaren", wiki: "Saints_Cosmas_and_Damian", color: "red", rank: "Vrije gedachtenis", note: "Tweelingbroers, artsen en martelaren, patronen van artsen en apothekers." },
-      "09-27": { date: "27 sep", title: "H. Vincentius a Paulo, priester", wiki: "Vincent_de_Paul", color: "white", rank: "Verplichte gedachtenis", note: "Apostel van de naastenliefde en stichter van de Lazaristen (17e eeuw)." },
       "09-29": { date: "29 sep", title: "HH. Michaël, Gabriël en Rafaël, aartsengelen", wiki: "Michael_(archangel)", color: "white", rank: "Feest", note: "Feest van de drie in de Heilige Schrift bij naam genoemde aartsengelen." },
-      "09-30": { date: "30 sep", title: "H. Hiëronymus, priester en kerkleraar", wiki: "Jerome", color: "white", rank: "Verplichte gedachtenis", note: "Kerkvader die de Heilige Schrift in het Latijn vertaalde (Vulgaat)." },
-      "10-01": { date: "1 okt", title: "H. Bavo, patroon van het bisdom / H. Teresia van Lisieux", wiki: "Saint_Bavo", color: "white", rank: "Hoogfeest", note: "Patroonheilige van het Bisdom Haarlem-Amsterdam en van de kathedrale basiliek." },
-      "10-02": { date: "2 okt", title: "HH. Engelbewaarders", wiki: "Guardian_angel", color: "white", rank: "Verplichte gedachtenis", note: "Gedachtenis van de engelen die God ons als beschermers terzijde stelt." },
+      "10-01": { date: "1 okt", title: "H. Bavo, patroon van het bisdom", wiki: "Saint_Bavo", color: "white", rank: "Hoogfeest", note: "Patroonheilige van het Bisdom Haarlem-Amsterdam en van de kathedrale basiliek." },
       "10-04": { date: "4 okt", title: "H. Franciscus van Assisi, kloosterstichter", wiki: "Francis_of_Assisi", color: "white", rank: "Verplichte gedachtenis", note: "Stichter van de minderbroeders (franciscanen), bekend om zijn eenvoud en liefde voor de schepping." },
-      "10-05": { date: "5 okt", title: "H. Faustina Kowalska, maagd", wiki: "Faustina_Kowalska", color: "white", rank: "Vrije gedachtenis", note: "Poolse kloosterlinge en apostel van de Goddelijke Barmhartigheid (1905-1938)." },
-      "10-07": { date: "7 okt", title: "O.L. Vrouw van de Rozenkrans", wiki: "Our_Lady_of_the_Rosary", color: "white", rank: "Verplichte gedachtenis", note: "Feest ter ere van het rozenkransgebed." },
-      "10-11": { date: "11 okt", title: "H. Johannes XXIII, paus", wiki: "Pope_John_XXIII", color: "white", rank: "Vrije gedachtenis", note: "Paus van het Tweede Vaticaans Concilie (1958-1963)." },
-      "10-15": { date: "15 okt", title: "H. Teresia van Avila, maagd en kerklerares", wiki: "Teresa_of_%C3%81vila", color: "white", rank: "Verplichte gedachtenis", note: "Spaanse karmelites, mystica en kerklerares (16e eeuw)." },
-      "10-17": { date: "17 okt", title: "H. Ignatius van Antiochië, bisschop en martelaar", wiki: "Ignatius_of_Antioch", color: "red", rank: "Verplichte gedachtenis", note: "Bisschop en martelaar uit de 2e eeuw, schrijver van zeven beroemde brieven." },
-      "10-18": { date: "18 okt", title: "H. Lucas, evangelist", wiki: "Luke_the_Evangelist", color: "red", rank: "Feest", note: "Arts, schrijver van het derde evangelie en de Handelingen der Apostelen." },
-      "10-22": { date: "22 okt", title: "H. Johannes Paulus II, paus", wiki: "Pope_John_Paul_II", color: "white", rank: "Vrije gedachtenis", note: "Paus van 1978 tot 2005, bezocht Nederland in 1985." },
-      "10-28": { date: "28 okt", title: "HH. Simon en Judas, apostelen", wiki: "Jude_the_Apostle", color: "red", rank: "Feest", note: "Feest van twee apostelen van Jezus." },
       "11-01": { date: "1 nov", title: "Allerheiligen", wiki: "All_Saints'_Day", color: "white", rank: "Hoogfeest", note: "Feest van alle bekende en onbekende heiligen in de hemel." },
-      "11-02": { date: "2 nov", title: "Allerzielen", wiki: "All_Souls%27_Day", color: "violet", rank: "Gedachtenis", note: "Gebedsdag voor alle overleden gelovigen." },
-      "11-03": { date: "3 nov", title: "H. Martinus de Porres / H. Hubertus, bisschop", wiki: "Martin_de_Porres", color: "white", rank: "Vrije gedachtenis", note: "Martinus de Porres was dominicaan in Lima; H. Hubertus is apostel van de Ardennen." },
-      "11-04": { date: "4 nov", title: "H. Carolus Borromeus, bisschop", wiki: "Charles_Borromeo", color: "white", rank: "Verplichte gedachtenis", note: "Aartsbisschop van Milaan en hervormer na het Concilie van Trente." },
       "11-07": { date: "7 nov", title: "H. Willibrord, bisschop", wiki: "Willibrord", color: "white", rank: "Feest", note: "Geloofsverkondiger van onze streken en eerste bisschop van Utrecht." },
-      "11-09": { date: "9 nov", title: "Kerkwijding van de Basiliek van Lateranen", wiki: "Archbasilica_of_Saint_John_Lateran", color: "white", rank: "Feest", note: "Feest van de kathedraal van de paus als bisschop van Rome." },
-      "11-10": { date: "10 nov", title: "H. Leo de Grote, paus en kerkleraar", wiki: "Pope_Leo_I", color: "white", rank: "Verplichte gedachtenis", note: "Paus en kerkvader (5e eeuw)." },
       "11-11": { date: "11 nov", title: "H. Martinus (Sint-Maarten), bisschop", wiki: "Martin_of_Tours", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Tours, beroemd om het delen van zijn mantel met een bedelaar." },
-      "11-12": { date: "12 nov", title: "H. Josafat, bisschop en martelaar", wiki: "Josaphat_Kuntsevych", color: "red", rank: "Verplichte gedachtenis", note: "Bisschop en martelaar voor de eenheid van de Kerk (1623)." },
-      "11-15": { date: "15 nov", title: "H. Albertus de Grote, bisschop en kerkleraar", wiki: "Albertus_Magnus", color: "white", rank: "Vrije gedachtenis", note: "Dominicaan, natuuronderzoeker en leermeester van Thomas van Aquino." },
       "11-17": { date: "17 nov", title: "H. Elisabeth van Hongarije, kloosterlinge", wiki: "Elizabeth_of_Hungary", color: "white", rank: "Verplichte gedachtenis", note: "Vorstin die haar leven wijdde aan de zorg voor zieken en armen." },
-      "11-21": { date: "21 nov", title: "Opdracht van de H. Maagd Maria", wiki: "Presentation_of_Mary", color: "white", rank: "Verplichte gedachtenis", note: "Gedachtenis van de toewijding van Maria aan God in de tempel." },
-      "11-22": { date: "22 nov", title: "H. Cecilia, maagd en martelares", wiki: "Saint_Cecilia", color: "red", rank: "Verplichte gedachtenis", note: "Romeinse martelares, patrones van kerkmuziek, koren en musici." },
-      "11-24": { date: "24 nov", title: "HH. Andreas Dung-Lac en gezellen, martelaren", wiki: "Vietnamese_Martyrs", color: "red", rank: "Verplichte gedachtenis", note: "Martelaren van Vietnam (17e-19e eeuw)." },
-      "11-25": { date: "25 nov", title: "H. Catharina van Alexandrië, maagd en martelares", wiki: "Catherine_of_Alexandria", color: "red", rank: "Vrije gedachtenis", note: "Martelares en patrones van filosofen en studenten." },
       "11-30": { date: "30 nov", title: "H. Andreas, apostel", wiki: "Andrew_the_Apostle", color: "red", rank: "Feest", note: "Eerstgeroepen apostel van Jezus en broer van Simon Petrus." },
       "12-03": { date: "3 dec", title: "H. Franciscus Xaverius, priester", wiki: "Francis_Xavier", color: "white", rank: "Verplichte gedachtenis", note: "Medestichter van de jezuïeten en groot missionaris in Azië (India en Japan)." },
-      "12-04": { date: "4 dec", title: "H. Johannes van Damascus, priester en kerkleraar / H. Barbara", wiki: "John_of_Damascus", color: "violet", rank: "Vrije gedachtenis", note: "Syrische monnik en theoloog (8e eeuw), verdediger van de verering van heilige iconen." },
+      "12-04": { date: "4 dec", title: "H. Johannes van Damascus, priester en kerkleraar", wiki: "John_of_Damascus", color: "violet", rank: "Vrije gedachtenis", note: "Syrische monnik en theoloog (8e eeuw), verdediger van de verering van heilige iconen." },
       "12-06": { date: "6 dec", title: "H. Nicolaas, bisschop", wiki: "Saint_Nicholas", color: "violet", rank: "Vrije gedachtenis", note: "Bisschop van Myra (4e eeuw), bekend om zijn naastenliefde en zorg voor kinderen en armen." },
       "12-07": { date: "7 dec", title: "H. Ambrosius, bisschop en kerkleraar", wiki: "Ambrose", color: "white", rank: "Verplichte gedachtenis", note: "Bisschop van Milaan (4e eeuw), kerkvader en leermeester die de H. Augustinus doopte." },
       "12-08": { date: "8 dec", title: "Onbevlekte Ontvangenis van de H. Maagd Maria", wiki: "Immaculate_Conception", color: "white", rank: "Hoogfeest", note: "Hoogfeest ter ere van Maria, die vanaf het eerste ogenblik van haar bestaan gevrijwaard bleef van de erfzonde." },
-      "12-09": { date: "9 dec", title: "H. Juan Diego Cuauhtlatoatzin", wiki: "Juan_Diego", color: "white", rank: "Vrije gedachtenis", note: "Ziener aan wie O.L. Vrouw van Guadalupe verscheen in Mexico (1531)." },
-      "12-12": { date: "12 dec", title: "O.L. Vrouw van Guadalupe", wiki: "Our_Lady_of_Guadalupe", color: "white", rank: "Vrije gedachtenis", note: "Patrones van heel Amerika." },
       "12-13": { date: "13 dec", title: "H. Lucia, maagd en martelares", wiki: "Saint_Lucy", color: "red", rank: "Verplichte gedachtenis", note: "Martelares uit Syracuse (Sicilië, 304), wier naam 'licht' betekent." },
       "12-14": { date: "14 dec", title: "H. Johannes van het Kruis, priester en kerkleraar", wiki: "John_of_the_Cross", color: "white", rank: "Verplichte gedachtenis", note: "Spaanse karmeliet, mysticus en hervormer samen met de H. Teresia van Avila." },
-      "12-21": { date: "21 dec", title: "H. Petrus Canisius, priester en kerkleraar", wiki: "Peter_Canisius", color: "white", rank: "Vrije gedachtenis", note: "Eerste Nederlandse jezuïet, geboren in Nijmegen (1521-1597)." },
       "12-25": { date: "25 dec", title: "Geboorte van de Heer – Kerstmis", wiki: "Nativity_of_Jesus", color: "white", rank: "Hoogfeest", note: "Hoogfeest van de menswording van Jezus Christus te Betlehem." },
       "12-26": { date: "26 dec", title: "H. Stefanus, eerste martelaar", wiki: "Saint_Stephen", color: "red", rank: "Feest", note: "Een van de zeven eerste diakens van Jeruzalem en de eerste martelaar van de Kerk." },
       "12-27": { date: "27 dec", title: "H. Johannes, apostel en evangelist", wiki: "John_the_Apostle", color: "white", rank: "Feest", note: "De leerling die Jezus liefhad, schrijver van het vierde evangelie." },
-      "12-28": { date: "28 dec", title: "HH. Onnozele Kinderen, martelaren", wiki: "Massacre_of_the_Innocents", color: "red", rank: "Feest", note: "Gedachtenis van de jonge kinderen van Betlehem die door koning Herodes werden gedood." },
-      "12-29": { date: "29 dec", title: "H. Thomas Becket, bisschop en martelaar", wiki: "Thomas_Becket", color: "red", rank: "Vrije gedachtenis", note: "Aartsbisschop van Canterbury, vermoord in zijn kathedraal (1170)." },
-      "12-31": { date: "31 dec", title: "H. Silvester I, paus", wiki: "Pope_Sylvester_I", color: "white", rank: "Vrije gedachtenis", note: "Paus ten tijde van keizer Constantijn (4e eeuw)." }
+      "12-28": { date: "28 dec", title: "HH. Onnozele Kinderen, martelaren", wiki: "Massacre_of_the_Innocents", color: "red", rank: "Feest", note: "Gedachtenis van de jonge kinderen van Betlehem die door koning Herodes werden gedood." }
     };
 
     const SEASON_WIKI_FALLBACK = {
@@ -2553,7 +2796,6 @@
         .catch(function() {});
     }
 
-    /* Render de 7-daagse of 28-daagse horizontale rail tussen cirkel en onderste blokken */
     function renderUpcomingDaysRail() {
       const grid = document.getElementById("upcoming-days-grid");
       const label = document.getElementById("rail-heading-label");
@@ -3227,6 +3469,7 @@
         visibleItems.forEach(function(f) {
           const httpsUrl = httpsBase + f.file;
           const summary = liveData && liveData.feeds ? liveData.feeds[f.file] : null;
+          const parishMeta = PARISH_OPTIONS.find(function(p) { return p.id === f.parishId; });
 
           let pillHtml = "";
           if (summary) {
@@ -3237,28 +3480,70 @@
             }
           }
 
+          const thumbHtml = parishMeta
+            ? '<div class="church-thumb"><img id="card-thumb-' + f.parishId + '" src="' + FALLBACK_CHURCH_SVG + '" alt="' + f.name + '" onerror="this.onerror=null; this.src=\'' + FALLBACK_CHURCH_SVG + '\';"></div>'
+            : '';
+
           const extraClass = f.featured ? " featured" : (f.liturgyFeed ? " liturgy-feed" : "");
           const div = document.createElement("div");
           div.className = "card" + extraClass;
           div.innerHTML =
-            '<div class="church-info">' +
-              '<span class="church-name">' + f.name + '</span>' +
-              '<span class="church-address">' + f.address + '</span>' +
-              pillHtml +
+            '<div class="church-card-left">' +
+              thumbHtml +
+              '<div class="church-info">' +
+                '<span class="church-name">' + f.name + '</span>' +
+                '<span class="church-address">' + f.address + '</span>' +
+                pillHtml +
+              '</div>' +
             '</div>' +
             '<div class="actions">' +
               '<button type="button" class="btn-action secondary" onclick="copyLink(\'' + httpsUrl + '\', this)">Kopieer link</button>' +
               '<a class="btn" href="' + httpsUrl + '" download="' + f.file + '">Download .ics</a>' +
             '</div>';
           groupSection.appendChild(div);
+
+          if (parishMeta) {
+            fetchChurchPhoto(parishMeta, function(url) {
+              const img = document.getElementById("card-thumb-" + f.parishId);
+              if (img) img.src = url;
+            });
+          }
         });
 
         list.appendChild(groupSection);
       });
     }
 
+    function renderKoorschoolSection(eventsList) {
+      const grid = document.getElementById("koorschool-grid");
+      if (!grid) return;
+
+      const items = (eventsList && eventsList.length > 0) ? eventsList : DEFAULT_KOORSCHOOL_EVENTS;
+      grid.innerHTML = items.map(function(ev) {
+        const googleCalUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+          "&text=" + encodeURIComponent("Koorschool Haarlem: " + ev.title) +
+          "&dates=" + ev.iso_date.replace(/-/g, "") + "/" + ev.iso_date.replace(/-/g, "") +
+          "&location=" + encodeURIComponent(ev.location || "Kathedrale Basiliek St. Bavo, Haarlem") +
+          "&details=" + encodeURIComponent((ev.summary || "") + "\nBron: " + (ev.url || "https://www.koorschoolhaarlem.nl/agenda/"));
+
+        return '<article class="koorschool-card">' +
+          '<div>' +
+            '<div class="koorschool-date">' + ev.date + '</div>' +
+            '<h3 class="koorschool-event-title">' + ev.title + '</h3>' +
+            '<div class="koorschool-location">' + (ev.location || "Kathedrale Basiliek St. Bavo, Haarlem") + '</div>' +
+            '<div class="koorschool-summary">' + (ev.summary || "") + '</div>' +
+          '</div>' +
+          '<div class="koorschool-card-footer">' +
+            '<a href="' + googleCalUrl + '" target="_blank" rel="noopener">+ Zet in agenda</a>' +
+            '<a href="' + (ev.url || "https://www.koorschoolhaarlem.nl/agenda/") + '" target="_blank" rel="noopener">Meer info &rarr;</a>' +
+          '</div>' +
+        '</article>';
+      }).join("");
+    }
+
     loadSavedParishes();
     renderParishChips();
+    renderSelectedChurchesGallery();
 
     allSaintsRegistry = buildDefaultSaintsList();
     renderSaintsList(getUpcomingFiveSaints(allSaintsRegistry), false);
@@ -3266,6 +3551,7 @@
     fetchDayFromApi(selectedDate);
     renderSelectedDayView();
     renderCards(null);
+    renderKoorschoolSection(null);
 
     fetch("gebeden.json?t=" + Date.now())
       .then(function(r) { return r.ok ? r.json() : null; })
@@ -3313,6 +3599,10 @@
           });
           allSaintsRegistry = merged;
           filterSaintsList(document.getElementById("saints-search").value);
+        }
+
+        if (data.koorschool_events && data.koorschool_events.length > 0) {
+          renderKoorschoolSection(data.koorschool_events);
         }
 
         renderUpcoming(data);
