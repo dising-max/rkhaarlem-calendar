@@ -1239,7 +1239,7 @@
           <span><strong>Officiële bronnen:</strong></span>
           <div style="display:flex; gap:12px; flex-wrap:wrap;">
             <a href="https://getijden.kdoc.nl/" target="_blank" rel="noopener">Getijdengebed (NL) &rarr;</a>
-            <a href="https://www.kerknet.be/liturgie-van-de-dag" target="_blank" rel="noopener">Lezingen van de dag (NL) &rarr;</a>
+            <a href="https://universalis.com/Europe/mass.htm" target="_blank" rel="noopener">Mislezingen van de dag &rarr;</a>
             <a href="https://universalis.com/la/" target="_blank" rel="noopener">Liturgia Horarum (Latijn) &rarr;</a>
           </div>
         </div>
@@ -1864,9 +1864,9 @@
         if (parts.length > 0) {
           const bibleQuery = encodeURIComponent(rds.gospel || rds.first);
           readingsHtml = '<div class="ordo-readings"><strong>Mislezingen:</strong> ' + parts.join(" &bull; ") +
-            ' <a href="https://www.debijbel.nl/bijbel/NBV21/' + bibleQuery + '" target="_blank" rel="noopener">Lees in Bijbel &rarr;</a></div>';
+            ' <a href="https://www.debijbel.nl/bijbel/zoeken?q=' + bibleQuery + '" target="_blank" rel="noopener">Lees in Bijbel &rarr;</a></div>';
         } else {
-          readingsHtml = '<div class="ordo-readings"><a href="https://www.kerknet.be/liturgie-van-de-dag" target="_blank" rel="noopener">Bekijk de mislezingen van vandaag &rarr;</a></div>';
+          readingsHtml = '<div class="ordo-readings"><a href="https://universalis.com/Europe/mass.htm" target="_blank" rel="noopener">Bekijk de mislezingen van vandaag &rarr;</a></div>';
         }
 
         ordoStrip.innerHTML = pillsHtml + readingsHtml;
