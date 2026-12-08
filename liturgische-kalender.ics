@@ -75,7 +75,7 @@ UID:liturgy-20270830@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261222
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit het 1e boek Samuël 1\,24-28.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,46-56.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria van de Advent (Paars)
 UID:liturgy-20261222@rkhaarlem.nl
 END:VEVENT
@@ -1670,6 +1670,12 @@ SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270302@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271207
+DESCRIPTION:Liturgische dag: H. Ambrosius\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Ambrosius\, bisschop en kerkleraar (Wit)
+UID:liturgy-20271207@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271112
 DESCRIPTION:Liturgische dag: H. Josafat\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Josafat\, bisschop en martelaar (Rood)
@@ -2106,12 +2112,6 @@ DTSTART;VALUE=DATE:20270815
 DESCRIPTION:Liturgische dag: Maria Tenhemelopneming\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Hoogfeest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Maria Tenhemelopneming (Wit)
 UID:liturgy-20270815@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261207
-DESCRIPTION:Liturgische dag: H. Ambrosius\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 35\,1-10.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 5\,17-26.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:H. Ambrosius\, bisschop en kerkleraar (Wit)
-UID:liturgy-20261207@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270720

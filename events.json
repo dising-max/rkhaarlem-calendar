@@ -1,11 +1,6 @@
 {
-  "updated_at": "07-12-2026 om 08:43 uur",
+  "updated_at": "08-12-2026 om 08:26 uur",
   "upcoming": [
-    {
-      "title": "H. Mis St. Bavo",
-      "time": "ma 7 dec, 09:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
     {
       "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
       "time": "di 8 dec, 19:00 uur",
@@ -60,13 +55,18 @@
       "title": "- Moeder van de Verlosser Haarlem Schalkwijk",
       "time": "zo 13 dec, 10:00 uur",
       "location": "Moeder van de Verlosser"
+    },
+    {
+      "title": "Heilige Mis Derde zondag van de advent",
+      "time": "zo 13 dec, 11:00 uur",
+      "location": "St. Josephkerk"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
       "count": 185,
-      "next_title": "H. Mis St. Bavo",
-      "next_time": "ma 7 dec, 09:00 uur"
+      "next_title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "next_time": "di 8 dec, 19:00 uur"
     },
     "english-mass.ics": {
       "count": 12,
@@ -75,8 +75,8 @@
     },
     "st-bavo-kathedraal.ics": {
       "count": 100,
-      "next_title": "H. Mis St. Bavo",
-      "next_time": "ma 7 dec, 09:00 uur"
+      "next_title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "next_time": "di 8 dec, 19:00 uur"
     },
     "st-joseph.ics": {
       "count": 40,
@@ -115,28 +115,11 @@
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "H. Ambrosius, bisschop en kerkleraar (Wit)",
+      "next_title": "Onbevlekte Ontvangenis van de H. Maagd Maria (Wit)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
   "ordo_days": {
-    "2026-12-07": {
-      "fasting": "",
-      "gloria": false,
-      "credo": false,
-      "readings": {
-        "first": "Uit profeet Jesaja 35,1-10.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 5,17-26."
-      },
-      "reading_texts": {
-        "first": "Zo spreekt de Heer: Woestijn en steppe zullen zich verheugen, jubelen en bloeien de dorre vlakte.\nPronken zal zij met de lelies, van blijdschap jubelen en juichen.  De glorie van de Libanon valt haar ten deel,\nde luister van Karmel en Sjaron. Zij zullen de glorie van de Heer aanschouwen, de luister van onze God.\nMaak slappe handen sterk, geef kracht knikkende knieën.\nSpreekt tot allen die de moed verloren hebben: Vat moed en vreest niet: Uw God komt\nom de wraak te voltrekken, God komt om te vergelden en om u te redden.\nDan gaan de ogen van blinden weer open en zullen de oren van de doven geopend worden.\nDe lamme zal springen als herten en jubelen de tong van de stomme.  Ja, in de steppe zullen beken ontspringen, rivieren in de woestijn.\nDe dorre vlakte wordt een vijver, het dorstige land één waterbron.\nEn op de plaats waar de jakhalzen huisden zullen biezen groeien en groen riet.\nEen hoge, gebaande weg zal daar lopen, die de heiligen weg zal heten. Geen onreine betreedt die weg en de dwazen dwalen er niet.\nEr zal geen leeuw te bekennen zijn en wilde dieren komen er niet, maar vrijgekochten zullen die weg begaan.\nEn degene die verlost door de Heer verlost zijn, zullen erover terugkeren.  Jubelend komen zij naar de Sion,\nhun hoofden omgeven met eeuwige vreugde. Zij zullen vreugde verkrijgen en blijdschap, en pijn en gejammer nemen de vlucht.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Aanhoren wil ik wat God ons zegt.\nDe Heer spreekt woorden van vrede.\nVoor wie Hem eren is zijn hulp nabij:\nzijn glorie komt wonen in ons land.\nTrouw en waarheid omhelzen elkaar,\nrecht en vrede begroeten elkaar met een kus.\nUit de aarde bloeit de waarheid op,\nhet recht ziet uit de hemel toe.\nDe Heer geeft al het goede:\nons land zal vruchten geven.\nHet recht gaat voor God uit\nen baant voor Hem de weg.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "Toen Jezus op zekere dag onderricht gaf, zaten er ook Farizeeën en wetgeleerden bij, die gekomen waren uit alle plaatsen van Galilea en Judea en uit Jeruzalem. En de kracht des Heren deed Hem genezingen verrichten.\nOp dat ogenblik kwamen er enige mannen aan die op een bed een verlamde man met zich meedroegen. Zij trachtten hem binnen te brengen en voor Jezus neer te leggen.\nMaar omdat ze vanwege de menigte geen weg vonden waarlangs ze hem konden binnenbren­gen, gingen ze het dak op en lieten hem met bed en al door een opening in het tegeldak midden tussen het volk zakken, voor de voeten van Jezus.\nToen Jezus hun geloof zag, zei Hij: 'Vriend, uw zonden zijn u vergeven.'\nMaar de schriftgeleerden en Farizee­ën vroegen zich af: 'Wat is dat voor iemand, die zo gods­lasterlijk spreekt?' Wie anders kan zonden vergeven dan God alleen?'\nJezus wist, dat zij zo redeneerden en sprak tot hen: 'Wat redeneert gij toch bij uzelf?\nWat is gemakkelij­ker te zeggen: uw zonden zijn u vergeven; of te zeggen: sta op en loop?\nWelnu, opdat ge zult weten, dat de Mensenzoon macht heeft op aarde zonden te verge­ven - en nu sprak Hij tot de lamme -: Ik zeg u, sta op, neem uw bed op en ga naar huis.'\nOnmiddellijk stond hij voor aller ogen op, nam het bed waarop hij gelegen had mee en ging God verheerlijkend naar huis.\nIedereen stond er versteld van en ze verheerlijkten God; vol ontzag zeiden zij: 'Wij zijn vandaag van ongehoorde dingen getuigen geweest.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-08": {
       "fasting": "",
       "gloria": true,
@@ -377,17 +360,26 @@
       },
       "collect_la": "",
       "collect_title": ""
+    },
+    "2026-12-22": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit het 1e boek Samuël 1,24-28.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1,46-56."
+      },
+      "reading_texts": {
+        "first": "In die dagen nam Hanna Samuel mee naar Silo met een driejarige stier, een efa meel en een zak wijn.\nZe slachtten de stier en brachten de jongen naar Eli.\nDaar zei Hanna: ‘Neem me niet kwalijk, heer, zo waar u leeft, ik ben de vrouw die destijds hier bij u tot de Heer heeft gebeden.\nOm deze zoon heb ik gebeden, en de Heer heeft mij gegeven waar ik om heb gevraagd.\nNu geef ik hem op mijn beurt aan de Heer, voor alle dagen die hem gegeven zijn.’ Toen knielde Eli voor de Heer,\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "De Heer doet mijn hart van vreugde slaan\nmijn God heeft mijn hoofd omhoog geheven.\nNu sta ik mijn medebedingers te woord\nomdat ik zijn bijstand geniet.\nDe bogen der dapperen worden gebroken\nde zwakken worden met kracht omgord.\nDe rijken moeten hun brood gaan verdienen\ndie honger leed hoeft geen werk meer te doen\nDe kinderloze baart er zeven,\nde schoot van de moeder verdort.\nDe Heer beschikt over sterven en leven,\nHij leidt naar de dood en roept weer terug.\nDe Heer schenkt armoede evenals rijkdom\nvernedering brengt Hij en eer.\nHij de onmachtige uit het stof\nverheft uit het vuil de geringe;\nHij geeft hem een zetel onder de vorsten.\nWant Hij is de Heer van de zuilen der aarde\nwaarop Hij de aardschijf heeft geplaatst.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "Bij haar bezoek aan Elisabeth sprak Maria:\nHoog verheft nu mijn ziel de Heer,\nverrukt is mijn geest om God, mijn verlosser.\nZijn keus viel op zijn eenvoudige dienstmaagd:\nvan nu af prijst elk geslacht mij zalig.\nWonderbaar is het wat Hij mij deed,\nde Machtige, groot is zijn Naam!\nBarmhartig is Hij tot in lengte van dagen\nvoor ieder die Hem erkent.\nHij toont de kracht van zijn arm; slaat trotsen van hart uiteen.\nHeersers ontneemt Hij hun troon, maar verheft de geringen.\nBehoeftigen schenkt Hij overvloed,\nmaar rijken zendt Hij heen met lege handen.\nHij trekt zich zijn dienaar Israel aan,\nzijn milde erbarming indachtig.\nZoals Hij de vaderen heeft beloofd\nvoor Abraham en zijn geslacht voor altijd.\nNadat Maria ongeveer drie maanden bij haar gebleven was, keerde zij naar huis terug.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
     }
   },
   "upcoming_saints": [
-    {
-      "date": "7 dec",
-      "mmdd": "12-07",
-      "name": "H. Ambrosius, bisschop en kerkleraar",
-      "rank": "Verplichte gedachtenis",
-      "color": "white",
-      "color_nl": "Wit"
-    },
     {
       "date": "8 dec",
       "mmdd": "12-08",
@@ -2019,6 +2011,14 @@
       "rank": "Vrije gedachtenis",
       "color": "violet",
       "color_nl": "Paars"
+    },
+    {
+      "date": "7 dec",
+      "mmdd": "12-07",
+      "name": "H. Ambrosius, bisschop en kerkleraar",
+      "rank": "Verplichte gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
     }
   ],
   "koorschool_events": []
