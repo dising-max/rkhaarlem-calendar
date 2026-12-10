@@ -1,16 +1,6 @@
 {
-  "updated_at": "09-12-2026 om 08:54 uur",
+  "updated_at": "10-12-2026 om 09:00 uur",
   "upcoming": [
-    {
-      "title": "Angelusgebed in Mariakapel St. Bavo",
-      "time": "wo 9 dec, 12:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
-    {
-      "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
-      "time": "wo 9 dec, 19:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
     {
       "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
       "time": "do 10 dec, 19:00 uur",
@@ -60,13 +50,23 @@
       "title": "Heilige Mis Derde zondag van de advent",
       "time": "zo 13 dec, 12:30 uur",
       "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "Holy Mass (English) Third Sunday of Advent",
+      "time": "zo 13 dec, 19:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "H. Mis St. Bavo",
+      "time": "ma 14 dec, 09:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
       "count": 185,
-      "next_title": "Angelusgebed in Mariakapel St. Bavo",
-      "next_time": "wo 9 dec, 12:00 uur"
+      "next_title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "next_time": "do 10 dec, 19:00 uur"
     },
     "english-mass.ics": {
       "count": 12,
@@ -75,8 +75,8 @@
     },
     "st-bavo-kathedraal.ics": {
       "count": 100,
-      "next_title": "Angelusgebed in Mariakapel St. Bavo",
-      "next_time": "wo 9 dec, 12:00 uur"
+      "next_title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "next_time": "do 10 dec, 19:00 uur"
     },
     "st-joseph.ics": {
       "count": 40,
@@ -115,28 +115,11 @@
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "H. Juan Diego Cuauhtlatoatzin (Wit)",
+      "next_title": "O.L. Vrouw van Loreto (Wit)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
   "ordo_days": {
-    "2026-12-09": {
-      "fasting": "",
-      "gloria": false,
-      "credo": false,
-      "readings": {
-        "first": "Uit profeet Jesaja 40,25-31.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 11,28-30."
-      },
-      "reading_texts": {
-        "first": "Met wie wil gij mij vergelijken, zegt de Heilige, aan wie ben ik gelijk te stellen?\nKijk omhoog: wie heeft dit alles geschapen? Hij laat het leger sterren voltallig uitrukken,\nhij roept ze bij hun naam, een voor een; door zijn kracht en onmetelijke grootheid ontbreekt er niet één.\nJakob, waarom zeg je – Israël, waarom beweer je: ‘Mijn weg blijft voor de Heer verborgen, mijn God heeft geen oog voor mijn recht’?\nWeet je het niet? Heb je het niet gehoord? Een eeuwige God is de Heer, schepper van de einden der aarde.\nHij wordt niet moe, hij raakt niet uitgeput, zijn wijsheid is niet te doorgronden.\nHij geeft de vermoeide kracht, de machteloze geeft hij macht in overvloed.\nJonge strijders worden moe en raken uitgeput, zelfs sterke helden struikelen,\nmaar wie hoopt op de Heer krijgt nieuwe kracht: hij slaat zijn vleugels uit als een adelaar,\nhij loopt, maar wordt niet moe, hij rent, maar raakt niet uitgeput.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Verheerlijk, mijn ziel, de Heer,\nzijn heilige Naam uit het diepst van uw wezen.\nVerheerlijk, mijn ziel, de Heer,\nvergeet zijn weldaden niet.\nHij is het, die u uw schulden vergeeft,\ndie u geneest van uw kwalen.\nHij is het die u van de ondergang redt,\ndie u omringt met zijn gunst en erbarmen.\nDe Heer is barmhartig en welgezind,\nlankmoedig en goedertieren.\nHij handelt met ons niet zoals wij verdienen,\nvergeldt ons niet onze schuld.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd nam Jezus het woord en sprak: Komt allen tot Mij die uitgeput zijt en onder lasten gebukt, en Ik zal u rust en verlichting schenken.\nNeemt mijn juk op uw schou­ders en leert van Mij: Ik ben zachtmoedig en nederig van hart; en gij zult rust vinden voor uw zielen,\nwant mijn juk is zacht en mijn last is licht.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-10": {
       "fasting": "",
       "gloria": false,
@@ -193,11 +176,15 @@
       "gloria": false,
       "credo": true,
       "readings": {
-        "first": "Uit profeet Jesaja 61,1-2a.10-11."
+        "first": "Uit profeet Jesaja 61,1-2a.10-11.",
+        "second": "Uit de 1e brief van de heilige apostel Paulus aan de christenen van Tessalonica 5,16-24.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 1,6-8.19-28."
       },
       "reading_texts": {
         "first": "De geest van God, de Heer, rust op mij, want de Heer heeft mij gezalfd.\nOm aan armen het goede nieuws te brengen heeft hij mij gezonden, om aan verslagen harten hoop te bieden,\nom aan gevangenen hun vrijlating bekend te maken en aan geketenden hun bevrijding,\nom een genadejaar van de Heer uit te roepen.\nIk vind grote vreugde in de Heer, mijn hele wezen jubelt om mijn God. Hij deed mij het kleed van de bevrijding aan,\nhulde mij in de mantel van de gerechtigheid, zoals een bruidegom een kroon opzet, zoals een bruid zich tooit met haar sieraden.\nWant zoals de aarde haar gewassen voortbrengt, zoals een tuin het gezaaide laat ontkiemen,\nzo laat God, de Heer, gerechtigheid ontkiemen en glorie voor het oog van alle volken.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Bij haar bezoek aan Elisabeth sprak Maria:\nHoog verheft nu mijn ziel de Heer,\nverrukt is mijn geest om God, mijn verlosser.\nZijn keus viel op zijn eenvoudige dienstmaagd:\nvan nu af prijst elk geslacht mij zalig.\nWonderbaar is het wat Hij mij deed,\nde Machtige, groot is zijn Naam!\nBarmhartig is Hij tot in lengte van dagen\nvoor ieder die Hem erkent.\nBehoeftigen schenkt Hij overvloed,\nmaar rijken zendt Hij heen met lege handen.\nHij trekt zich zijn dienaar Israel aan,\nzijn milde erbarming indachtig.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+        "psalm": "Bij haar bezoek aan Elisabeth sprak Maria:\nHoog verheft nu mijn ziel de Heer,\nverrukt is mijn geest om God, mijn verlosser.\nZijn keus viel op zijn eenvoudige dienstmaagd:\nvan nu af prijst elk geslacht mij zalig.\nWonderbaar is het wat Hij mij deed,\nde Machtige, groot is zijn Naam!\nBarmhartig is Hij tot in lengte van dagen\nvoor ieder die Hem erkent.\nBehoeftigen schenkt Hij overvloed,\nmaar rijken zendt Hij heen met lege handen.\nHij trekt zich zijn dienaar Israel aan,\nzijn milde erbarming indachtig.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Broeders en zusters, weest altijd verheugd.\nBid onophoudelijk,\ndank God onder alle omstandigheden, want dat is wat Hij van u,\ndie één bent met Christus Jezus, verlangt.\nDoof de Geest niet uit\nen veracht de profetieën niet die hij u ingeeft.\nOnderzoek alles, behoud het goede\nen vermijd elk kwaad, in welke vorm het zich ook voordoet.\nMoge de God van de vrede zelf uw leven in alle opzichten heiligen,\nen mogen heel uw geest, ziel en lichaam zuiver bewaard zijn\nbij de komst van onze Heer Jezus Christus.\nHij die u roept is trouw en doet zijn belofte gestand.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "Er trad een mens op, een gezondene van God; zijn naam was Johannes.\nDeze kwam tot getuigenis, om te getuigen van het Licht, opdat allen door hem tot geloof zouden komen.\nNiet hij was het Licht, maar hij moest getuigen van het Licht.\nDit dan is het getuigenis van Johannes, toen de Joden uit Jeruzalem priesters en levieten naar hem toezonden om hem te vragen: 'Wie zijt gij?'\nDaarop verklaarde hij zonder enig voorbehoud en met grote stelligheid: 'Ik ben de Messias niet.'\nZij vroegen hem: 'Wat dan? Zijt gij Elia?' Hij zei: 'Dat ben ik niet.' 'Zijt gij de profeet?' Hij antwoordde: 'Neen.'\nToen zeiden zij hem: 'Wie zijt gij dan?' Wij moeten toch een antwoord geven aan degenen die ons gestuurd hebben. Wat zegt gij over uzelf?'\nHij sprak: 'Ik ben, zoals de profeet Jesaja het uitdrukt, de stem van iemand die roept in de woestijn: Maakt de weg recht voor de Heer!'\nDe afgezanten waren uit de kring van de Farizeeën. Zij vroegen hem:\n'Wat doopt gij dan, als gij de Messias niet zijt, noch Elia, noch de profeet?'\nJohannes antwoordde hun: 'Ik doop met water, maar onder u staat Hij die gij niet kent,\nHij die na mijn komt; ik ben niet waardig de riem van zijn sandalen los te maken.'\nDit gebeurde te Betanie, aan de overkant van de Jordaan, waar Johannes aan het dopen was.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
       },
       "collect_la": "",
       "collect_title": ""
@@ -206,8 +193,13 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {},
-      "reading_texts": {},
+      "readings": {
+        "first": "Lezing uit het boek Numeri 24,2-7.15-17a."
+      },
+      "reading_texts": {
+        "first": "Toen liet Bileam zijn blik rondgaan en zag Israël gelegerd, stam bij stam.  Hij werd door de geest van God gegrepen\nen hief hij deze orakelspreuk aan: ‘Zo spreekt Bileam, de zoon van Beor, zo spreekt de man wiens oog geopend is,\nzo spreekt hij die Gods woorden hoort en ziet wat de Ontzagwekkende toont, in vervoering, met ontsloten ogen:\nHoe mooi zijn uw tenten, Jakob, hoe mooi uw woningen, Israël,\nals palmbomen, overal verspreid, als tuinen langs een rivier, als aloë’s door de Heer geplant, als ceders langs het water.\nIsraëls emmers lopen over, zijn zaad krijgt water in overvloed. Zijn koning wordt groter dan Agag, zeer machtig zijn koningschap.\nDaarop hief hij deze orakelspreuk aan: ‘Zo spreekt Bileam, de zoon van Beor, zo spreekt de man wiens oog geopend is,\nzo spreekt hij die Gods woorden hoort, die weet wat de Allerhoogste weet en ziet wat de Ontzagwekkende toont, in vervoering, met ontsloten ogen:\nWat ik zie is niet in het heden, wat ik waarneem is niet nabij. Een ster komt op uit Jakob, een scepter uit Israël.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Toon mij uw wegen, Heer,\nEn maak mij uw paden bekend;\nWijs mij de weg van uw waarheid en onderricht mij,\nwant U bent de God die mij redt.\nDenk aan uw barmhartigheid, Heer,\naan uw liefde door de eeuwen heen.\nmaar denk met liefde aan mij.\nen laat uw goedheid spreken, Heer.\nGoed en rechtvaardig is de Heer,\nHij wijst zondaars de weg,\nWie nederig zijn leidt Hij in het rechte spoor,\nHij leert hun zijn paden te gaan.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
       "collect_la": "",
       "collect_title": ""
     },
@@ -291,17 +283,18 @@
       "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
+    },
+    "2026-12-24": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {},
+      "reading_texts": {},
+      "collect_la": "",
+      "collect_title": ""
     }
   },
   "upcoming_saints": [
-    {
-      "date": "9 dec",
-      "mmdd": "12-09",
-      "name": "H. Juan Diego Cuauhtlatoatzin",
-      "rank": "Vrije gedachtenis",
-      "color": "white",
-      "color_nl": "Wit"
-    },
     {
       "date": "10 dec",
       "mmdd": "12-10",
@@ -1931,6 +1924,14 @@
       "mmdd": "12-08",
       "name": "Onbevlekte Ontvangenis van de H. Maagd Maria",
       "rank": "Hoogfeest",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "9 dec",
+      "mmdd": "12-09",
+      "name": "H. Juan Diego Cuauhtlatoatzin",
+      "rank": "Vrije gedachtenis",
       "color": "white",
       "color_nl": "Wit"
     }
