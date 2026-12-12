@@ -50,12 +50,12 @@ SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
 UID:20270303-1900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270125T084500Z
+DESCRIPTION:donderdag 24 december\, 17:00 uur - St. Bavo Kathedraal Haarlem\nViering voor kinderen\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261224T171500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20270125T080000Z
-SUMMARY:H. Mis St. Bavo
-UID:20270125-0900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
+DTSTART:20261224T160000Z
+SUMMARY:Viering voor kinderen
+UID:20261224-1700-kathedralebasiliekstbavol-vieringvoorkinderen@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
@@ -64,6 +64,14 @@ LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
 DTSTART:20270120T110000Z
 SUMMARY:Angelusgebed in Mariakapel St. Bavo
 UID:20270120-1200-kathedralebasiliekstbavol-angelusgebedinmariak@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270125T084500Z
+LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
+DTSTART:20270125T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270125-0900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
@@ -120,14 +128,6 @@ LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
 DTSTART:20270214T180000Z
 SUMMARY:English Mass St. Bavo
 UID:20270214-1900-kathedralebasiliekstbavol-englishmassstbavo@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261211T084500Z
-LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20261211T080000Z
-SUMMARY:H. Mis St. Bavo
-UID:20261211-0900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
@@ -338,14 +338,6 @@ SUMMARY:H. Mis St. Bavo
 UID:20270222-0900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:donderdag 24 december\, 17:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Viering voor kinderen\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261224T171500Z
-LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20261224T160000Z
-SUMMARY:Heilige Mis Viering voor kinderen
-UID:20261224-1700-kathedralebasiliekstbavol-heiligemisvieringvoo@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:English Mass St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270110T184500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
@@ -514,14 +506,6 @@ SUMMARY:H. Mis St. Bavo
 UID:20270115-0900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:zondag 6 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHoly Mass (English) Second Sunday of Advent\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261206T191500Z
-LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20261206T180000Z
-SUMMARY:Holy Mass (English) Second Sunday of Advent
-UID:20261206-1900-kathedralebasiliekstbavol-holymassenglishsecon@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20261228T084500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
@@ -618,14 +602,6 @@ SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
 UID:20270112-1900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:zondag 6 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Tweede zondag van de advent\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261206T101500Z
-LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20261206T090000Z
-SUMMARY:Heilige Mis Tweede zondag van de advent
-UID:20261206-1000-kathedralebasiliekstbavol-heiligemistweedezond@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270113T184500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
@@ -643,19 +619,19 @@ UID:20261227-1000-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270209T184500Z
-LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20270209T180000Z
-SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
-UID:20270209-1900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270114T184500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
 DTSTART:20270114T180000Z
 SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
 UID:20270114-1900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270209T184500Z
+LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
+DTSTART:20270209T180000Z
+SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
+UID:20270209-1900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
@@ -784,6 +760,14 @@ LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
 DTSTART:20261213T180000Z
 SUMMARY:Holy Mass (English) Third Sunday of Advent
 UID:20261213-1900-kathedralebasiliekstbavol-holymassenglishthird@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270305T084500Z
+LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
+DTSTART:20270305T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270305-0900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/

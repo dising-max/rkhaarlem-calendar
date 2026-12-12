@@ -50,14 +50,6 @@ SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
 UID:20261224-2200-stjosephkerkjansstraat432-heiligemisnachtmisva@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:zondag 6 december\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Tweede zondag van de advent\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261206T111500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20261206T100000Z
-SUMMARY:Heilige Mis Tweede zondag van de advent
-UID:20261206-1100-stjosephkerkjansstraat432-heiligemistweedezond@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270103T091500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
@@ -128,14 +120,6 @@ LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
 DTSTART:20270228T100000Z
 SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
 UID:20270228-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:zondag 6 december\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Tweede zondag van de advent\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261206T094500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20261206T083000Z
-SUMMARY:Heilige Mis Tweede zondag van de advent
-UID:20261206-0930-stjosephkerkjansstraat432-heiligemistweedezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
