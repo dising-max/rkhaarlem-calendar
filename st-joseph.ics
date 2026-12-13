@@ -154,6 +154,14 @@ SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste e
 UID:20270206-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270306T114500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270306T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20270306-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:zondag 27 december\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20261227T111500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
@@ -304,14 +312,6 @@ LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
 DTSTART:20270103T100000Z
 SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
 UID:20270103-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261212T114500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20261212T110000Z
-SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
-UID:20261212-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:donderdag 24 december\, 19:00 uur - St. Joseph Haarlem\nHeilige Mis Gezinsviering met kerstspel\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
