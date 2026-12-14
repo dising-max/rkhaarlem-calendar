@@ -106,6 +106,14 @@ SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
 UID:20270214-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270307T091500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270307T083000Z
+SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
+UID:20270307-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270130T114500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
@@ -208,6 +216,14 @@ LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
 DTSTART:20261219T110000Z
 SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
 UID:20261219-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270307T104500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270307T100000Z
+SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
+UID:20270307-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/

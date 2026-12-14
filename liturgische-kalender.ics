@@ -747,7 +747,7 @@ UID:liturgy-20270225@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261228
-DESCRIPTION:Liturgische dag: HH. Onnozele Kinderen\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: HH. Onnozele Kinderen\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 1\,5-10.2\,1-2.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 2\,13-18.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:HH. Onnozele Kinderen\, martelaren (Rood)
 UID:liturgy-20261228@rkhaarlem.nl
 END:VEVENT
@@ -1598,6 +1598,12 @@ SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270403@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271213
+DESCRIPTION:Liturgische dag: H. Lucia\, maagd en martelares\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Lucia\, maagd en martelares (Rood)
+UID:liturgy-20271213@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270328
 DESCRIPTION:Liturgische dag: Zondag door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Zondag door het jaar (Groen)
@@ -2010,12 +2016,6 @@ DTSTART;VALUE=DATE:20271115
 DESCRIPTION:Liturgische dag: H. Albertus de Grote\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Albertus de Grote\, bisschop en kerkleraar (Wit)
 UID:liturgy-20271115@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261213
-DESCRIPTION:Liturgische dag: Zondag van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Ja\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 61\,1-2a.10-11.\n- Tweede lezing: Uit de 1e brief van de heilige apostel Paulus aan de christenen van Tessalonica 5\,16-24.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 1\,6-8.19-28.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Zondag van de Advent (Paars)
-UID:liturgy-20261213@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270916
