@@ -1,5 +1,5 @@
 {
-  "updated_at": "14-12-2026 om 09:25 uur",
+  "updated_at": "15-12-2026 om 09:00 uur",
   "upcoming": [
     {
       "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
@@ -69,7 +69,7 @@
       "next_time": "di 15 dec, 19:00 uur"
     },
     "english-mass.ics": {
-      "count": 12,
+      "count": 11,
       "next_title": "Holy Mass (English) Fourth Sunday of Advent",
       "next_time": "zo 20 dec, 19:00 uur"
     },
@@ -115,28 +115,11 @@
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "H. Johannes van het Kruis, priester en kerkleraar (Wit)",
+      "next_title": "Feria van de Advent (Paars)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
   "ordo_days": {
-    "2026-12-14": {
-      "fasting": "",
-      "gloria": false,
-      "credo": false,
-      "readings": {
-        "first": "Lezing uit het boek Numeri 24,2-7.15-17a.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 21,23-27."
-      },
-      "reading_texts": {
-        "first": "Toen liet Bileam zijn blik rondgaan en zag Israël gelegerd, stam bij stam.  Hij werd door de geest van God gegrepen\nen hief hij deze orakelspreuk aan: ‘Zo spreekt Bileam, de zoon van Beor, zo spreekt de man wiens oog geopend is,\nzo spreekt hij die Gods woorden hoort en ziet wat de Ontzagwekkende toont, in vervoering, met ontsloten ogen:\nHoe mooi zijn uw tenten, Jakob, hoe mooi uw woningen, Israël,\nals palmbomen, overal verspreid, als tuinen langs een rivier, als aloë’s door de Heer geplant, als ceders langs het water.\nIsraëls emmers lopen over, zijn zaad krijgt water in overvloed. Zijn koning wordt groter dan Agag, zeer machtig zijn koningschap.\nDaarop hief hij deze orakelspreuk aan: ‘Zo spreekt Bileam, de zoon van Beor, zo spreekt de man wiens oog geopend is,\nzo spreekt hij die Gods woorden hoort, die weet wat de Allerhoogste weet en ziet wat de Ontzagwekkende toont, in vervoering, met ontsloten ogen:\nWat ik zie is niet in het heden, wat ik waarneem is niet nabij. Een ster komt op uit Jakob, een scepter uit Israël.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Toon mij uw wegen, Heer,\nEn maak mij uw paden bekend;\nWijs mij de weg van uw waarheid en onderricht mij,\nwant U bent de God die mij redt.\nDenk aan uw barmhartigheid, Heer,\naan uw liefde door de eeuwen heen.\nmaar denk met liefde aan mij.\nen laat uw goedheid spreken, Heer.\nGoed en rechtvaardig is de Heer,\nHij wijst zondaars de weg,\nWie nederig zijn leidt Hij in het rechte spoor,\nHij leert hun zijn paden te gaan.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "Op een zekere dag ging Jezus naar de tempel, en toen Hij daar aan het onderrichten was, kwamen de hogepriesters en de oudsten van het volk Hem de vraag stellen: 'Welke be­voegdheid hebt Gij om dit alles te doen? En wie heeft U die bevoegdheid dan gegeven?'\nJezus antwoordde hun: 'Ik zal u ook een vraag stellen, en als gij Mij daar antwoord op geeft, dan zal Ik u op mijn beurt zeggen krachtens welke bevoegdheid Ik dit alles doe.\nHet doopsel van Johannes, waar was dat vandaan? Van de hemel of van de mensen?' Zij beraadslaag­den onder elkaar: 'Als wij zeggen: van de hemel, dan zal Hij tegen ons zeggen: Waarom hebt gij hem dan geen geloof geschonken?\nAls we zeggen: van de mensen, dan hebben wij het volk te vrezen, want iedereen houdt Johannes voor een profeet.'\nZe gaven Jezus dus ten antwoord: 'Wij weten het niet.' Toen zei Hij op zijn beurt tot hen: 'Dan zeg Ik u evenmin krachtens welke bevoegd­heid Ik zo handel.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-15": {
       "fasting": "",
       "gloria": false,
@@ -210,14 +193,11 @@
       "gloria": false,
       "credo": false,
       "readings": {
-        "first": "Uit het boek Rechters 13,2-7.24-25a.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1,5-25."
+        "first": "Uit het boek Rechters 13,2-7.24-25a."
       },
       "reading_texts": {
         "first": "In die tijd leefde er in de omgeving van Sora een zekere Manoach, die tot de stam Dan behoorde.\nZijn vrouw was onvruchtbaar en had nooit kinderen gekregen.\nOp een dag verscheen bij haar een engel van de Heer. ‘Tot nu toe was u onvruchtbaar\nen hebt u geen kinderen gekregen,’ zei hij. ‘Maar nu zult u zwanger worden en een zoon baren.\nOnthoud u daarom van wijn en andere drank en eet geen voedsel dat onrein is.\nU zult zwanger worden en een zoon krijgen. Zijn haar mag nooit door een scheermes worden aangeraakt,\nwant hij zal al vanaf de moederschoot als nazireeër aan God gewijd zijn.\nHij zal een begin maken met de bevrijding van Israël uit de greep van de Filistijnen.’\nDe vrouw ging naar haar man en vertelde hem dat er een godsman bij haar was geweest.\n‘Hij zag er bijzonder ontzagwekkend uit,’ zei ze, ‘het leek wel een engel van God.\nIk heb hem niet gevraagd waar hij vandaan kwam en hij heeft me zijn naam niet gezegd.\nHij zei tegen me dat ik zwanger zou worden en een zoon zou krijgen. Van nu af aan\nmag ik geen wijn of andere drank drinken en niets onreins eten, want onze zoon\nzal vanaf de moederschoot tot aan de dag van zijn dood als nazireeër aan God gewijd zijn.’\nDe vrouw bracht een zoon ter wereld en noemde hem Simson.\nDe jongen genoot de zegen van de Heer en groeide voorspoedig op.\nHij werd voor het eerst door de geest van de Heer tot daden aangezet.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Wees mij een vluchtoord, een veilige plaats\nmijn rots en mijn burcht zij Gij altijd geweest.\nBevrijd mij God, uit de handen der zondaars.\nWant U, mijn God, U bent mijn verwachting,\nmijn hoop bent U Heer sinds mijn vroegste jeugd.\nVanaf de moederschoot steun ik op U,\nU waart mijn beschermer sinds mijn geboorte.\nGods macht zal ik alom verhalen\nuw bijstand de hele dag.\nVan jongsaf heb ik het ondervonden,\nen nu nog prijs ik uw daden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In de dagen van Herodes, koning van Judea, leefde er een priester Zacharias geheten, die behoorde tot de klasse van Abia. Hij had een vrouw uit de dochters van Aäron en haar naam was Elisabet.\nBeiden waren rechtvaardig in Gods ogen en leefden onberispelijk volgens alle geboden en voorschriften van de Heer.\nZij hadden geen kinderen, want Elisabet was onvruchtbaar en beiden waren al op gevorderde leeftijd.\nToen Zacharias voor God mocht optreden omdat zijn klasse de beurt had, geschiedde het, dat hij,\nzoals onder de priesters gebruikelijk was, door het lot werd aangewezen om de tempel des Heren binnen te gaan en het wierookoffer op te dragen.\nHet gehele volk stond op het uur van het wierookoffer buiten te bidden.\nEr verscheen hem een engel des Heren, staande aan de rechterkant van het wierookaltaar.\nToen Zacharias hem zag, ontstelde hij en werd door vrees bevangen.\nMaar de engel sprak tot hem: 'Vrees niet Zacharias, want uw bede is verhoord; uw vrouw Elisabet zal u een zoon schenken, die gij Johannes moet noemen.\nGe zult verheugd zijn en het uitjubelen en vele mensen zullen zich over zijn geboorte verblijden.\nHij zal groot zijn in de ogen van de Heer; wijn of sterke drank zal hij niet drinken, en nog in de schoot van zijn moeder zal hij met de heilige geest vervuld worden.\nVele zonen van Israel zal hij terugbrengen tot de Heer, hun God.\nHij zal voor Hem uitgaan met de geest en de kracht van Elia om de gezindheid van de vaderen te doen terugkeren in de kinderen en de ongehoorzamen te brengen tot de gesteltenis van de rechtvaardigen en zo voor de Heer een welbereid volk te vormen.'\nMaar Zacharias zei tot de engel: 'Hoe kan ik dat weten? Ik ben oud en ook mijn vrouw is reeds op jaren.'\nDe engel antwoordde hem: 'Ik ben Gabriel die voor Gods aangezicht staat, en ik ben gezonden om tot u te spreken en u deze blijde boodschap aan te kondigen.\nZie, gij zult zwijgen en niet in staat zijn te spreken tot de dag waarop dat zal gebeuren, omdat ge mijn woorden niet geloofd hebt; deze zullen echter op hun tijd in vervulling gaan.'\nIntussen stond het volk op Zacharias te wachten en ze verwonderden zich dat hij zo lang in het heiligdom bleef.\nToen hij naar buiten kwam, was hij niet bij machte tot hen te spreken en zij begrepen, dat hij in het heiligdom een verschijning gezien had. Maar omdat hij stom bleef, kon hij slechts tegen hen gebaren.\nToen de tijd van zijn tempeldienst om was, ging hij naar huis terug\nen enige tijd later werd zijn vrouw, Elisabet, zwanger. Zij hield zich vijf maanden lang verborgen en daarna sprak zij:\n'Dit heeft de Heer voor mij gedaan toen het Hem behaagd had mijn schande bij de mensen weg te nemen.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+        "psalm": "Wees mij een vluchtoord, een veilige plaats\nmijn rots en mijn burcht zij Gij altijd geweest.\nBevrijd mij God, uit de handen der zondaars.\nWant U, mijn God, U bent mijn verwachting,\nmijn hoop bent U Heer sinds mijn vroegste jeugd.\nVanaf de moederschoot steun ik op U,\nU waart mijn beschermer sinds mijn geboorte.\nGods macht zal ik alom verhalen\nuw bijstand de hele dag.\nVan jongsaf heb ik het ondervonden,\nen nu nog prijs ik uw daden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
       },
       "collect_la": "",
       "collect_title": ""
@@ -226,17 +206,8 @@
       "fasting": "",
       "gloria": false,
       "credo": true,
-      "readings": {
-        "first": "Uit het 2e boek Samuël 7,1-5.8b-11.16.",
-        "second": "Uit de brief van de heilige apostel Paulus aan de christenen van Rome 16,25-27.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1,26-38."
-      },
-      "reading_texts": {
-        "first": "Toen de koning zijn intrek had genomen in het paleis\nen de Heer hem rust had gegeven door hem van al zijn vijanden te verlossen,\nzei de koning tegen de profeet Natan: ‘Kijk nu toch! Ik woon in een paleis van cederhout,\nterwijl de ark van God in een tent staat.’\n‘Doe wat uw hart u ingeeft,’ antwoordde Natan, ‘de Heer staat u immers terzijde.’\nMaar diezelfde nacht richtte de Heer zich tot Natan:\n‘Zeg tegen mijn dienaar, tegen David: “Dit zegt de Heer:\nWil jij voor mij een huis bouwen om in te wonen?\n“Dit zegt de Heer van de hemelse machten:\nIk heb je achter de kudde vandaan gehaald om mijn volk, Israël, te leiden.\nOp al uw tochten heb Ik u bijgestaan, al uw vijanden heb Ik vernietigd,\nuw naam heb Ik groot gemaakt als die van de groten der aarde.\nIk heb mijn volk Israël een gebied gegeven en het daar geplant om er te wonen.\nHet wordt niet meer opgeschrikt en door geen boosdoeners verdrukt, zoals vroeger,\nin de tijd dat Ik over Israël, mijn volk, rechters had aangesteld.\nIk heb gezorgd dat al uw vijanden u met rust laten. De Heer kondigt u aan dat Hij voor u een huis zal oprichten.\nZo zal uw huis en uw koninklijke macht altijd standhouden; uw troon staat vast voor eeuwig.”\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Uw gunsten, Heer, wil ik bezingen,\nuw trouw verkondigen aan elk geslacht.\nGij hebt gezegd; mijn gunst blijft eeuwig duren,\nde hemel is de grondslag van mijn trouw.\nIk heb met David een verbond gesloten,\nmijn uitverkoren dienaar met een eed beloofd:\nIk zal uw nageslacht in stand houden voor eeuwig,\nin alle tijden blijft uw troon bestaan.\nHij zal Mij aanroepen: Gij zijt mijn Vader,\nmijn God, de steenrots van mijn heil.\nVoor altijd kan hij rekenen op mijn genade,\nvoor immer blijft mijn bond met hem van kracht\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Broeders en zusters, aan Hem die de macht heeft u sterk te maken volgens het evangelie van Jezus Christus, dat ik verkondig, volgens de openbaring van het mysterie, dat eeuwenlang verzwegen bleef\nmaar nu is onthuld, en dat krachtens de opdracht van de eeuwige God\naan de hand van profetische geschrif­ten is meegedeeld aan alle heiden­volken\nom hen te brengen tot de gehoorzaamheid van het geloof\naan Hem, de enige, alwijze God, zij de heerlijk­heid\ndoor Jezus Christus in de eeuwen der eeuwen! Amen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd werd de engel Gabriel van Godswege gezonden naar een stad in Galilea, Nazaret,\ntot een maagd die verloofd was met een man die Jozef heette, uit het huis van David; de naam van de maagd was Maria.\nHij trad bij haar binnen en sprak: 'Verheug u, Begenadigde, de Heer is met u!'\nZij schrok van dat woord en vroeg zich af, wat die groet toch wel kon betekenen.\nMaar de engel zei tot haar: 'Vrees niet Maria, want gij hebt genade gevonden bij God.\nZie, gij zult zwanger worden en een zoon ter wereld brengen, die gij de naam Jezus moet geven.\nHij zal groot zijn en Zoon van de Allerhoogste genoemd worden. God de Heer zal Hem de troon van zijn vader David schenken\nen Hij zal in eeuwigheid koning zijn over het huis van Jakob en aan zijn koningschap zal nooit een einde komen.'\nMaria echter sprak tot de engel: 'Hoe zal dit geschieden, daar ik geen gemeenschap heb met een man?'\nHierop gaf de engel haar ten antwoord: 'De heilige Geest zal over u komen en de kracht van de Allerhoog­ste zal u overschadu­wen; daarom ook zal wat ter wereld wordt gebracht heilig genoemd worden, Zoon van God.\nWeet, dat zelfs Elisabet, uw bloedver­wante, in haar ouderdom een zoon heeft ontvangen en, ofschoon zij onvruchtbaar heette, is zij nu in haar zesde maand;\nwant voor God is niets onmogelijk.'\nNu zei Maria: 'Zie de dienstmaagd des Heren; mij geschiede naar uw woord.' En de engel ging van haar heen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -244,16 +215,8 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Lezing uit het Hooglied 2,8-14.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1,39-45."
-      },
-      "reading_texts": {
-        "first": "Hoor, daar is mijn lief! Kijk, daar komt hij aan: springend komt hij over de bergen, over de heuvels komt hij aangesneld.\nMijn lief is als een gazel, hij lijkt wel het jong van een hert. Daar staat hij\nachter de muur van ons huis. Hij ziet door het venster en kijkt door de tralies naar binnen\nNu roept mijn lief en zegt tegen mij: Sta op, mijn liefste, kom toch, mijn schoonste.\nKijk maar, de winter is heen, de regentijd voorgoed voorbij.\nop het veld staan weer bloemen; de tijd om te zingen breekt aan; de roep van de tortel klinkt over het land.\nDe vijgeboom draagt zijn eerste vruchten al, en wat ruikt de bloeiende wijnstok heerlijk!\nSta op, mijn liefste, kom toch, mijn schoonste!\nMijn duif, verscholen in de spleten van de rots, in de holten van de bergwand,\nlaat mij je gezicht zien, laat mij je stem horen, want je stem is zo mooi, je gezicht zo lieftallig!\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Eert dan de Heer met citerspel,\nen speelt voor Hem op de harp.\nZingt voor de Heer een nieuw lied,\neen schoon en schallend refrein.\nEeuwig blijft staan het plan van de Heer,\nwat Hij heeft beraamd geldt van geslacht tot geslacht.\nGelukkig het volk dat de Heer heeft als God,\nde natie door Hem tot zijn erfdeel gekozen.\nDaarom vertrouwt ons hart op de Heer,\nis Hij ons een schild en een helper.\nJa, om Hem is ons hart verblijd,\nop zijn heilige Naam vertrouwen wij.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die dagen reisde Maria met spoed naar het bergland, naar een stad in Judea.\nZij ging het huis van Zacharias binnen en groette Elisabet.\nZodra Elisabet de groet van Maria hoorde, sprong het kind op in haar schoot; Elisabet werd vervuld met de heilige Geest\nen riep met luider stemme uit: 'Gij zijt gezegend onder de vrouwen en gezegend is de vrucht van uw schoot.\nWaaraan heb ik het te danken, dat de moeder van mijn Heer naar mij toe komt?\nZie, zodra de klank van uw groet mijn oor bereikte, sprong het kind van vreugde op in mijn schoot.\nZalig zij die geloofd heeft, dat tot vervulling zal komen wat haar vanwege de Heer gezegd is.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -261,16 +224,8 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Uit het 1e boek Samuël 1,24-28.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1,46-56."
-      },
-      "reading_texts": {
-        "first": "In die dagen nam Hanna Samuel mee naar Silo met een driejarige stier, een efa meel en een zak wijn.\nZe slachtten de stier en brachten de jongen naar Eli.\nDaar zei Hanna: ‘Neem me niet kwalijk, heer, zo waar u leeft, ik ben de vrouw die destijds hier bij u tot de Heer heeft gebeden.\nOm deze zoon heb ik gebeden, en de Heer heeft mij gegeven waar ik om heb gevraagd.\nNu geef ik hem op mijn beurt aan de Heer, voor alle dagen die hem gegeven zijn.’ Toen knielde Eli voor de Heer,\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "De Heer doet mijn hart van vreugde slaan\nmijn God heeft mijn hoofd omhoog geheven.\nNu sta ik mijn medebedingers te woord\nomdat ik zijn bijstand geniet.\nDe bogen der dapperen worden gebroken\nde zwakken worden met kracht omgord.\nDe rijken moeten hun brood gaan verdienen\ndie honger leed hoeft geen werk meer te doen\nDe kinderloze baart er zeven,\nde schoot van de moeder verdort.\nDe Heer beschikt over sterven en leven,\nHij leidt naar de dood en roept weer terug.\nDe Heer schenkt armoede evenals rijkdom\nvernedering brengt Hij en eer.\nHij de onmachtige uit het stof\nverheft uit het vuil de geringe;\nHij geeft hem een zetel onder de vorsten.\nWant Hij is de Heer van de zuilen der aarde\nwaarop Hij de aardschijf heeft geplaatst.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "Bij haar bezoek aan Elisabeth sprak Maria:\nHoog verheft nu mijn ziel de Heer,\nverrukt is mijn geest om God, mijn verlosser.\nZijn keus viel op zijn eenvoudige dienstmaagd:\nvan nu af prijst elk geslacht mij zalig.\nWonderbaar is het wat Hij mij deed,\nde Machtige, groot is zijn Naam!\nBarmhartig is Hij tot in lengte van dagen\nvoor ieder die Hem erkent.\nHij toont de kracht van zijn arm; slaat trotsen van hart uiteen.\nHeersers ontneemt Hij hun troon, maar verheft de geringen.\nBehoeftigen schenkt Hij overvloed,\nmaar rijken zendt Hij heen met lege handen.\nHij trekt zich zijn dienaar Israel aan,\nzijn milde erbarming indachtig.\nZoals Hij de vaderen heeft beloofd\nvoor Abraham en zijn geslacht voor altijd.\nNadat Maria ongeveer drie maanden bij haar gebleven was, keerde zij naar huis terug.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -278,16 +233,8 @@
       "fasting": "Quatertemperdag van de Advent",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Uit de profeet Maleachi 3,1-4.23-24.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1,57-66."
-      },
-      "reading_texts": {
-        "first": "Dit zegt de Heer God: Let op, Ik zal mijn bode zenden; hij zal de weg voor mij effenen.\nOpeens zal hij naar zijn tempel komen, de Heer naar wie jullie uitzien, de engel van het verbond\nnaar wie jullie verlangen. Komen zal hij – zegt de Heer van de hemelse machten.\nWie zal die dag kunnen doorstaan? Wie zal overeind blijven wanneer hij verschijnt?\nHij is als het vuur van een smid, als het loog van een wolwasser.\nHij zal zitting houden als iemand die zilver smelt en het zuivert; de zonen van Levi zal hij zuiveren\nen zeven als goud en zilver, en dan zullen ze op de juiste wijze offeren aan de Heer.\nDe offers van Juda en Jeruzalem zullen de Heer met vreugde vervullen,\nzoals in vroeger jaren, zoals in de dagen van weleer.\nVoordat de dag van de Heer aanbreekt, die groot is en ontzagwekkend, stuur ik jullie de profeet Elia,\nen hij zal ervoor zorgen dat ouders zich verzoenen met hun kinderen\nen kinderen zich verzoenen met hun ouders. Anders zou ik het land volledig moeten vernietigen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Toon mij uw wegen, Heer,\nEn maak mij uw paden bekend;\nWijs mij de weg van uw waarheid en onderricht mij,\nwant U bent de God die mij redt.\nGoed en rechtvaardig is de Heer,\nHij wijst zondaars de weg,\nWie nederig zijn leidt Hij in het rechte spoor,\nHij leert hun zijn paden te gaan.\nLiefde en trouw zijn de weg van de Heer\nvoor wie de wetten van zijn verbond onderhouden.\nDe Heer is een vriend van wie hem vrezen,\nhij maakt hen vertrouwd met zijn verbond.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd brak voor Elisabet het ogenblik aan, dat zij moeder werd; zij schonk het leven aan een zoon.\nToen de buren en de familie hoorden, hoe groot de barmhartigheid was die de Heer aan haar had betoond, deelden zij in haar vreugde.\nOp de achtste dag kwam men het kind besnijden en ze wilden het naar zijn vader Zacharias noemen.\nMaar zijn moeder zei daarop: 'Neen, het moet Johannes heten.'\nZij antwoord­den haar: 'Maar er is in uw familie niemand die zo heet.'\nMet gebaren vroegen zij toen aan zijn vader, hoe hij het wilde noemen.\nDeze vroeg een schrijftafeltje en schreef er op: 'Johannes zal hij heten.' Ze stonden allen verbaasd.\nOnmiddellijk daarop werd zijn mond geopend, zijn tong losgemaakt en verkondigde hij Gods lof.\nOntzag vervulde alle omwonenden en in heel het bergland van Judea werd al het gebeurde rondverteld.\nIeder die het hoorde, dacht er over na en vroeg zich af: 'Wat zal er worden van dit kind?' Want de hand des Heren was met hem.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -295,17 +242,8 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Uit profeet Jesaja 9,1-6.",
-        "second": "Lezing uit de brief van de apostel Paulus aan Titus 2,11-14.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 2,1-14."
-      },
-      "reading_texts": {
-        "first": "Het volk dat in duisternis ronddoolt ziet een schitterend licht.\nZij die in het donker wonen worden door een helder licht beschenen.\nU hebt het volk weer groot gemaakt, diepe vreugde gaf U het,\nblijdschap als de vreugde bij de oogst, zij jubelen als bij het verdelen van de buit.\nHet juk dat op hen drukte, de stok op hun schouder,\nde zweep van de drijver, U hebt ze verbrijzeld, zoals Midjan destijds.\nWant alle dreunend stampende laarzen en met bloed doordrenkte mantels worden verbrand en verteerd door het vuur.\nEen kind is ons geboren, een zoon is ons gegeven; de heerschappij rust op zijn schouders.\nDeze namen zal hij dragen: Wonderbare raadsman, Goddelijke held, Eeuwige vader, Vredevorst.\nGroot is zijn heerschappij, aan de vrede zal geen einde komen.  Davids troon en rijk zijn erop gebouwd,\nze staan vast, in recht en gerechtigheid, van nu tot in eeuwigheid.\nDaarvoor zal hij zich beijveren, de Heer van de hemelse machten.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Zingt voor de Heer een nieuw gezang,\nzingt voor de Heer alle landen.\nZingt voor de Heer, prijst zijn Naam.\nVerkondigt van dag tot dag dat Hij ons redt.\nMeldt aan de naties zijn heerlijkheid,\nzijn wonderdaden aan alle volken.\nDan straalt de hemel en jubelt de aarde,\nde zee neuriet mee met al wat daar leeft;\nDe velden zwaaien met al hun gewassen,\nde woudreuzen buigen hun kruin.\nZij juichen de Heer toe omdat Hij komt,\nHij komt als koning der aarde.\nRechtvaardig zal Hij de wereld regeren,\nde volkeren eerlijk en trouw.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Dierbare, de genade van God, bron van heil voor alle mensen, is op aarde verschenen.\nZe leert ons dat we goddeloze en wereldse begeerten moeten afwijzen en bezonnen,\nrechtvaardig en vroom in deze wereld moeten leven,\nin afwachting van het geluk waarop wij hopen: de verschijning\nvan de majesteit van de grote God en van onze redder Jezus Christus.\nHij heeft zichzelf voor ons gegeven om ons van alle zonde vrij te kopen,\nons te reinigen en ons tot zijn volk te maken, dat vol ijver is om het goede te doen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die dagen kwam er een besluit van keizer Augus­tus, dat er een volkstelling moest gehouden worden in heel zijn rijk.\nDeze volkstelling had voor het eerst plaats toen Quirinius landvoogd van Syrie was.\nAllen gingen op reis, ieder naar zijn eigen stad om zich te laten in­schrijven.\nOok Jozef trok op en omdat hij behoorde tot het huis en geslacht van David, ging hij van Galilea uit de stad Nazaret naar Judea naar de stad van David, Betlehem geheten,\nom zich te laten inschrijven, samen met Maria, zijn verloof­de, die zwanger was.\nTerwijl zij daar verbleven, brak het uur aan waarop zij moeder zou worden;\nzij bracht haar zoon ter wereld, haar eerstgeborene, wikkelde hem in doeken en legde Hem neer in een kribbe, omdat er voor hen geen plaats was in de herberg.\nIn de omgeving bevon­den zich herders die in het open veld gedurende de nacht hun kudde bewaakten.\nPlotseling stond een engel des Heren voor hen en zij werden om­straald door de glorie des Heren, zodat zij door grote vrees werden bevangen.\nMaar de engel sprak tot hen: 'Vreest niet, want zie, ik verkondig u een vreugdevolle boodschap die bestemd is voor het hele volk.\nHeden is u een Redder geboren, Christus de Heer, in de stad van David.\nEn dit zal voor u een teken zijn: gij zult het pasgeboren kind vinden, in doeken gewikkeld en liggend in een kribbe.'\nOpeens voegde zich bij de engel een hemelse heerschare; zij verheer­lijkten God met de woorden:\n'Eer aan God in den hoge en op aarde vrede onder de mensen in wie Hij welbehagen heeft.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -313,17 +251,8 @@
       "fasting": "",
       "gloria": true,
       "credo": true,
-      "readings": {
-        "first": "Uit profeet Jesaja 52,7-10.",
-        "second": "Uit de brief aan de Hebreeën 1,1-6.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 1,1-18."
-      },
-      "reading_texts": {
-        "first": "Hoe liefelijk op de bergen de voeten van de vreugdebode, die vrede meldt,\ngoed nieuws verkondigt, die heil komt melden, die zegt tot Sion: Uw God regeert! Hoort !\nUw torenwachters verheffen hun stem, zij jubelen tegelijk, want zij zien,\noog in oog de terugkeer van de Heer naar Sion.  Barst los in jubel, allen samen,\npuinen van Jeruzalem, want de Heer heeft zijn volk getroost; Hij heeft Jeruzalem verlost.\nBreek uit in gejubel, ruïnes van Jeruzalem, want de Heer troost zijn volk, Hij koopt Jeruzalem vrij.\nDe Heer heeft zijn heilige arm ontbloot voor de ogen van alle volkeren;\nen alle grenzen der aarde hebben het heil van onze God aanschouwd.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Zingt voor de Heer een nieuw gezang,\nomdat Hij wonderen deed.\nZijn hand deed zich krachtig gelden,\nde macht van zijn heilige arm.\nZijn weldaden deed Hij ons kennen,\nde volkeren zijn gerechtigheid.\nOpnieuw bleek zijn goedheid en trouw,\nten gunste van Israëls huis.\nGeheel de aarde aanschouwde,\nwat onze God voor ons deed.\nVerheerlijkt de Heer, alle landen,\nweest blij, verheugt u en zingt.\nZingt voor de Heer bij de citer,\nmet citer en psalterspel.\nLaat schallen trompet en bazuin\nen danst voor de Heer, uw Koning!\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Broeders en zusters, nadat God eertijds op velerlei wijzen en langs velerlei wegen door de profeten, tot de voorouders gesproken heeft,\nheeft Hij nu de tijd ten einde loopt tot ons gesproken door zijn Zoon, die Hij heeft aangewezen als enig erfgenaam en door wie Hij de wereld heeft geschapen.\nIn hem schittert Gods luister, Hij is zijn evenbeeld, Hij schraagt de schepping met zijn machtig woord;\nHij heeft, na de reiniging van de zonden te hebben voltrokken, plaatsgenomen aan de rechterzijde van Gods hemelse majesteit,\nver verheven boven de engelen omdat Hij een eerbiedwaardiger naam heeft ontvangen dan zij.\nTegen wie van de engelen heeft God immers ooit gezegd: ‘Jij bent mijn zoon, ik heb je vandaag verwekt’? Of: ‘Ik zal een vader voor hem zijn, en hij voor mij een zoon’?\nMaar wanneer Hij de eerstgeborene de wereld weer binnenleidt, zegt Hij: ‘Laten al Gods engelen hem eer bewijzen.’\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In het begin was het Woord en het woord was bij God en het Woord was God.\nDit was in het begin bij God.\nAlles is door Hem geworden en zonder Hem is niets gewor­den van wat geworden is.\nIn Hem was leven, en dat leven was het licht der mensen.\nEn het licht schijnt in de duisternis maar de duisternis nam het niet aan.\nEr trad een mens op, een gezondene van God; zijn naam was Johannes.\nDeze kwam tot getuigenis, om te getuigen van het Licht, opdat allen door hem tot geloof zouden komen.\nNiet hij was het Licht, maar hij moest getuigen van het Licht.\nHet ware Licht, dat iedere mens verlicht, kwam in de wereld.\nHij was in de wereld; de wereld was door Hem geworden, en toch erkende de wereld Hem niet.\nHij kwam in het zijne, maar de zijnen aanvaardden Hem niet.\nAan allen echter die Hem wel aanvaardden, aan hen die in zijn Naam geloven, gaf Hij het vermogen om kinderen van God te worden;\nZij zijn niet uit bloed noch uit begeerte van het vlees of de wil van een man, maar uit God geboren.\nHet woord is vlees geworden en heeft onder ons gewoond. Wij hebben zijn heerlijkheid aanschouwd, zulk een heerlijkheid als de Eniggeborene van de Vader ontvangt, vol van genade en waarheid.\nWij hebben Johannes' getuigenis over Hem toen hij uitriep: 'Deze was het van wie ik zei: Hij die achter mij komt, is mij voor, want Hij was eerder dan ik.'\nVan zijn volheid hebben wij allen ontvangen: genade op genade.\nWerd de Wet door Mozes gegeven, de genade en de waarheid kwamen door Jezus Christus.\nNiemand heeft ooit God gezien; de eniggebo­ren Zoon, die in de schoot des Vaders is, Hij heeft Hem doen kennen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -331,16 +260,8 @@
       "fasting": "",
       "gloria": true,
       "credo": false,
-      "readings": {
-        "first": "Uit de Handelingen der apostelen 6,8-10.7,54-59.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 10,17-22."
-      },
-      "reading_texts": {
-        "first": "In die dagen deed Stefanus, vol genade en kracht, grote wonderte­kenen onder het volk.\nSommige leden echter van de zogenaamde synagoge der Vrijgelatenen, Cyreneeërs\nen Alexandrijnen en sommige mensen uit Cilicië en Asia begonnen met Stefanus te redetwisten,\nmaar zij konden niet op tegen de wijsheid en de geest waarmee hij sprak.\nToen ze dit hoorden, werden ze woedend en knarse­tandden tegen hem.\nMaar hij, vervuld van de heilige Geest, staarde naar de hemel\nen zag Gods heerlijkheid en Jezus staande aan Gods rechter­hand;\nen hij riep uit: 'Ik zie de hemel open en de Mensen­zoon staande aan Gods rechterhand.'\nMaar zij begonnen luidkeels te schreeuwen, stopten hun oren toe en stormden als een man op hem af.\nZij sleepten hem buiten de poort en stenigden hem.\nDe getuigen legden hun mantels neer aan de voeten van een jongeman die Saulus heette.\nTerwijl zij Stefanus stenigden, bad hij: 'Heer Jezus, ontvang mijn geest.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Wees mij een rots waar ik vluchten kan,\neen sterke burcht waar ik veilig kan toeven.\nWant altijd zijt Gij mijn rots en mijn vestig,\nuw Naam is mijn leider en gids.\nIn uw hand leg ik mijn leven,\nHeer, trouwe God, U verlost mij.\nGij zult mij beschermen getrouwe God\nIk mag mij verheugen in uw erbarmen.\nGij ziet mijn ellende, Gij helpt mij in nood.\nBevrijd mij van mijn vijanden vervolgers.\nLaat over uw dienaar uw Aanschijn stralen,\nred mij door uw genade.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd zei Jezus tot de twaalf: Neemt u in acht voor de mensen.\nZij zullen u overleveren aan de rechtbanken en u geselen in hun synagogen.\nGij zult voor stadhou­ders en konin­gen gebracht worden omwille van Mij,\nom zo ten overstaan van hen en de heidenen getuigenis af te leggen.\nMaakt u echter, wanneer men u overlevert niet bezorgd over het hoe of wat van uw spreken:\nop dat ogenblik zal u worden ingegeven wat gij moet zeggen.\nWant niet gij zijt het die spreekt, maar door u spreekt dan de Geest van uw Vader.\nDe ene broer zal de andere overleveren om hem te laten doden, de vader zijn kind;\nde kinderen zullen opstaan tegen hun ouders en hen ter dood doen brengen.\nGe zult een voorwerp van haat zijn voor allen omwille van mijn Naam.\nWie echter ten einde toe volhardt, hij zal gered worden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -348,17 +269,8 @@
       "fasting": "",
       "gloria": true,
       "credo": true,
-      "readings": {
-        "first": "Uit het boek Genesis 15,1-6.21,1-3.",
-        "second": "Uit de brief aan de Hebreeën 11,8.11-12.17-19.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 2,22-40."
-      },
-      "reading_texts": {
-        "first": "Na deze gebeurtenissen werd in een gezicht het woord van Jahweh gericht tot Abram: Vrees niet Abram: Ik ben u tot schild; Overgroot zal uw loon zijn!\nToen zei Abram: Jahweh, mijn Heer, wat kunt Gij me geven? Kinderloos ga ik heen, en Eliézer uit Damascus zal de bezitter zijn van mijn huis.\nEn Abram ging voort: Zie, Gij hebt mij geen nazaat gegeven, en een mijner onderhorigen zal mijn erfgenaam zijn.\nWeer werd het woord van Jahweh tot hem gericht: Deze zal uw erfgenaam niet zijn; maar die uit uw eigen lichaam wordt geboren, zal uw erfgenaam zijn.\nHij voerde hem naar buiten, en sprak: Zie op naar de hemel en tel de sterren, als ge dat kunt: zó talrijk zal uw nageslacht zijn, zeide Hij hem.\nAbram geloofde de Heer en deze rekende hem dat als gerechtigheid aan.\nEn Jahweh trok Zich Sara aan, zoals Hij gezegd had; Jahweh deed Sara zijn belofte gestand.\nZij werd zwanger, en schonk Abraham op zijn oude dag een zoon, juist op de tijd, die God had voorzegd.\nAbraham noemde den zoon, die hem was geboren, en dien Sara hem geschonken had, Isaäk.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Verheerlijkt de Heer en aanbidt zijn Naam,\nverkondigt de volken zijn daden.\nBezingt Hem en tokkelt de snaren voor Hem,\nverhaalt al zijn wondere werken.\nGaat groot op de heilige Naam van de Heer,\nverheugt u, gij die Hem aanhangt.\nVerlaat u op Hem, op zijn machtige arm,\nblijft altijd zijn Aanschijn zoeken.\nVergeet nooit de wonderen die Hij deed,\nzijn tekenen en zijn beloften.\nGij, kroost van zijn dienaar Abraham,\ngij zonen van Jakob, zijn welbeminde.\nVoor eeuwig blijft zijn verbond van kracht,\nwat Hij beloofd heeft voor duizend geslachten.\nDe bond die Hij vroeger met Abraham sloot,\nde eed die Hij Isaäk eens heeft gezworen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Door zijn geloof ging Abraham, toen hij geroepen werd, gehoorzaam op weg\nnaar een plaats die hij in bezit zou krijgen, en hij ging op weg zonder te weten waarheen.\nDoor haar geloof ontving ook Sara, hoewel ze onvruchtbaar was gebleven\nen niet meer in de bloei van haar leven was, de kracht om een kind te verwekken,\nen wel omdat ze vertrouwde op degene die de belofte had gedaan.\nZo bracht één man, wiens kracht al gestorven was, zoveel nakomelingen voort\nals er sterren aan de hemel staan, ontelbaar als zandkorrels op het strand langs de zee.\nDoor zijn geloof kon Abraham, toen hij op de proef werd gesteld, Isaak als offer opdragen.\nHij die de beloften had ontvangen, was bereid zijn enige zoon te offeren.\nTerwijl er tegen hem gezegd was: ‘Alleen door Isaak zul je nageslacht krijgen,’\nzei hij bij zichzelf dat het voor God mogelijk moest zijn iemand uit de dood op te wekken,\nen daarom kreeg hij hem ook terug, bij wijze van voorafbeelding.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "Toen de tijd aanbrak, waarop Maria en het Kind volgens de Wet van Mozes gereinigd moesten worden,\nbrachten zijn ouders Jezus naar Jeruzalem om Hem aan de Heer op te dragen,\nvolgens het voorschrift van de Wet des Heren: Elke eerstgeborene van het mannelijk geslacht moet aan de Heer worden toegeheiligd,\nen om volgens de bepaling van de Wet des Heren een offer te brengen, namelijk een koppel tortels of twee jonge duiven.\nNu leefde er in Jeruzalem een zekere Simeon, een wetgetrouw en vroom man,\ndie Israëls vertroosting ver­wachtte en de heilige Geest rustte op hem.\nHij had een godsspraak ontvangen van de heilige Geest dat de dood hem niet zou treffen, voordat hij de Gezalfde des Heren zou hebben aanschouwd.\nDoor de Geest gedreven was hij naar de tempel gekomen. Toen de ouders het kind Jezus daar binnenbrachten, om aan Hem het voorschrift der Wet te vervullen,\nnam ook hij het kind in zijn armen en verkondigde Gods lof met de woorden:\n'Uw dienaar laat gij, Heer, nu naar uw woord in vrede gaan:\nmijn ogen hebben thans uw Heil aanschouwd,\ndat Gij voor alle volken hebt bereid;\neen licht dat voor de heidenen straalt, een glorie voor uw volk Israel.'\nZijn vader en moeder stonden verbaasd over wat van Hem gezegd werd.\nDaarop sprak Simeon over hen een zegen uit en hij zei tot Maria, zijn moeder:\n'Zie, dit kind is bestemd tot val of opstanding van velen in Israël, tot een teken dat weersproken wordt,\nopdat de gezind­heid van vele harten openbaar moge worden;\nen uw eigen ziel zal door een zwaard worden doorboord.'\nEr was ook een profetes, Hanna, een dochter van Fanuel uit de stam van Aser.\nZij was hoogbejaard en na haar jeugd had zij zeven jaren met haar man geleefd.\nNu was zij een weduwe van vierentachtig jaar. Ze verbleef voortdurend in de tempel en diende God dag en nacht door vasten en gebed.\nOp dit ogenblik kwam zij naderbij, dankte God en sprak over het Kind tot allen die de bevrijding van Jeruzalem verwachtten.\nToen zij alle voorschriften van de Wet des Heren vervuld hadden, keerden zij naar Galilea, naar hun stad Nazaret terug.\nHet Kind groeide op en nam toe in krachten; het werd vervuld van wijsheid en de genade Gods rustte op Hem.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -366,29 +278,22 @@
       "fasting": "",
       "gloria": true,
       "credo": false,
-      "readings": {
-        "first": "Uit de 1e brief van de apostel Johannes 1,5-10.2,1-2.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 2,13-18."
-      },
-      "reading_texts": {
-        "first": "Vrienden, dit is de boodschap die wij van Jezus gehoord hebben\nen aan u doorgeven: God is licht, er is in Hem geen spoor van duisternis.\nAls wij zeggen dat wij gemeenschap met Hem hebben,\nterwijl onze wegen duister zijn, liegen wij met woord en met daad.\nMaar als wij wandelen in het licht zoals Hij zelf is in het licht dan hebben wij\ngemeenschap met elkaar en het bloed van zijn Zoon Jezus reinigt ons van elke zonde.\nAls wij beweren zonder zonde te zijn, bedriegen wij onszelf en woont de waarheid niet in ons.\nAls wij onze zonden belijden, is Hij zo getrouw en genadig,\ndat Hij onze zonden vergeeft en ons reinigt van alle kwaad.\nMaar als wij zeggen dat wij geen zonde bedreven hebben,\nmaken wij Hem tot leugenaar; dan woont zijn woord niet in ons.\nKinderen, ik schrijf u met de bedoeling dat gij niet zoudt zondigen.  Maar ook al zou iemand\nzonde bedrijven: we hebben een voorspreker bij de Vader, Jezus Christus, die geheel zondeloos is,\ndie al onze zonden goedmaakt, en niet alleen die van ons maar die van de hele wereld.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Was de Heer niet voor ons geweest\ntoen de mensen zich tegen ons keerden,\nze hadden ons levend verslonden,\nzo hevig was hun woede.\nDan had het water ons meegesleurd,\nde stroom ons overspoeld.\nWij zouden zijn overspoeld\ndoor het ziedende water.\nHet net is gescheurd en wij,\nwij zijn ontkomen.\nOnze hulp is de naam van de Heer\ndie hemel en aarde gemaakt heeft.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "Na hun vertrek verscheen een engel van de Heer in een droom aan Jozef en sprak: 'Sta op, neem het Kind en zijn moeder, vlucht naar Egypte en blijf daar tot ik u waarschuw, want Herodes komt het Kind zoeken om het te doden.'\nHij stond op en week in de nacht met het Kind en zijn moeder naar Egypte uit.\nDaar bleef hij tot aan de dood van Herodes, opdat in vervulling zou gaan wat de Heer gesproken had door de profeet: Ik heb mijn zoon geroepen uit Egypte.\nZodra Herodes bemerkte, dat hij door de Wijzen om de tuin geleid was, ontstak hij in hevige toorn; hij zond zijn mannen uit en liet in Betlehem en heel het gebied daarvan al de jongens vermoorden van twee jaar en jonger, in overeen­stemming met de tijd waarnaar hij de Wijzen nauwkeurig had gevraagd.\nToen ging in vervulling het woord dat door de profeet Jeremia gesproken was:\nEen klacht werd in Rama gehoord, geween en luid gejammer: Rachel, wenend om haar kinderen, wil niet getroost worden, omdat zij niet meer zijn.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-29": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     }
   },
   "upcoming_saints": [
-    {
-      "date": "14 dec",
-      "mmdd": "12-14",
-      "name": "H. Johannes van het Kruis, priester en kerkleraar",
-      "rank": "Verplichte gedachtenis",
-      "color": "white",
-      "color_nl": "Wit"
-    },
     {
       "date": "21 dec",
       "mmdd": "12-21",
@@ -2020,6 +1925,14 @@
       "rank": "Verplichte gedachtenis",
       "color": "red",
       "color_nl": "Rood"
+    },
+    {
+      "date": "14 dec",
+      "mmdd": "12-14",
+      "name": "H. Johannes van het Kruis, priester en kerkleraar",
+      "rank": "Verplichte gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
     }
   ],
   "koorschool_events": []

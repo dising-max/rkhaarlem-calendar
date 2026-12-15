@@ -81,7 +81,7 @@ UID:liturgy-20270830@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261222
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit het 1e boek Samuël 1\,24-28.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,46-56.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria van de Advent (Paars)
 UID:liturgy-20261222@rkhaarlem.nl
 END:VEVENT
@@ -417,7 +417,7 @@ UID:liturgy-20270928@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Liturgische dag: Geboorte van de Heer – Kerstmis\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Hoogfeest\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 52\,7-10.\n- Tweede lezing: Uit de brief aan de Hebreeën 1\,1-6.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 1\,1-18.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Geboorte van de Heer – Kerstmis\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Hoogfeest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Geboorte van de Heer – Kerstmis (Wit)
 UID:liturgy-20261225@rkhaarlem.nl
 END:VEVENT
@@ -513,7 +513,7 @@ UID:liturgy-20270827@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261219
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van de Advent\n\nMislezingen van de dag:\n- Eerste lezing: Uit het boek Rechters 13\,2-7.24-25a.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,5-25.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van de Advent\n\nMislezingen van de dag:\n- Eerste lezing: Uit het boek Rechters 13\,2-7.24-25a.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria van de Advent (Paars)
 UID:liturgy-20261219@rkhaarlem.nl
 END:VEVENT
@@ -693,7 +693,7 @@ UID:liturgy-20271123@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261221
-DESCRIPTION:Liturgische dag: H. Petrus Canisius\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Lezing uit het Hooglied 2\,8-14.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,39-45.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: H. Petrus Canisius\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Petrus Canisius\, priester en kerkleraar (Wit)
 UID:liturgy-20261221@rkhaarlem.nl
 END:VEVENT
@@ -747,7 +747,7 @@ UID:liturgy-20270225@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261228
-DESCRIPTION:Liturgische dag: HH. Onnozele Kinderen\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 1\,5-10.2\,1-2.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 2\,13-18.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: HH. Onnozele Kinderen\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:HH. Onnozele Kinderen\, martelaren (Rood)
 UID:liturgy-20261228@rkhaarlem.nl
 END:VEVENT
@@ -974,6 +974,12 @@ SUMMARY:H. Isidorus\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270404@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271214
+DESCRIPTION:Liturgische dag: H. Johannes van het Kruis\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes van het Kruis\, priester en kerkleraar (Wit)
+UID:liturgy-20271214@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270920
 DESCRIPTION:Liturgische dag: HH. Andreas Kim Taegon\, Paulus Chong Hasang en gezellen\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:HH. Andreas Kim Taegon\, Paulus Chong Hasang en gezellen\, martelaren (Rood)
@@ -1035,7 +1041,7 @@ UID:liturgy-20270927@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 9\,1-6.\n- Tweede lezing: Lezing uit de brief van de apostel Paulus aan Titus 2\,11-14.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 2\,1-14.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria van de Advent (Paars)
 UID:liturgy-20261224@rkhaarlem.nl
 END:VEVENT
@@ -1317,7 +1323,7 @@ UID:liturgy-20271122@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261220
-DESCRIPTION:Liturgische dag: Zondag van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Ja\n\nMislezingen van de dag:\n- Eerste lezing: Uit het 2e boek Samuël 7\,1-5.8b-11.16.\n- Tweede lezing: Uit de brief van de heilige apostel Paulus aan de christenen van Rome 16\,25-27.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,26-38.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Zondag van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Zondag van de Advent (Paars)
 UID:liturgy-20261220@rkhaarlem.nl
 END:VEVENT
@@ -1371,7 +1377,7 @@ UID:liturgy-20271129@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261227
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\n\nMislezingen van de dag:\n- Eerste lezing: Uit het boek Genesis 15\,1-6.21\,1-3.\n- Tweede lezing: Uit de brief aan de Hebreeën 11\,8.11-12.17-19.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 2\,22-40.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20261227@rkhaarlem.nl
 END:VEVENT
@@ -1410,12 +1416,6 @@ DTSTART;VALUE=DATE:20271116
 DESCRIPTION:Liturgische dag: H. Margareta van Schotland / H. Gertrudis\, maagd\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Margareta van Schotland / H. Gertrudis\, maagd (Wit)
 UID:liturgy-20271116@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261214
-DESCRIPTION:Liturgische dag: H. Johannes van het Kruis\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Lezing uit het boek Numeri 24\,2-7.15-17a.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 21\,23-27.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:H. Johannes van het Kruis\, priester en kerkleraar (Wit)
-UID:liturgy-20261214@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270917
@@ -1653,7 +1653,7 @@ UID:liturgy-20270926@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261223
-DESCRIPTION:Liturgische dag: H. Johannes van Kenty\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Quatertemperdag van de Advent\n\nMislezingen van de dag:\n- Eerste lezing: Uit de profeet Maleachi 3\,1-4.23-24.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,57-66.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: H. Johannes van Kenty\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Quatertemperdag van de Advent\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Johannes van Kenty\, priester (Wit)
 UID:liturgy-20261223@rkhaarlem.nl
 END:VEVENT
@@ -1977,7 +1977,7 @@ UID:liturgy-20270929@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261226
-DESCRIPTION:Liturgische dag: H. Stefanus\, eerste martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nMislezingen van de dag:\n- Eerste lezing: Uit de Handelingen der apostelen 6\,8-10.7\,54-59.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 10\,17-22.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: H. Stefanus\, eerste martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Stefanus\, eerste martelaar (Rood)
 UID:liturgy-20261226@rkhaarlem.nl
 END:VEVENT
