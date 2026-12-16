@@ -362,6 +362,12 @@ SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270310@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271215
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van de Advent\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Feria van de Advent (Paars)
+UID:liturgy-20271215@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271120
 DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria door het jaar (Groen)
@@ -513,7 +519,7 @@ UID:liturgy-20270827@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261219
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van de Advent\n\nMislezingen van de dag:\n- Eerste lezing: Uit het boek Rechters 13\,2-7.24-25a.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van de Advent\n\nMislezingen van de dag:\n- Eerste lezing: Uit het boek Rechters 13\,2-7.24-25a.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,5-25.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria van de Advent (Paars)
 UID:liturgy-20261219@rkhaarlem.nl
 END:VEVENT
@@ -786,12 +792,6 @@ DTSTART;VALUE=DATE:20271117
 DESCRIPTION:Liturgische dag: H. Elisabeth van Hongarije\, kloosterlinge\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Elisabeth van Hongarije\, kloosterlinge (Wit)
 UID:liturgy-20271117@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit de profeet Sefanja) 3\,1-2.9-13.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 21\,28-32.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
-UID:liturgy-20261215@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270918
@@ -1323,7 +1323,7 @@ UID:liturgy-20271122@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261220
-DESCRIPTION:Liturgische dag: Zondag van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Zondag van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Ja\n\nMislezingen van de dag:\n- Eerste lezing: Uit het 2e boek Samuël 7\,1-5.8b-11.16.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Zondag van de Advent (Paars)
 UID:liturgy-20261220@rkhaarlem.nl
 END:VEVENT
