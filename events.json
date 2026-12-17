@@ -1,16 +1,6 @@
 {
-  "updated_at": "16-12-2026 om 07:59 uur",
+  "updated_at": "17-12-2026 om 08:01 uur",
   "upcoming": [
-    {
-      "title": "Angelusgebed in Mariakapel St. Bavo",
-      "time": "wo 16 dec, 12:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
-    {
-      "title": "Gulden Mis en Avond van de Barmhartigheid",
-      "time": "wo 16 dec, 19:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
     {
       "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
       "time": "do 17 dec, 19:00 uur",
@@ -60,13 +50,23 @@
       "title": "Holy Mass (English) Fourth Sunday of Advent",
       "time": "zo 20 dec, 19:00 uur",
       "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "H. Mis St. Bavo",
+      "time": "ma 21 dec, 09:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "time": "di 22 dec, 19:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
       "count": 183,
-      "next_title": "Angelusgebed in Mariakapel St. Bavo",
-      "next_time": "wo 16 dec, 12:00 uur"
+      "next_title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "next_time": "do 17 dec, 19:00 uur"
     },
     "english-mass.ics": {
       "count": 11,
@@ -75,8 +75,8 @@
     },
     "st-bavo-kathedraal.ics": {
       "count": 98,
-      "next_title": "Angelusgebed in Mariakapel St. Bavo",
-      "next_time": "wo 16 dec, 12:00 uur"
+      "next_title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "next_time": "do 17 dec, 19:00 uur"
     },
     "st-joseph.ics": {
       "count": 40,
@@ -120,23 +120,6 @@
     }
   },
   "ordo_days": {
-    "2026-12-16": {
-      "fasting": "Quatertemperdag van de Advent",
-      "gloria": false,
-      "credo": false,
-      "readings": {
-        "first": "Uit profeet Jesaja 45,6b-8.18.21b-25.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 7,19-23."
-      },
-      "reading_texts": {
-        "first": "Zo spreekt de Heer: Ik ben de Heer, en niemand anders.\nIk boetseer het licht en Ik schept duisternis, Ik maak de vrede en Ik sticht het onheil. Ik de Heer, bewerk dat alles.\nHemel, laat gerechtigheid neerregenen, laat haar neerstromen uit de wolken, en laat de aarde zich openen.\nLaten hemel en aarde redding voortbrengen en ook het recht doen ontspruiten. Ik, de Heer, heb dit alles geschapen.\nDit zegt de Heer, die de hemel geschapen heeft – hij is God! –, die de aarde gemaakt en gevormd heeft en die haar heeft gegrondvest –\nniet als chaos schiep hij de aarde, maar om te bewonen heeft hij haar gevormd: Ik ben de Heer, er is geen ander.\nBuiten mij is er geen god. Alleen ik ben een rechtvaardige God, alleen ik breng redding.\nKeer terug naar mij en laat je redden, ook jullie aan de einden der aarde; want ik ben God, er is geen ander.\nIk heb bij mijzelf gezworen: Uit mijn mond komt gerechtigheid voort, een woord dat ik spreek\nwordt niet herroepen. Voor mij zal elke knie zich buigen en elke tong zal bij mij zweren.\n‘Alleen bij de Heer,’ zal men zeggen, ‘is gerechtigheid en macht te vinden.’\nAllen die zich tegen hem keerden zullen tot hem komen en beschaamd staan.\nHeel het nageslacht van Israël zal bij de Heer recht vinden en zich gelukkig prijzen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Aanhoren wil ik wat God ons zegt.\nDe Heer spreekt woorden van vrede.\nVoor wie Hem eren is zijn hulp nabij:\nzijn glorie komt wonen in ons land.\nTrouw en waarheid omhelzen elkaar,\nrecht en vrede begroeten elkaar met een kus.\nUit de aarde bloeit de waarheid op,\nhet recht ziet uit de hemel toe.\nDe Heer geeft al het goede:\nons land zal vruchten geven.\nHet recht gaat voor God uit\nen baant voor Hem de weg.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "en stuurde ze naar de Heer om te vragen: 'Zijt Gij de Komende, of hebben wij een ander te verwachten?'\nBij Jezus gekomen, zeiden de mannen tot Hem: 'Johannes de Doper heeft ons naar U gestuurd om te vragen: Zijt Gij de Komende, of hebben wij een ander te verwachten?'\nOp dat ogenblik genas Jezus veel mensen van ziekten, kwalen en boze geesten en schonk een groot aantal blinden het gezicht terug.\nHij gaf hun dit antwoord: 'Gaat aan Johannes zeggen wat gij gezien en gehoord hebt: blinden zien en lammen lopen, melaatsen worden gereinigd en doven horen, doden staan op en aan armen wordt de Blijde Boodschap verkondigd.\nGelukkig hij die aan Mij geen aanstoot neemt.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-17": {
       "fasting": "",
       "gloria": false,
@@ -193,11 +176,15 @@
       "gloria": false,
       "credo": true,
       "readings": {
-        "first": "Uit het 2e boek Samuël 7,1-5.8b-11.16."
+        "first": "Uit het 2e boek Samuël 7,1-5.8b-11.16.",
+        "second": "Uit de brief van de heilige apostel Paulus aan de christenen van Rome 16,25-27.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1,26-38."
       },
       "reading_texts": {
         "first": "Toen de koning zijn intrek had genomen in het paleis\nen de Heer hem rust had gegeven door hem van al zijn vijanden te verlossen,\nzei de koning tegen de profeet Natan: ‘Kijk nu toch! Ik woon in een paleis van cederhout,\nterwijl de ark van God in een tent staat.’\n‘Doe wat uw hart u ingeeft,’ antwoordde Natan, ‘de Heer staat u immers terzijde.’\nMaar diezelfde nacht richtte de Heer zich tot Natan:\n‘Zeg tegen mijn dienaar, tegen David: “Dit zegt de Heer:\nWil jij voor mij een huis bouwen om in te wonen?\n“Dit zegt de Heer van de hemelse machten:\nIk heb je achter de kudde vandaan gehaald om mijn volk, Israël, te leiden.\nOp al uw tochten heb Ik u bijgestaan, al uw vijanden heb Ik vernietigd,\nuw naam heb Ik groot gemaakt als die van de groten der aarde.\nIk heb mijn volk Israël een gebied gegeven en het daar geplant om er te wonen.\nHet wordt niet meer opgeschrikt en door geen boosdoeners verdrukt, zoals vroeger,\nin de tijd dat Ik over Israël, mijn volk, rechters had aangesteld.\nIk heb gezorgd dat al uw vijanden u met rust laten. De Heer kondigt u aan dat Hij voor u een huis zal oprichten.\nZo zal uw huis en uw koninklijke macht altijd standhouden; uw troon staat vast voor eeuwig.”\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Uw gunsten, Heer, wil ik bezingen,\nuw trouw verkondigen aan elk geslacht.\nGij hebt gezegd; mijn gunst blijft eeuwig duren,\nde hemel is de grondslag van mijn trouw.\nIk heb met David een verbond gesloten,\nmijn uitverkoren dienaar met een eed beloofd:\nIk zal uw nageslacht in stand houden voor eeuwig,\nin alle tijden blijft uw troon bestaan.\nHij zal Mij aanroepen: Gij zijt mijn Vader,\nmijn God, de steenrots van mijn heil.\nVoor altijd kan hij rekenen op mijn genade,\nvoor immer blijft mijn bond met hem van kracht\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+        "psalm": "Uw gunsten, Heer, wil ik bezingen,\nuw trouw verkondigen aan elk geslacht.\nGij hebt gezegd; mijn gunst blijft eeuwig duren,\nde hemel is de grondslag van mijn trouw.\nIk heb met David een verbond gesloten,\nmijn uitverkoren dienaar met een eed beloofd:\nIk zal uw nageslacht in stand houden voor eeuwig,\nin alle tijden blijft uw troon bestaan.\nHij zal Mij aanroepen: Gij zijt mijn Vader,\nmijn God, de steenrots van mijn heil.\nVoor altijd kan hij rekenen op mijn genade,\nvoor immer blijft mijn bond met hem van kracht\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Broeders en zusters, aan Hem die de macht heeft u sterk te maken volgens het evangelie van Jezus Christus, dat ik verkondig, volgens de openbaring van het mysterie, dat eeuwenlang verzwegen bleef\nmaar nu is onthuld, en dat krachtens de opdracht van de eeuwige God\naan de hand van profetische geschrif­ten is meegedeeld aan alle heiden­volken\nom hen te brengen tot de gehoorzaamheid van het geloof\naan Hem, de enige, alwijze God, zij de heerlijk­heid\ndoor Jezus Christus in de eeuwen der eeuwen! Amen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd werd de engel Gabriel van Godswege gezonden naar een stad in Galilea, Nazaret,\ntot een maagd die verloofd was met een man die Jozef heette, uit het huis van David; de naam van de maagd was Maria.\nHij trad bij haar binnen en sprak: 'Verheug u, Begenadigde, de Heer is met u!'\nZij schrok van dat woord en vroeg zich af, wat die groet toch wel kon betekenen.\nMaar de engel zei tot haar: 'Vrees niet Maria, want gij hebt genade gevonden bij God.\nZie, gij zult zwanger worden en een zoon ter wereld brengen, die gij de naam Jezus moet geven.\nHij zal groot zijn en Zoon van de Allerhoogste genoemd worden. God de Heer zal Hem de troon van zijn vader David schenken\nen Hij zal in eeuwigheid koning zijn over het huis van Jakob en aan zijn koningschap zal nooit een einde komen.'\nMaria echter sprak tot de engel: 'Hoe zal dit geschieden, daar ik geen gemeenschap heb met een man?'\nHierop gaf de engel haar ten antwoord: 'De heilige Geest zal over u komen en de kracht van de Allerhoog­ste zal u overschadu­wen; daarom ook zal wat ter wereld wordt gebracht heilig genoemd worden, Zoon van God.\nWeet, dat zelfs Elisabet, uw bloedver­wante, in haar ouderdom een zoon heeft ontvangen en, ofschoon zij onvruchtbaar heette, is zij nu in haar zesde maand;\nwant voor God is niets onmogelijk.'\nNu zei Maria: 'Zie de dienstmaagd des Heren; mij geschiede naar uw woord.' En de engel ging van haar heen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
       },
       "collect_la": "",
       "collect_title": ""
@@ -206,8 +193,13 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {},
-      "reading_texts": {},
+      "readings": {
+        "first": "Lezing uit het Hooglied 2,8-14."
+      },
+      "reading_texts": {
+        "first": "Hoor, daar is mijn lief! Kijk, daar komt hij aan: springend komt hij over de bergen, over de heuvels komt hij aangesneld.\nMijn lief is als een gazel, hij lijkt wel het jong van een hert. Daar staat hij\nachter de muur van ons huis. Hij ziet door het venster en kijkt door de tralies naar binnen\nNu roept mijn lief en zegt tegen mij: Sta op, mijn liefste, kom toch, mijn schoonste.\nKijk maar, de winter is heen, de regentijd voorgoed voorbij.\nop het veld staan weer bloemen; de tijd om te zingen breekt aan; de roep van de tortel klinkt over het land.\nDe vijgeboom draagt zijn eerste vruchten al, en wat ruikt de bloeiende wijnstok heerlijk!\nSta op, mijn liefste, kom toch, mijn schoonste!\nMijn duif, verscholen in de spleten van de rots, in de holten van de bergwand,\nlaat mij je gezicht zien, laat mij je stem horen, want je stem is zo mooi, je gezicht zo lieftallig!\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Eert dan de Heer met citerspel,\nen speelt voor Hem op de harp.\nZingt voor de Heer een nieuw lied,\neen schoon en schallend refrein.\nEeuwig blijft staan het plan van de Heer,\nwat Hij heeft beraamd geldt van geslacht tot geslacht.\nGelukkig het volk dat de Heer heeft als God,\nde natie door Hem tot zijn erfdeel gekozen.\nDaarom vertrouwt ons hart op de Heer,\nis Hij ons een schild en een helper.\nJa, om Hem is ons hart verblijd,\nop zijn heilige Naam vertrouwen wij.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
       "collect_la": "",
       "collect_title": ""
     },
@@ -284,6 +276,15 @@
       "collect_title": ""
     },
     "2026-12-30": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {},
+      "reading_texts": {},
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2026-12-31": {
       "fasting": "",
       "gloria": false,
       "credo": false,

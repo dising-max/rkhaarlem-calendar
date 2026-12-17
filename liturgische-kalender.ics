@@ -182,12 +182,6 @@ SUMMARY:H. Januarius\, bisschop en martelaar (Rood)
 UID:liturgy-20270919@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van de Advent\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 45\,6b-8.18.21b-25.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 7\,19-23.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
-UID:liturgy-20261216@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270824
 DESCRIPTION:Liturgische dag: H. Bartolomeüs\, apostel\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Bartolomeüs\, apostel (Rood)
@@ -699,7 +693,7 @@ UID:liturgy-20271123@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261221
-DESCRIPTION:Liturgische dag: H. Petrus Canisius\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: H. Petrus Canisius\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Lezing uit het Hooglied 2\,8-14.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Petrus Canisius\, priester en kerkleraar (Wit)
 UID:liturgy-20261221@rkhaarlem.nl
 END:VEVENT
@@ -1323,7 +1317,7 @@ UID:liturgy-20271122@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261220
-DESCRIPTION:Liturgische dag: Zondag van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Ja\n\nMislezingen van de dag:\n- Eerste lezing: Uit het 2e boek Samuël 7\,1-5.8b-11.16.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Zondag van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Ja\n\nMislezingen van de dag:\n- Eerste lezing: Uit het 2e boek Samuël 7\,1-5.8b-11.16.\n- Tweede lezing: Uit de brief van de heilige apostel Paulus aan de christenen van Rome 16\,25-27.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,26-38.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Zondag van de Advent (Paars)
 UID:liturgy-20261220@rkhaarlem.nl
 END:VEVENT
@@ -1920,6 +1914,12 @@ DTSTART;VALUE=DATE:20270311
 DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270311@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271216
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Feria van de Advent (Paars)
+UID:liturgy-20271216@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271121
