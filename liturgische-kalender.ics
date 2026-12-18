@@ -81,7 +81,7 @@ UID:liturgy-20270830@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261222
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit het 1e boek Samuël 1\,24-28.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria van de Advent (Paars)
 UID:liturgy-20261222@rkhaarlem.nl
 END:VEVENT
@@ -693,7 +693,7 @@ UID:liturgy-20271123@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261221
-DESCRIPTION:Liturgische dag: H. Petrus Canisius\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Lezing uit het Hooglied 2\,8-14.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: H. Petrus Canisius\, priester en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Lezing uit het Hooglied 2\,8-14.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,39-45.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Petrus Canisius\, priester en kerkleraar (Wit)
 UID:liturgy-20261221@rkhaarlem.nl
 END:VEVENT
@@ -1310,6 +1310,12 @@ SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270312@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271217
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag) • Quatertemperdag van de Advent\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Feria van de Advent (Paars)
+UID:liturgy-20271217@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271122
 DESCRIPTION:Liturgische dag: H. Cecilia\, maagd en martelares\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Cecilia\, maagd en martelares (Rood)
@@ -1740,12 +1746,6 @@ DTSTART;VALUE=DATE:20270825
 DESCRIPTION:Liturgische dag: H. Lodewijk / H. Jozef van Calasanz\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Lodewijk / H. Jozef van Calasanz (Wit)
 UID:liturgy-20270825@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit het boek Genesis 49\,2.8-10.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 1\,1-17.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
-UID:liturgy-20261217@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270730

@@ -1,11 +1,6 @@
 {
-  "updated_at": "17-12-2026 om 08:01 uur",
+  "updated_at": "18-12-2026 om 08:03 uur",
   "upcoming": [
-    {
-      "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
-      "time": "do 17 dec, 19:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
     {
       "title": "H. Mis St. Bavo",
       "time": "vr 18 dec, 09:00 uur",
@@ -60,13 +55,18 @@
       "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
       "time": "di 22 dec, 19:00 uur",
       "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "Angelusgebed in Mariakapel St. Bavo",
+      "time": "wo 23 dec, 12:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
       "count": 183,
-      "next_title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
-      "next_time": "do 17 dec, 19:00 uur"
+      "next_title": "H. Mis St. Bavo",
+      "next_time": "vr 18 dec, 09:00 uur"
     },
     "english-mass.ics": {
       "count": 11,
@@ -75,8 +75,8 @@
     },
     "st-bavo-kathedraal.ics": {
       "count": 98,
-      "next_title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
-      "next_time": "do 17 dec, 19:00 uur"
+      "next_title": "H. Mis St. Bavo",
+      "next_time": "vr 18 dec, 09:00 uur"
     },
     "st-joseph.ics": {
       "count": 40,
@@ -120,23 +120,6 @@
     }
   },
   "ordo_days": {
-    "2026-12-17": {
-      "fasting": "",
-      "gloria": false,
-      "credo": false,
-      "readings": {
-        "first": "Uit het boek Genesis 49,2.8-10.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 1,1-17."
-      },
-      "reading_texts": {
-        "first": "Kom hier en luister, zonen van Jakob, luister naar Israël, je vader.\nJuda, jou zullen je broers bejubelen, voor jou buigt de vijand de nek, voor jou zullen mijn zonen zich buigen.\nSterk als een jonge leeuw ben jij, je verovert je prooi, mijn zoon, en keert naar je leger terug.\nJuda gaat liggen als een leeuw, vol majesteit vlijt hij zich neer – wie zou hem durven wekken?\nIn Juda’s handen zal de scepter blijven, tussen zijn voeten de heersersstaf,\ntotdat hij komt die er recht op heeft, die alle volken zullen dienen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Geef, o God, uw wetten aan de koning,\nuw gerechtigheid aan de koningszoon.\nMoge hij uw volk rechtvaardig besturen,\nuw arme volk naar recht en wet.\nDe bergen zullen de vrede brengen,\nde heuvelen gerechtigheid voor het volk.\nMoge Hij recht doen aan de zwakken,\nredding bieden aan de armen.\nMoge in zijn dagen de rechtvaardige bloeien,\nde vrede wereldwijd zijn tot de maan niet meer bestaat.\nMoge Hij heersen van zee tot zee,\nvan de Grote Rivier tot de einden der aarde.\nZijn Naam zal eeuwig bestaan,\nzijn Naam zal voortleven zolang de zon zal schijnen.\nMen zal wensen gezegend te worden als hij,\nen alle volken prijzen hem gelukkig.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "Geslachtslijst van Jezus Chris­tus, zoon van David, zoon van Abra­ham.\nwas de vader van Isaak, Isaak van Jakob, Jakob van Juda en zijn broers;\nJuda was de vader van Peres en Zerach, die uit Tamar geboren werden;\nPeres was de vader van Chesron, Chesron van Aram,\nAram van Amminadab, Amminadab van Nachson, Nachson van Salmon,\nSalmon van Boaz, die uit Rachab geboren werd; Boaz was de vader van Obed, geboren uit Ruth;\nObed was de vader van Isai en Isai van David, de koning.\nDavid was de vader van Salomo, die geboren werd uit de vrouw van Uria;\nSalomo was de vader van Rechabe­am, Recha­beam van Abia, Abia van Asa,\nA­sa van Josafat, Josafat van Joram, Joram van Uzzia,\nUzzia van Jotam, Jotam van Achaz, Achaz van Hizkia,\nHizkia van Manasse, Manasse van Amon, Amon van Josia,\nJosia van Jechonja en zijn broers in de tijd van de Babyloni­sche ballingschap.\nNa de Baby­lonische ballingschap werd Jechonja de vader van Sealtiel, Sealtiel van Zerubbabel,\nZerubbabel van Abiud, Abiud van Eljakim, Eljakim van Azor,\nAzor van Sadok, Sadok van Achim, Achim van Eliud,\nEliud van Eleazar van Mattan, Mattan van Jakob.\nJakob nu was de vader van Jozef, de man van Maria, en uit haar werd geboren Jezus die Christus genoemd wordt.\nIn het geheel zijn er dus van Abraham tot David veertien geslach­ten, van David tot de Babylonische ballingschap ook veertien geslachten en van de Babylonische ballingschap tot de Christus eveneens veertien geslachten.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-18": {
       "fasting": "Wekelijkse onthoudingsdag (vrijdag) • Quatertemperdag van de Advent",
       "gloria": false,
@@ -194,11 +177,14 @@
       "gloria": false,
       "credo": false,
       "readings": {
-        "first": "Lezing uit het Hooglied 2,8-14."
+        "first": "Lezing uit het Hooglied 2,8-14.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1,39-45."
       },
       "reading_texts": {
         "first": "Hoor, daar is mijn lief! Kijk, daar komt hij aan: springend komt hij over de bergen, over de heuvels komt hij aangesneld.\nMijn lief is als een gazel, hij lijkt wel het jong van een hert. Daar staat hij\nachter de muur van ons huis. Hij ziet door het venster en kijkt door de tralies naar binnen\nNu roept mijn lief en zegt tegen mij: Sta op, mijn liefste, kom toch, mijn schoonste.\nKijk maar, de winter is heen, de regentijd voorgoed voorbij.\nop het veld staan weer bloemen; de tijd om te zingen breekt aan; de roep van de tortel klinkt over het land.\nDe vijgeboom draagt zijn eerste vruchten al, en wat ruikt de bloeiende wijnstok heerlijk!\nSta op, mijn liefste, kom toch, mijn schoonste!\nMijn duif, verscholen in de spleten van de rots, in de holten van de bergwand,\nlaat mij je gezicht zien, laat mij je stem horen, want je stem is zo mooi, je gezicht zo lieftallig!\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Eert dan de Heer met citerspel,\nen speelt voor Hem op de harp.\nZingt voor de Heer een nieuw lied,\neen schoon en schallend refrein.\nEeuwig blijft staan het plan van de Heer,\nwat Hij heeft beraamd geldt van geslacht tot geslacht.\nGelukkig het volk dat de Heer heeft als God,\nde natie door Hem tot zijn erfdeel gekozen.\nDaarom vertrouwt ons hart op de Heer,\nis Hij ons een schild en een helper.\nJa, om Hem is ons hart verblijd,\nop zijn heilige Naam vertrouwen wij.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+        "psalm": "Eert dan de Heer met citerspel,\nen speelt voor Hem op de harp.\nZingt voor de Heer een nieuw lied,\neen schoon en schallend refrein.\nEeuwig blijft staan het plan van de Heer,\nwat Hij heeft beraamd geldt van geslacht tot geslacht.\nGelukkig het volk dat de Heer heeft als God,\nde natie door Hem tot zijn erfdeel gekozen.\nDaarom vertrouwt ons hart op de Heer,\nis Hij ons een schild en een helper.\nJa, om Hem is ons hart verblijd,\nop zijn heilige Naam vertrouwen wij.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die dagen reisde Maria met spoed naar het bergland, naar een stad in Judea.\nZij ging het huis van Zacharias binnen en groette Elisabet.\nZodra Elisabet de groet van Maria hoorde, sprong het kind op in haar schoot; Elisabet werd vervuld met de heilige Geest\nen riep met luider stemme uit: 'Gij zijt gezegend onder de vrouwen en gezegend is de vrucht van uw schoot.\nWaaraan heb ik het te danken, dat de moeder van mijn Heer naar mij toe komt?\nZie, zodra de klank van uw groet mijn oor bereikte, sprong het kind van vreugde op in mijn schoot.\nZalig zij die geloofd heeft, dat tot vervulling zal komen wat haar vanwege de Heer gezegd is.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
       },
       "collect_la": "",
       "collect_title": ""
@@ -207,8 +193,13 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {},
-      "reading_texts": {},
+      "readings": {
+        "first": "Uit het 1e boek Samuël 1,24-28."
+      },
+      "reading_texts": {
+        "first": "In die dagen nam Hanna Samuel mee naar Silo met een driejarige stier, een efa meel en een zak wijn.\nZe slachtten de stier en brachten de jongen naar Eli.\nDaar zei Hanna: ‘Neem me niet kwalijk, heer, zo waar u leeft, ik ben de vrouw die destijds hier bij u tot de Heer heeft gebeden.\nOm deze zoon heb ik gebeden, en de Heer heeft mij gegeven waar ik om heb gevraagd.\nNu geef ik hem op mijn beurt aan de Heer, voor alle dagen die hem gegeven zijn.’ Toen knielde Eli voor de Heer,\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "De Heer doet mijn hart van vreugde slaan\nmijn God heeft mijn hoofd omhoog geheven.\nNu sta ik mijn medebedingers te woord\nomdat ik zijn bijstand geniet.\nDe bogen der dapperen worden gebroken\nde zwakken worden met kracht omgord.\nDe rijken moeten hun brood gaan verdienen\ndie honger leed hoeft geen werk meer te doen\nDe kinderloze baart er zeven,\nde schoot van de moeder verdort.\nDe Heer beschikt over sterven en leven,\nHij leidt naar de dood en roept weer terug.\nDe Heer schenkt armoede evenals rijkdom\nvernedering brengt Hij en eer.\nHij de onmachtige uit het stof\nverheft uit het vuil de geringe;\nHij geeft hem een zetel onder de vorsten.\nWant Hij is de Heer van de zuilen der aarde\nwaarop Hij de aardschijf heeft geplaatst.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
       "collect_la": "",
       "collect_title": ""
     },
@@ -288,6 +279,15 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
+      "readings": {},
+      "reading_texts": {},
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2027-01-01": {
+      "fasting": "",
+      "gloria": true,
+      "credo": true,
       "readings": {},
       "reading_texts": {},
       "collect_la": "",
