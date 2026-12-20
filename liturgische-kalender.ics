@@ -62,6 +62,12 @@ SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270409@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271219
+DESCRIPTION:Liturgische dag: Zondag van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Zondag van de Advent (Paars)
+UID:liturgy-20271219@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271124
 DESCRIPTION:Liturgische dag: HH. Andreas Dung-Lac en gezellen\, martelaren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:HH. Andreas Dung-Lac en gezellen\, martelaren (Rood)
@@ -510,12 +516,6 @@ DTSTART;VALUE=DATE:20270827
 DESCRIPTION:Liturgische dag: H. Monica\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Monica (Wit)
 UID:liturgy-20270827@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Quatertemperdag van de Advent\n\nMislezingen van de dag:\n- Eerste lezing: Uit het boek Rechters 13\,2-7.24-25a.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,5-25.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
-UID:liturgy-20261219@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270515
@@ -2181,7 +2181,7 @@ UID:liturgy-20271130@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270103
-DESCRIPTION:Liturgische dag: Allerheiligste Naam van Jezus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Allerheiligste Naam van Jezus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 60\,1-6.\n- Tweede lezing: Uit de brief van de heilige apostel Paulus aan de christenen van Efeze 3\,2-3a.5-6.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 2\,1-12.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Allerheiligste Naam van Jezus (Wit)
 UID:liturgy-20270103@rkhaarlem.nl
 END:VEVENT
