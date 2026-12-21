@@ -298,6 +298,14 @@ SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste e
 UID:20270313-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270314T091500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270314T083000Z
+SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
+UID:20270314-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:zondag 27 december\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20261227T094500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
@@ -320,5 +328,13 @@ LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
 DTSTART:20261224T180000Z
 SUMMARY:Heilige Mis Gezinsviering met kerstspel
 UID:20261224-1900-stjosephkerkjansstraat432-heiligemisgezinsvier@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270314T104500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270314T100000Z
+SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
+UID:20270314-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
 END:VEVENT
 END:VCALENDAR

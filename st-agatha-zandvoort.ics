@@ -19,6 +19,14 @@ UID:20270124-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270314T094500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20270314T090000Z
+SUMMARY:- St. Agatha Zandvoort
+UID:20270314-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270103T094500Z
 LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
 DTSTART:20270103T090000Z
@@ -32,14 +40,6 @@ LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
 DTSTART:20261224T210000Z
 SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
 UID:20261224-2200-stagathagrotekrocht452042-heiligemisnachtmisva@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261220T094500Z
-LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20261220T090000Z
-SUMMARY:- St. Agatha Zandvoort
-UID:20261220-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
