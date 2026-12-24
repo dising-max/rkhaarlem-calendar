@@ -1,16 +1,6 @@
 {
-  "updated_at": "23-12-2026 om 08:09 uur",
+  "updated_at": "24-12-2026 om 08:09 uur",
   "upcoming": [
-    {
-      "title": "Angelusgebed in Mariakapel St. Bavo",
-      "time": "wo 23 dec, 12:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
-    {
-      "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
-      "time": "wo 23 dec, 19:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
     {
       "title": "Kerstverhaal voor kinderen",
       "time": "do 24 dec, 17:00 uur",
@@ -60,13 +50,23 @@
       "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
       "time": "vr 25 dec, 10:00 uur",
       "location": "O.L.V. Onbevlekt Ontvangen"
+    },
+    {
+      "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
+      "time": "vr 25 dec, 10:00 uur",
+      "location": "St. Agatha"
+    },
+    {
+      "title": "Woord en Communieviering Dagviering van het Hoogfeest van Kerstmis",
+      "time": "vr 25 dec, 10:00 uur",
+      "location": "Moeder van de Verlosser"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
       "count": 184,
-      "next_title": "Angelusgebed in Mariakapel St. Bavo",
-      "next_time": "wo 23 dec, 12:00 uur"
+      "next_title": "Kerstverhaal voor kinderen",
+      "next_time": "do 24 dec, 17:00 uur"
     },
     "english-mass.ics": {
       "count": 11,
@@ -75,8 +75,8 @@
     },
     "st-bavo-kathedraal.ics": {
       "count": 98,
-      "next_title": "Angelusgebed in Mariakapel St. Bavo",
-      "next_time": "wo 23 dec, 12:00 uur"
+      "next_title": "Viering voor kinderen",
+      "next_time": "do 24 dec, 17:00 uur"
     },
     "st-joseph.ics": {
       "count": 40,
@@ -115,28 +115,11 @@
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "H. Johannes van Kenty, priester (Wit)",
+      "next_title": "Feria van de Advent (Paars)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
   "ordo_days": {
-    "2026-12-23": {
-      "fasting": "Quatertemperdag van de Advent",
-      "gloria": false,
-      "credo": false,
-      "readings": {
-        "first": "Uit de profeet Maleachi 3,1-4.23-24.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1,57-66."
-      },
-      "reading_texts": {
-        "first": "Dit zegt de Heer God: Let op, Ik zal mijn bode zenden; hij zal de weg voor mij effenen.\nOpeens zal hij naar zijn tempel komen, de Heer naar wie jullie uitzien, de engel van het verbond\nnaar wie jullie verlangen. Komen zal hij – zegt de Heer van de hemelse machten.\nWie zal die dag kunnen doorstaan? Wie zal overeind blijven wanneer hij verschijnt?\nHij is als het vuur van een smid, als het loog van een wolwasser.\nHij zal zitting houden als iemand die zilver smelt en het zuivert; de zonen van Levi zal hij zuiveren\nen zeven als goud en zilver, en dan zullen ze op de juiste wijze offeren aan de Heer.\nDe offers van Juda en Jeruzalem zullen de Heer met vreugde vervullen,\nzoals in vroeger jaren, zoals in de dagen van weleer.\nVoordat de dag van de Heer aanbreekt, die groot is en ontzagwekkend, stuur ik jullie de profeet Elia,\nen hij zal ervoor zorgen dat ouders zich verzoenen met hun kinderen\nen kinderen zich verzoenen met hun ouders. Anders zou ik het land volledig moeten vernietigen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Toon mij uw wegen, Heer,\nEn maak mij uw paden bekend;\nWijs mij de weg van uw waarheid en onderricht mij,\nwant U bent de God die mij redt.\nGoed en rechtvaardig is de Heer,\nHij wijst zondaars de weg,\nWie nederig zijn leidt Hij in het rechte spoor,\nHij leert hun zijn paden te gaan.\nLiefde en trouw zijn de weg van de Heer\nvoor wie de wetten van zijn verbond onderhouden.\nDe Heer is een vriend van wie hem vrezen,\nhij maakt hen vertrouwd met zijn verbond.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd brak voor Elisabet het ogenblik aan, dat zij moeder werd; zij schonk het leven aan een zoon.\nToen de buren en de familie hoorden, hoe groot de barmhartigheid was die de Heer aan haar had betoond, deelden zij in haar vreugde.\nOp de achtste dag kwam men het kind besnijden en ze wilden het naar zijn vader Zacharias noemen.\nMaar zijn moeder zei daarop: 'Neen, het moet Johannes heten.'\nZij antwoord­den haar: 'Maar er is in uw familie niemand die zo heet.'\nMet gebaren vroegen zij toen aan zijn vader, hoe hij het wilde noemen.\nDeze vroeg een schrijftafeltje en schreef er op: 'Johannes zal hij heten.' Ze stonden allen verbaasd.\nOnmiddellijk daarop werd zijn mond geopend, zijn tong losgemaakt en verkondigde hij Gods lof.\nOntzag vervulde alle omwonenden en in heel het bergland van Judea werd al het gebeurde rondverteld.\nIeder die het hoorde, dacht er over na en vroeg zich af: 'Wat zal er worden van dit kind?' Want de hand des Heren was met hem.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-24": {
       "fasting": "",
       "gloria": false,
@@ -379,17 +362,26 @@
       },
       "collect_la": "",
       "collect_title": ""
+    },
+    "2027-01-07": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit de 1e brief van de apostel Johannes 4,19-21.5,1-4.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 4,14-22a."
+      },
+      "reading_texts": {
+        "first": "Wij hebben lief, omdat God ons het eerst heeft liefge­had.\nMaar als iemand zegt dat hij God liefheeft, terwijl hij zijn broeder haat, is hij een leugenaar.\nWant als hij zijn broeder die hij ziet niet liefheeft,\nkan hij God niet liefheb­ben die hij nooit heeft gezien.\nDit gebod hebben wij dan ook van Hem gekregen:\nwie God liefheeft moet ook zijn broeder liefhebben.\nIedereen die gelooft dat Jezus de verlosser is, is een kind van God. Welnu,\nwie de vader liefheeft bemint ook het kind.\nWillen wij God liefhebben en zijn geboden onder­hou­den,\ndan moeten wij ook Gods kinderen liefhebben. Dat is onze maatstaf.\nGod bemin­nen wil zeggen zijn geboden onderhouden,\nen zijn geboden zijn niet moeilijk te onder­houden,\nwant ieder die uit God geboren is overwint de wereld. En het wapen\nwaarmee wij de wereld overwinnen is geen ander dan ons geloof.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Geef, o God, uw wetten aan de Koning,\nuw gerechtigheid aan de Koningszoon.\nMoge Hij uw volk rechtvaardig besturen,\nuw arme volk naar recht en wet.\nHij verlost hen van onderdrukking en geweld,\nhun bloed is kostbaar in zijn ogen.\nZonder ophouden zal men voor Hem bidden,\nHem zegen toewensen, dag aan dag.\nZijn Naam zal eeuwig bestaan,\nzijn Naam zal voortleven zolang de zon zal schijnen.\nMen zal wensen gezegend te worden als hij,\nen alle volken prijzen hem gelukkig.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd keerde Jezus in de kracht van de Geest terug naar Galilea\nen men sprak over Hem in heel de streek.\nHij trad nu op als leraar in hun synagogen en werd algemeen geprezen.\nZo kwam Hij ook in Nazaret, waar Hij was grootge­bracht, ging volgens zijn gewoonte\nop de sabbatdag naar de synagoge en stond op om voor te lezen.\nZe reikten Hem de boekrol van de profeet Jesaja aan. Hij opende de rol\nen vond de plaats waar geschreven stond:\nDe geest des Heren is over mij gekomen, omdat Hij mij gezalfd heeft.\nHij heeft mij gezonden om aan armen de Blijde Boodschap te brengen,\naan gevangenen hun vrijlating bekend te maken, en aan blinden, dat zij zullen zien;\nom verdrukten te laten gaan in vrijheid,\nom een genade­jaar af te kondigen van de Heer.\nDaarop rolde Hij het boek dicht, gaf het terug aan de dienaar en ging zitten.\nIn de synagoge waren aller ogen gespannen op hem gevestigd.\nToen begon Hij hen toe te spreken: 'Het Schriftwoord\ndat gij zojuist gehoord hebt, is thans in vervulling gegaan.'\nAllen bevestigden Hem hun instemming en verbaasden zich,\ndat woorden, zo vol genade uit zijn mond vloeiden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
     }
   },
   "upcoming_saints": [
-    {
-      "date": "23 dec",
-      "mmdd": "12-23",
-      "name": "H. Johannes van Kenty, priester",
-      "rank": "Vrije gedachtenis",
-      "color": "white",
-      "color_nl": "Wit"
-    },
     {
       "date": "25 dec",
       "mmdd": "12-25",
@@ -2018,6 +2010,14 @@
       "date": "21 dec",
       "mmdd": "12-21",
       "name": "H. Petrus Canisius, priester en kerkleraar",
+      "rank": "Vrije gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "23 dec",
+      "mmdd": "12-23",
+      "name": "H. Johannes van Kenty, priester",
       "rank": "Vrije gedachtenis",
       "color": "white",
       "color_nl": "Wit"

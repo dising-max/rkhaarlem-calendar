@@ -1244,6 +1244,12 @@ SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270508@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271223
+DESCRIPTION:Liturgische dag: H. Johannes van Kenty\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Johannes van Kenty\, priester (Wit)
+UID:liturgy-20271223@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270101
 DESCRIPTION:Liturgische dag: H. Maria Moeder van God\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Hoogfeest\n\nMislezingen van de dag:\n- Eerste lezing: Lezing uit het boek Numeri 6\,22-27.\n- Tweede lezing: Uit de brief van de heilige apostel Paulus aan de Galaten 4\,4-7.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 2\,16-21.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Maria Moeder van God (Wit)
@@ -1646,12 +1652,6 @@ SUMMARY:HH. Cosmas en Damianus\, martelaren (Rood)
 UID:liturgy-20270926@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DESCRIPTION:Liturgische dag: H. Johannes van Kenty\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\nBoete / Onthouding: Quatertemperdag van de Advent\n\nMislezingen van de dag:\n- Eerste lezing: Uit de profeet Maleachi 3\,1-4.23-24.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 1\,57-66.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:H. Johannes van Kenty\, priester (Wit)
-UID:liturgy-20261223@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270831
 DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria door het jaar (Groen)
@@ -1887,7 +1887,7 @@ UID:liturgy-20270324@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270107
-DESCRIPTION:Liturgische dag: H. Raymundus van Peñafort\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: H. Raymundus van Peñafort\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 4\,19-21.5\,1-4.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 4\,14-22a.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Raymundus van Peñafort\, priester (Wit)
 UID:liturgy-20270107@rkhaarlem.nl
 END:VEVENT
