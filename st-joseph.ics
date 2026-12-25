@@ -34,14 +34,6 @@ SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
 UID:20270131-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:donderdag 24 december\, 22:00 uur - St. Joseph Haarlem\nHeilige Mis Nachtmis van het Hoogfeest van Kerstmis\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261224T221500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20261224T210000Z
-SUMMARY:Heilige Mis Nachtmis van het Hoogfeest van Kerstmis
-UID:20261224-2200-stjosephkerkjansstraat432-heiligemisnachtmisva@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270103T091500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
@@ -304,14 +296,6 @@ LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
 DTSTART:20270117T100000Z
 SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
 UID:20270117-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:donderdag 24 december\, 19:00 uur - St. Joseph Haarlem\nHeilige Mis Gezinsviering met kerstspel\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261224T191500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20261224T180000Z
-SUMMARY:Heilige Mis Gezinsviering met kerstspel
-UID:20261224-1900-stjosephkerkjansstraat432-heiligemisgezinsvier@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/

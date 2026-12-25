@@ -608,6 +608,12 @@ SUMMARY:H. Lidwina van Schiedam\, maagd (Wit)
 UID:liturgy-20270414@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271224
+DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Feria van de Advent (Paars)
+UID:liturgy-20271224@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270102
 DESCRIPTION:Liturgische dag: HH. Basilius de Grote en Gregorius van Nazianze\, bisschoppen en kerkleraren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 2\,22-28.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 1\,19-28.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:HH. Basilius de Grote en Gregorius van Nazianze\, bisschoppen en kerkleraren (Wit)
@@ -1040,12 +1046,6 @@ SUMMARY:H. Vincentius a Paulo\, priester (Wit)
 UID:liturgy-20270927@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Liturgische dag: Feria van de Advent\nKerkelijke tijd: Advent\nLiturgische kleur: Paars\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 9\,1-6.\n- Tweede lezing: Lezing uit de brief van de apostel Paulus aan Titus 2\,11-14.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 2\,1-14.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Feria van de Advent (Paars)
-UID:liturgy-20261224@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270615
 DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria door het jaar (Groen)
@@ -1287,7 +1287,7 @@ UID:liturgy-20270325@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270108
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 5\,5-13.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 5\,12-16.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20270108@rkhaarlem.nl
 END:VEVENT

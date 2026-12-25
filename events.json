@@ -1,51 +1,6 @@
 {
-  "updated_at": "24-12-2026 om 08:09 uur",
+  "updated_at": "25-12-2026 om 08:11 uur",
   "upcoming": [
-    {
-      "title": "Kerstverhaal voor kinderen",
-      "time": "do 24 dec, 17:00 uur",
-      "location": "O.L.V. Onbevlekt Ontvangen"
-    },
-    {
-      "title": "Viering voor kinderen",
-      "time": "do 24 dec, 17:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
-    {
-      "title": "Heilige Mis Gezinsviering met kerstspel",
-      "time": "do 24 dec, 19:00 uur",
-      "location": "St. Josephkerk"
-    },
-    {
-      "title": "Heilige Mis Nachtmis van het Hoogfeest van Kerstmis",
-      "time": "do 24 dec, 19:30 uur",
-      "location": "Moeder van de Verlosser"
-    },
-    {
-      "title": "Heilige Mis Nachtmis van het Hoogfeest van Kerstmis",
-      "time": "do 24 dec, 20:00 uur",
-      "location": "O.L.V. Onbevlekt Ontvangen"
-    },
-    {
-      "title": "Heilige Mis Eerste Nachtmis van het Hoogfeest van Kerstmis",
-      "time": "do 24 dec, 20:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
-    {
-      "title": "Heilige Mis Nachtmis van het Hoogfeest van Kerstmis",
-      "time": "do 24 dec, 22:00 uur",
-      "location": "St. Agatha"
-    },
-    {
-      "title": "Heilige Mis Nachtmis van het Hoogfeest van Kerstmis",
-      "time": "do 24 dec, 22:00 uur",
-      "location": "St. Josephkerk"
-    },
-    {
-      "title": "Heilige Mis Tweede Nachtmis van het Hoogfeest van Kerstmis",
-      "time": "do 24 dec, 22:30 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
     {
       "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
       "time": "vr 25 dec, 10:00 uur",
@@ -60,13 +15,58 @@
       "title": "Woord en Communieviering Dagviering van het Hoogfeest van Kerstmis",
       "time": "vr 25 dec, 10:00 uur",
       "location": "Moeder van de Verlosser"
+    },
+    {
+      "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
+      "time": "vr 25 dec, 10:00 uur",
+      "location": "St. Josephkerk"
+    },
+    {
+      "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
+      "time": "vr 25 dec, 10:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
+      "time": "vr 25 dec, 10:00 uur",
+      "location": "H. Antonius"
+    },
+    {
+      "title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
+      "time": "za 26 dec, 10:00 uur",
+      "location": "St. Josephkerk"
+    },
+    {
+      "title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
+      "time": "za 26 dec, 10:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "Heilige Mis H. Familie, Jezus, Maria, Jozef",
+      "time": "zo 27 dec, 09:30 uur",
+      "location": "St. Josephkerk"
+    },
+    {
+      "title": "Heilige Mis H. Familie, Jezus, Maria, Jozef",
+      "time": "zo 27 dec, 10:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "- St. Agatha Zandvoort",
+      "time": "zo 27 dec, 10:00 uur",
+      "location": "St. Agatha"
+    },
+    {
+      "title": "- O.L.V. Onbevlekt Ontvangen Overveen",
+      "time": "zo 27 dec, 10:00 uur",
+      "location": "O.L.V. Onbevlekt Ontvangen"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
-      "count": 184,
-      "next_title": "Kerstverhaal voor kinderen",
-      "next_time": "do 24 dec, 17:00 uur"
+      "count": 176,
+      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
+      "next_time": "vr 25 dec, 10:00 uur"
     },
     "english-mass.ics": {
       "count": 11,
@@ -74,19 +74,19 @@
       "next_time": "zo 3 jan, 19:00 uur"
     },
     "st-bavo-kathedraal.ics": {
-      "count": 98,
-      "next_title": "Viering voor kinderen",
-      "next_time": "do 24 dec, 17:00 uur"
+      "count": 96,
+      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
+      "next_time": "vr 25 dec, 10:00 uur"
     },
     "st-joseph.ics": {
-      "count": 40,
-      "next_title": "Heilige Mis Gezinsviering met kerstspel",
-      "next_time": "do 24 dec, 19:00 uur"
+      "count": 38,
+      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
+      "next_time": "vr 25 dec, 10:00 uur"
     },
     "moeder-van-de-verlosser.ics": {
-      "count": 14,
-      "next_title": "Heilige Mis Nachtmis van het Hoogfeest van Kerstmis",
-      "next_time": "do 24 dec, 19:30 uur"
+      "count": 13,
+      "next_title": "Woord en Communieviering Dagviering van het Hoogfeest van Kerstmis",
+      "next_time": "vr 25 dec, 10:00 uur"
     },
     "antonius-groenmarkt.ics": {
       "count": 0,
@@ -99,9 +99,9 @@
       "next_time": null
     },
     "olv-overveen.ics": {
-      "count": 16,
-      "next_title": "Kerstverhaal voor kinderen",
-      "next_time": "do 24 dec, 17:00 uur"
+      "count": 14,
+      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
+      "next_time": "vr 25 dec, 10:00 uur"
     },
     "antonius-aerdenhout.ics": {
       "count": 1,
@@ -109,35 +109,17 @@
       "next_time": "vr 25 dec, 10:00 uur"
     },
     "st-agatha-zandvoort.ics": {
-      "count": 15,
-      "next_title": "Heilige Mis Nachtmis van het Hoogfeest van Kerstmis",
-      "next_time": "do 24 dec, 22:00 uur"
+      "count": 14,
+      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
+      "next_time": "vr 25 dec, 10:00 uur"
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "Feria van de Advent (Paars)",
+      "next_title": "Geboorte van de Heer – Kerstmis (Wit)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
   "ordo_days": {
-    "2026-12-24": {
-      "fasting": "",
-      "gloria": false,
-      "credo": false,
-      "readings": {
-        "first": "Uit profeet Jesaja 9,1-6.",
-        "second": "Lezing uit de brief van de apostel Paulus aan Titus 2,11-14.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 2,1-14."
-      },
-      "reading_texts": {
-        "first": "Het volk dat in duisternis ronddoolt ziet een schitterend licht.\nZij die in het donker wonen worden door een helder licht beschenen.\nU hebt het volk weer groot gemaakt, diepe vreugde gaf U het,\nblijdschap als de vreugde bij de oogst, zij jubelen als bij het verdelen van de buit.\nHet juk dat op hen drukte, de stok op hun schouder,\nde zweep van de drijver, U hebt ze verbrijzeld, zoals Midjan destijds.\nWant alle dreunend stampende laarzen en met bloed doordrenkte mantels worden verbrand en verteerd door het vuur.\nEen kind is ons geboren, een zoon is ons gegeven; de heerschappij rust op zijn schouders.\nDeze namen zal hij dragen: Wonderbare raadsman, Goddelijke held, Eeuwige vader, Vredevorst.\nGroot is zijn heerschappij, aan de vrede zal geen einde komen.  Davids troon en rijk zijn erop gebouwd,\nze staan vast, in recht en gerechtigheid, van nu tot in eeuwigheid.\nDaarvoor zal hij zich beijveren, de Heer van de hemelse machten.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Zingt voor de Heer een nieuw gezang,\nzingt voor de Heer alle landen.\nZingt voor de Heer, prijst zijn Naam.\nVerkondigt van dag tot dag dat Hij ons redt.\nMeldt aan de naties zijn heerlijkheid,\nzijn wonderdaden aan alle volken.\nDan straalt de hemel en jubelt de aarde,\nde zee neuriet mee met al wat daar leeft;\nDe velden zwaaien met al hun gewassen,\nde woudreuzen buigen hun kruin.\nZij juichen de Heer toe omdat Hij komt,\nHij komt als koning der aarde.\nRechtvaardig zal Hij de wereld regeren,\nde volkeren eerlijk en trouw.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Dierbare, de genade van God, bron van heil voor alle mensen, is op aarde verschenen.\nZe leert ons dat we goddeloze en wereldse begeerten moeten afwijzen en bezonnen,\nrechtvaardig en vroom in deze wereld moeten leven,\nin afwachting van het geluk waarop wij hopen: de verschijning\nvan de majesteit van de grote God en van onze redder Jezus Christus.\nHij heeft zichzelf voor ons gegeven om ons van alle zonde vrij te kopen,\nons te reinigen en ons tot zijn volk te maken, dat vol ijver is om het goede te doen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die dagen kwam er een besluit van keizer Augus­tus, dat er een volkstelling moest gehouden worden in heel zijn rijk.\nDeze volkstelling had voor het eerst plaats toen Quirinius landvoogd van Syrie was.\nAllen gingen op reis, ieder naar zijn eigen stad om zich te laten in­schrijven.\nOok Jozef trok op en omdat hij behoorde tot het huis en geslacht van David, ging hij van Galilea uit de stad Nazaret naar Judea naar de stad van David, Betlehem geheten,\nom zich te laten inschrijven, samen met Maria, zijn verloof­de, die zwanger was.\nTerwijl zij daar verbleven, brak het uur aan waarop zij moeder zou worden;\nzij bracht haar zoon ter wereld, haar eerstgeborene, wikkelde hem in doeken en legde Hem neer in een kribbe, omdat er voor hen geen plaats was in de herberg.\nIn de omgeving bevon­den zich herders die in het open veld gedurende de nacht hun kudde bewaakten.\nPlotseling stond een engel des Heren voor hen en zij werden om­straald door de glorie des Heren, zodat zij door grote vrees werden bevangen.\nMaar de engel sprak tot hen: 'Vreest niet, want zie, ik verkondig u een vreugdevolle boodschap die bestemd is voor het hele volk.\nHeden is u een Redder geboren, Christus de Heer, in de stad van David.\nEn dit zal voor u een teken zijn: gij zult het pasgeboren kind vinden, in doeken gewikkeld en liggend in een kribbe.'\nOpeens voegde zich bij de engel een hemelse heerschare; zij verheer­lijkten God met de woorden:\n'Eer aan God in den hoge en op aarde vrede onder de mensen in wie Hij welbehagen heeft.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-25": {
       "fasting": "",
       "gloria": true,
@@ -376,6 +358,23 @@
         "psalm": "Geef, o God, uw wetten aan de Koning,\nuw gerechtigheid aan de Koningszoon.\nMoge Hij uw volk rechtvaardig besturen,\nuw arme volk naar recht en wet.\nHij verlost hen van onderdrukking en geweld,\nhun bloed is kostbaar in zijn ogen.\nZonder ophouden zal men voor Hem bidden,\nHem zegen toewensen, dag aan dag.\nZijn Naam zal eeuwig bestaan,\nzijn Naam zal voortleven zolang de zon zal schijnen.\nMen zal wensen gezegend te worden als hij,\nen alle volken prijzen hem gelukkig.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
         "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
         "gospel": "In die tijd keerde Jezus in de kracht van de Geest terug naar Galilea\nen men sprak over Hem in heel de streek.\nHij trad nu op als leraar in hun synagogen en werd algemeen geprezen.\nZo kwam Hij ook in Nazaret, waar Hij was grootge­bracht, ging volgens zijn gewoonte\nop de sabbatdag naar de synagoge en stond op om voor te lezen.\nZe reikten Hem de boekrol van de profeet Jesaja aan. Hij opende de rol\nen vond de plaats waar geschreven stond:\nDe geest des Heren is over mij gekomen, omdat Hij mij gezalfd heeft.\nHij heeft mij gezonden om aan armen de Blijde Boodschap te brengen,\naan gevangenen hun vrijlating bekend te maken, en aan blinden, dat zij zullen zien;\nom verdrukten te laten gaan in vrijheid,\nom een genade­jaar af te kondigen van de Heer.\nDaarop rolde Hij het boek dicht, gaf het terug aan de dienaar en ging zitten.\nIn de synagoge waren aller ogen gespannen op hem gevestigd.\nToen begon Hij hen toe te spreken: 'Het Schriftwoord\ndat gij zojuist gehoord hebt, is thans in vervulling gegaan.'\nAllen bevestigden Hem hun instemming en verbaasden zich,\ndat woorden, zo vol genade uit zijn mond vloeiden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2027-01-08": {
+      "fasting": "Wekelijkse onthoudingsdag (vrijdag)",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit de 1e brief van de apostel Johannes 5,5-13.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 5,12-16."
+      },
+      "reading_texts": {
+        "first": "Vrienden, niemand kan de wereld overwinnen dan hij die gelooft dat Jezus de Zoon van God is.\nHij is het die gekomen is met water en bloed, Jezus Christus. Hij is gekomen niet door water alleen,\nmaar door water en door bloed. De Geest betuigt het, omdat de Geest de waarheid is.\nWant er zijn drie getuigen,\nde Geest, het water en het bloed, en deze drie stemmen overeen.\nAls wij het getuigenis van mensen aannemen, dan zeker dat van God, dat zoveel groter gezag heeft;\nGod zelf waarborgt het getuige­nis, dat Hij heeft afgelegd aangaande zijn Zoon.\nWie in de Zoon van God gelooft, draagt Gods getuige­nis in zijn hart. Wie God geen geloof schenkt,\nmaakt Hem tot een leugenaar, want hij weigert Gods eigen getuige­nis over zijn Zoon te aanvaarden.\nEn dit is de zin van het getuigenis: God heeft ons eeuwig leven gegeven en dat leven is in zijn Zoon.\nWie de Zoon heeft, heeft leven gevonden; wie de Zoon van God niet heeft, heeft ook het leven niet.\nIk heb u deze brief geschreven om u er van te overtuigen dat gij eeuwig leven hebt,\ngij allen die waarach­tig gelooft in de Zoon van God.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Loof nu de Heer, Jeruzalem,\nSion, verheerlijk uw God!\nWant Hij heeft uw poorten stevig gegrendeld,\nuw zonen gezegend binnen uw muur.\nHij laat in vrede uw akkers bebouwen\nen voedt u met tarwebloem\nHij zendt zijn bevel uit over de aarde\nen haastig rept zich zijn woord.\nHij is het die Jakob zijn woord heeft gezonden,\nzijn wet en geboden voor Israël.\nNooit was er een volk dat Hij zo heeft behandeld,\ngeen ander maakt Hij zijn wegen bekend.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "Terwijl Jezus eens in een van de steden vertoefde, trof Hij een man aan die overdekt was met melaatsheid.\nToen deze Jezus zag, wierp hij zich ter aarde neer en smeekte Hem: 'Heer, als Gij wilt, kunt Gij mij reinigen.'\nHij stak de hand uit, raakte hem aan en sprak: 'Ik wil, word rein.' En terstond verdween de melaatsheid.\nJezus verbood hem het aan iemand te zeggen. 'Maar,' zo zei Hij, 'ga u laten zien aan de priester\nen offer voor uw reiniging zoals Mozes heeft voorgeschre­ven om hun het bewijs te leveren.'\nIn steeds wijder kring werd over Hem gesproken en grote volksmenig­ten stroomden samen\nom Hem te horen en van hun kwalen genezen te worden.\nHij trok zich telkens terug in de eenzaamheid om te bidden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
       },
       "collect_la": "",
       "collect_title": ""
