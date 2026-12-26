@@ -330,6 +330,14 @@ SUMMARY:English Mass St. Bavo
 UID:20270207-1900-kathedralebasiliekstbavol-englishmassstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270319T084500Z
+LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
+DTSTART:20270319T080000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270319-0900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270224T111500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem

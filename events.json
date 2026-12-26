@@ -1,36 +1,6 @@
 {
-  "updated_at": "25-12-2026 om 08:11 uur",
+  "updated_at": "26-12-2026 om 07:59 uur",
   "upcoming": [
-    {
-      "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "time": "vr 25 dec, 10:00 uur",
-      "location": "O.L.V. Onbevlekt Ontvangen"
-    },
-    {
-      "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "time": "vr 25 dec, 10:00 uur",
-      "location": "St. Agatha"
-    },
-    {
-      "title": "Woord en Communieviering Dagviering van het Hoogfeest van Kerstmis",
-      "time": "vr 25 dec, 10:00 uur",
-      "location": "Moeder van de Verlosser"
-    },
-    {
-      "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "time": "vr 25 dec, 10:00 uur",
-      "location": "St. Josephkerk"
-    },
-    {
-      "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "time": "vr 25 dec, 10:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
-    {
-      "title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "time": "vr 25 dec, 10:00 uur",
-      "location": "H. Antonius"
-    },
     {
       "title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
       "time": "za 26 dec, 10:00 uur",
@@ -60,13 +30,43 @@
       "title": "- O.L.V. Onbevlekt Ontvangen Overveen",
       "time": "zo 27 dec, 10:00 uur",
       "location": "O.L.V. Onbevlekt Ontvangen"
+    },
+    {
+      "title": "- Moeder van de Verlosser Haarlem Schalkwijk",
+      "time": "zo 27 dec, 10:00 uur",
+      "location": "Moeder van de Verlosser"
+    },
+    {
+      "title": "Heilige Mis H. Familie, Jezus, Maria, Jozef",
+      "time": "zo 27 dec, 11:00 uur",
+      "location": "St. Josephkerk"
+    },
+    {
+      "title": "H. Mis St. Bavo",
+      "time": "ma 28 dec, 09:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "time": "di 29 dec, 19:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "Angelusgebed in Mariakapel St. Bavo",
+      "time": "wo 30 dec, 12:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "time": "wo 30 dec, 19:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
-      "count": 176,
-      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "next_time": "vr 25 dec, 10:00 uur"
+      "count": 171,
+      "next_title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
+      "next_time": "za 26 dec, 10:00 uur"
     },
     "english-mass.ics": {
       "count": 11,
@@ -75,18 +75,18 @@
     },
     "st-bavo-kathedraal.ics": {
       "count": 96,
-      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "next_time": "vr 25 dec, 10:00 uur"
+      "next_title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
+      "next_time": "za 26 dec, 10:00 uur"
     },
     "st-joseph.ics": {
-      "count": 38,
-      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "next_time": "vr 25 dec, 10:00 uur"
+      "count": 37,
+      "next_title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
+      "next_time": "za 26 dec, 10:00 uur"
     },
     "moeder-van-de-verlosser.ics": {
-      "count": 13,
-      "next_title": "Woord en Communieviering Dagviering van het Hoogfeest van Kerstmis",
-      "next_time": "vr 25 dec, 10:00 uur"
+      "count": 12,
+      "next_title": "- Moeder van de Verlosser Haarlem Schalkwijk",
+      "next_time": "zo 27 dec, 10:00 uur"
     },
     "antonius-groenmarkt.ics": {
       "count": 0,
@@ -99,45 +99,27 @@
       "next_time": null
     },
     "olv-overveen.ics": {
-      "count": 14,
-      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "next_time": "vr 25 dec, 10:00 uur"
+      "count": 13,
+      "next_title": "- O.L.V. Onbevlekt Ontvangen Overveen",
+      "next_time": "zo 27 dec, 10:00 uur"
     },
     "antonius-aerdenhout.ics": {
-      "count": 1,
-      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "next_time": "vr 25 dec, 10:00 uur"
+      "count": 0,
+      "next_title": null,
+      "next_time": null
     },
     "st-agatha-zandvoort.ics": {
-      "count": 14,
-      "next_title": "Heilige Mis Dagmis van het Hoogfeest van Kerstmis",
-      "next_time": "vr 25 dec, 10:00 uur"
+      "count": 13,
+      "next_title": "- St. Agatha Zandvoort",
+      "next_time": "zo 27 dec, 10:00 uur"
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "Geboorte van de Heer – Kerstmis (Wit)",
+      "next_title": "H. Stefanus, eerste martelaar (Rood)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
   "ordo_days": {
-    "2026-12-25": {
-      "fasting": "",
-      "gloria": true,
-      "credo": true,
-      "readings": {
-        "first": "Uit profeet Jesaja 52,7-10.",
-        "second": "Uit de brief aan de Hebreeën 1,1-6.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 1,1-18."
-      },
-      "reading_texts": {
-        "first": "Hoe liefelijk op de bergen de voeten van de vreugdebode, die vrede meldt,\ngoed nieuws verkondigt, die heil komt melden, die zegt tot Sion: Uw God regeert! Hoort !\nUw torenwachters verheffen hun stem, zij jubelen tegelijk, want zij zien,\noog in oog de terugkeer van de Heer naar Sion.  Barst los in jubel, allen samen,\npuinen van Jeruzalem, want de Heer heeft zijn volk getroost; Hij heeft Jeruzalem verlost.\nBreek uit in gejubel, ruïnes van Jeruzalem, want de Heer troost zijn volk, Hij koopt Jeruzalem vrij.\nDe Heer heeft zijn heilige arm ontbloot voor de ogen van alle volkeren;\nen alle grenzen der aarde hebben het heil van onze God aanschouwd.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Zingt voor de Heer een nieuw gezang,\nomdat Hij wonderen deed.\nZijn hand deed zich krachtig gelden,\nde macht van zijn heilige arm.\nZijn weldaden deed Hij ons kennen,\nde volkeren zijn gerechtigheid.\nOpnieuw bleek zijn goedheid en trouw,\nten gunste van Israëls huis.\nGeheel de aarde aanschouwde,\nwat onze God voor ons deed.\nVerheerlijkt de Heer, alle landen,\nweest blij, verheugt u en zingt.\nZingt voor de Heer bij de citer,\nmet citer en psalterspel.\nLaat schallen trompet en bazuin\nen danst voor de Heer, uw Koning!\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Broeders en zusters, nadat God eertijds op velerlei wijzen en langs velerlei wegen door de profeten, tot de voorouders gesproken heeft,\nheeft Hij nu de tijd ten einde loopt tot ons gesproken door zijn Zoon, die Hij heeft aangewezen als enig erfgenaam en door wie Hij de wereld heeft geschapen.\nIn hem schittert Gods luister, Hij is zijn evenbeeld, Hij schraagt de schepping met zijn machtig woord;\nHij heeft, na de reiniging van de zonden te hebben voltrokken, plaatsgenomen aan de rechterzijde van Gods hemelse majesteit,\nver verheven boven de engelen omdat Hij een eerbiedwaardiger naam heeft ontvangen dan zij.\nTegen wie van de engelen heeft God immers ooit gezegd: ‘Jij bent mijn zoon, ik heb je vandaag verwekt’? Of: ‘Ik zal een vader voor hem zijn, en hij voor mij een zoon’?\nMaar wanneer Hij de eerstgeborene de wereld weer binnenleidt, zegt Hij: ‘Laten al Gods engelen hem eer bewijzen.’\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In het begin was het Woord en het woord was bij God en het Woord was God.\nDit was in het begin bij God.\nAlles is door Hem geworden en zonder Hem is niets gewor­den van wat geworden is.\nIn Hem was leven, en dat leven was het licht der mensen.\nEn het licht schijnt in de duisternis maar de duisternis nam het niet aan.\nEr trad een mens op, een gezondene van God; zijn naam was Johannes.\nDeze kwam tot getuigenis, om te getuigen van het Licht, opdat allen door hem tot geloof zouden komen.\nNiet hij was het Licht, maar hij moest getuigen van het Licht.\nHet ware Licht, dat iedere mens verlicht, kwam in de wereld.\nHij was in de wereld; de wereld was door Hem geworden, en toch erkende de wereld Hem niet.\nHij kwam in het zijne, maar de zijnen aanvaardden Hem niet.\nAan allen echter die Hem wel aanvaardden, aan hen die in zijn Naam geloven, gaf Hij het vermogen om kinderen van God te worden;\nZij zijn niet uit bloed noch uit begeerte van het vlees of de wil van een man, maar uit God geboren.\nHet woord is vlees geworden en heeft onder ons gewoond. Wij hebben zijn heerlijkheid aanschouwd, zulk een heerlijkheid als de Eniggeborene van de Vader ontvangt, vol van genade en waarheid.\nWij hebben Johannes' getuigenis over Hem toen hij uitriep: 'Deze was het van wie ik zei: Hij die achter mij komt, is mij voor, want Hij was eerder dan ik.'\nVan zijn volheid hebben wij allen ontvangen: genade op genade.\nWerd de Wet door Mozes gegeven, de genade en de waarheid kwamen door Jezus Christus.\nNiemand heeft ooit God gezien; de eniggebo­ren Zoon, die in de schoot des Vaders is, Hij heeft Hem doen kennen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-26": {
       "fasting": "",
       "gloria": true,
@@ -378,17 +360,26 @@
       },
       "collect_la": "",
       "collect_title": ""
+    },
+    "2027-01-09": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit de 1e brief van de apostel Johannes 5,14-21.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 3,22-30."
+      },
+      "reading_texts": {
+        "first": "Vrienden, ons vertrou­wen op God geeft ons de zekerheid dat Hij naar ons luistert, als wij Hem iets vragen overeenkom­stig zijn wil.\nEn als wij weten dat Hij naar al ons vragen luistert, mogen wij er ook zeker van zijn dat onze gebeden al zijn verhoord.\nAls iemand zijn broeder een zonde ziet bedrijven die niet voert tot de dood, moet hij voor zijn broeder bidden,\nen God zal hem in leven houden, dat wil zeggen, als zijn zonde hem niet doodt.\nWant er is een zonde die voert tot de dood; hiervoor geldt mijn aansporing om te bidden niet.\nMaar hoewel elke verkeerde daad zonde is, brengt niet elke zonde de dood.\nWij weten dat een kind van God niet zondigt; de Zoon van God behoedt hem, en de boze heeft geen vat op hem.\nWij weten dat wij bij God horen, terwijl de hele boze wereld in de macht van de boze ligt.\nWij weten dat de Zoon van God gekomen is, en ons inzicht gegeven heeft\nom de waarachtige God te kennen, en wij zijn in de waarachti­ge God,\nwant wij zijn in Jezus Christus, zijn Zoon. Dit is de ware God, dit is eeuwig leven!\nKinderen, wacht u voor valse goden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Zingt voor de Heer een nieuw gezang,\nzijn lof weerklinke te midden der zijnen\nIsraël juiche zijn Schepper toe,\nLaat Sions zonen hun Koning begroeten.\nLooft zijn Naam in een heilige dans\nbespeelt voor Hem harp en citer.\nWant onze Heer, die zijn volk bemint,\nomkranst de verdrukten met zegekransen.\nJubelt dus heiligen, om uw triomf,\nviert feest in uw legerplaatsen.\nGaat met het lied van God in uw mond,\neen taak die zijn vromen tot eer strekt.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd ging Jezus met zijn leerlingen het land van Judea in, bleef daar enige tijd met hen en doopte er.\nMaar ook diende het doopsel toe, te Enom bij Salim, omdat daar veel water was;\nmen ging daarheen om zich te laten dopen.\nwas namelijk nog niet in de gevangenis geworpen.\nEnige leerlingen uit de kring van Johannes geraak­ten in een twistgesprek met een Jood over reini­gingskwes­ties.\nZij gingen naar Johannes en zeiden hem: 'Rabbi, de man die met u was aan de overkant van de Jordaan\nen over wie gij een getuigenis hebt gegeven: nu Hij aan het dopen is, lopen ze allemaal naar Hem toe.'\nJohannes gaf hun ten antwoord: 'Een mens kan zich niets toeëige­nen, tenzij het hem vanuit de hemel gegeven is.\nGij zijt zelf mijn getuigen, dat ik gezegd heb: Ik ben de Messias niet,\nmaar een gezondene om voor Hem uit te gaan.\nDe bruidegom is hij die de bruid heeft, maar de vriend van de bruidegom, die staat te luisteren of hij hem hoort,\nis al vol blijdschap wanneer hij de stem van de bruidegom verneemt.\nZo nu is mijn vreugde en ze is volkomen.\nHij moet groter worden ik kleiner.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
     }
   },
   "upcoming_saints": [
-    {
-      "date": "25 dec",
-      "mmdd": "12-25",
-      "name": "Geboorte van de Heer – Kerstmis",
-      "rank": "Hoogfeest",
-      "color": "white",
-      "color_nl": "Wit"
-    },
     {
       "date": "26 dec",
       "mmdd": "12-26",
@@ -2018,6 +2009,14 @@
       "mmdd": "12-23",
       "name": "H. Johannes van Kenty, priester",
       "rank": "Vrije gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "25 dec",
+      "mmdd": "12-25",
+      "name": "Geboorte van de Heer – Kerstmis",
+      "rank": "Hoogfeest",
       "color": "white",
       "color_nl": "Wit"
     }

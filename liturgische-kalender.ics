@@ -422,12 +422,6 @@ SUMMARY:H. Wenceslaus / HH. Laurentius Ruiz en gezellen (Rood)
 UID:liturgy-20270928@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Liturgische dag: Geboorte van de Heer – Kerstmis\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Hoogfeest\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 52\,7-10.\n- Tweede lezing: Uit de brief aan de Hebreeën 1\,1-6.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 1\,1-18.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:Geboorte van de Heer – Kerstmis (Wit)
-UID:liturgy-20261225@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270616
 DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria door het jaar (Groen)
@@ -663,7 +657,7 @@ UID:liturgy-20270326@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270109
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 5\,14-21.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 3\,22-30.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20270109@rkhaarlem.nl
 END:VEVENT
@@ -2172,6 +2166,12 @@ DTSTART;VALUE=DATE:20270415
 DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270415@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271225
+DESCRIPTION:Liturgische dag: Geboorte van de Heer – Kerstmis\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Hoogfeest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Geboorte van de Heer – Kerstmis (Wit)
+UID:liturgy-20271225@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271130
