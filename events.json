@@ -1,16 +1,6 @@
 {
-  "updated_at": "26-12-2026 om 07:59 uur",
+  "updated_at": "27-12-2026 om 07:58 uur",
   "upcoming": [
-    {
-      "title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
-      "time": "za 26 dec, 10:00 uur",
-      "location": "St. Josephkerk"
-    },
-    {
-      "title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
-      "time": "za 26 dec, 10:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
     {
       "title": "Heilige Mis H. Familie, Jezus, Maria, Jozef",
       "time": "zo 27 dec, 09:30 uur",
@@ -60,13 +50,23 @@
       "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
       "time": "wo 30 dec, 19:00 uur",
       "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
+      "time": "do 31 dec, 17:00 uur",
+      "location": "St. Agatha"
+    },
+    {
+      "title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
+      "time": "do 31 dec, 19:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
-      "count": 171,
-      "next_title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
-      "next_time": "za 26 dec, 10:00 uur"
+      "count": 170,
+      "next_title": "Heilige Mis H. Familie, Jezus, Maria, Jozef",
+      "next_time": "zo 27 dec, 09:30 uur"
     },
     "english-mass.ics": {
       "count": 11,
@@ -74,14 +74,14 @@
       "next_time": "zo 3 jan, 19:00 uur"
     },
     "st-bavo-kathedraal.ics": {
-      "count": 96,
-      "next_title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
-      "next_time": "za 26 dec, 10:00 uur"
+      "count": 95,
+      "next_title": "Heilige Mis H. Familie, Jezus, Maria, Jozef",
+      "next_time": "zo 27 dec, 10:00 uur"
     },
     "st-joseph.ics": {
       "count": 37,
-      "next_title": "Heilige Mis Tweede Kerstdag, H. Stefanus",
-      "next_time": "za 26 dec, 10:00 uur"
+      "next_title": "Heilige Mis H. Familie, Jezus, Maria, Jozef",
+      "next_time": "zo 27 dec, 09:30 uur"
     },
     "moeder-van-de-verlosser.ics": {
       "count": 12,
@@ -115,28 +115,11 @@
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "H. Stefanus, eerste martelaar (Rood)",
+      "next_title": "Kersttijd (Wit)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
   "ordo_days": {
-    "2026-12-26": {
-      "fasting": "",
-      "gloria": true,
-      "credo": false,
-      "readings": {
-        "first": "Uit de Handelingen der apostelen 6,8-10.7,54-59.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 10,17-22."
-      },
-      "reading_texts": {
-        "first": "In die dagen deed Stefanus, vol genade en kracht, grote wonderte­kenen onder het volk.\nSommige leden echter van de zogenaamde synagoge der Vrijgelatenen, Cyreneeërs\nen Alexandrijnen en sommige mensen uit Cilicië en Asia begonnen met Stefanus te redetwisten,\nmaar zij konden niet op tegen de wijsheid en de geest waarmee hij sprak.\nToen ze dit hoorden, werden ze woedend en knarse­tandden tegen hem.\nMaar hij, vervuld van de heilige Geest, staarde naar de hemel\nen zag Gods heerlijkheid en Jezus staande aan Gods rechter­hand;\nen hij riep uit: 'Ik zie de hemel open en de Mensen­zoon staande aan Gods rechterhand.'\nMaar zij begonnen luidkeels te schreeuwen, stopten hun oren toe en stormden als een man op hem af.\nZij sleepten hem buiten de poort en stenigden hem.\nDe getuigen legden hun mantels neer aan de voeten van een jongeman die Saulus heette.\nTerwijl zij Stefanus stenigden, bad hij: 'Heer Jezus, ontvang mijn geest.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Wees mij een rots waar ik vluchten kan,\neen sterke burcht waar ik veilig kan toeven.\nWant altijd zijt Gij mijn rots en mijn vestig,\nuw Naam is mijn leider en gids.\nIn uw hand leg ik mijn leven,\nHeer, trouwe God, U verlost mij.\nGij zult mij beschermen getrouwe God\nIk mag mij verheugen in uw erbarmen.\nGij ziet mijn ellende, Gij helpt mij in nood.\nBevrijd mij van mijn vijanden vervolgers.\nLaat over uw dienaar uw Aanschijn stralen,\nred mij door uw genade.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd zei Jezus tot de twaalf: Neemt u in acht voor de mensen.\nZij zullen u overleveren aan de rechtbanken en u geselen in hun synagogen.\nGij zult voor stadhou­ders en konin­gen gebracht worden omwille van Mij,\nom zo ten overstaan van hen en de heidenen getuigenis af te leggen.\nMaakt u echter, wanneer men u overlevert niet bezorgd over het hoe of wat van uw spreken:\nop dat ogenblik zal u worden ingegeven wat gij moet zeggen.\nWant niet gij zijt het die spreekt, maar door u spreekt dan de Geest van uw Vader.\nDe ene broer zal de andere overleveren om hem te laten doden, de vader zijn kind;\nde kinderen zullen opstaan tegen hun ouders en hen ter dood doen brengen.\nGe zult een voorwerp van haat zijn voor allen omwille van mijn Naam.\nWie echter ten einde toe volhardt, hij zal gered worden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-27": {
       "fasting": "",
       "gloria": true,
@@ -377,17 +360,27 @@
       },
       "collect_la": "",
       "collect_title": ""
+    },
+    "2027-01-10": {
+      "fasting": "",
+      "gloria": true,
+      "credo": true,
+      "readings": {
+        "first": "Uit profeet Jesaja 55,1-11.",
+        "second": "Uit de 1e brief van de apostel Johannes 5,1-9.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1,7-11."
+      },
+      "reading_texts": {
+        "first": "Zo spreekt de Heer: Hierheen! Hier is water, voor ieder die dorst heeft.  Kom, ook al heb je geen geld. Koop hier je voedsel en eet. Kom, koop voedsel zonder geld, koop wijn en melk zonder betaling.\nWaarom geld betalen voor iets dat geen brood is,\nje loon besteden aan wat niet verzadigen kan? Luister aandachtig naar mij, en je zult ruimschoots te eten hebben en genieten van een overvloedig maal.\nLeen mij je oor en kom bij mij, luister, en je zult leven. Ik sluit met jullie een eeuwigdurend verbond, als bevestiging van mijn liefde voor David.\nZie, hem had Ik tot getuige voor de volkeren aangesteld, tot vorst en gebieder over de naties.\nZie, zo komt nu een volk, dat gij niet kent, naar u toe, en een volk dat u niet kent, snelt op u af, omwille van Jahwe, uw God, en wegens de Heilige van Israël, omdat Hij u luister heeft verleend.\nZoekt Jahwe, nu Hij te vinden is, roept Hem aan: Hij is nabij,\nDe zondaar moet zijn weg verlaten en de boosdoener zijn gedachten; en terugkeren naar de Heer, die zich over hem erbarmen zal, naar onze God, die immers rijkelijk vergeeft.\nWant mijn gedachten zijn niet uw gedachten, en uw wegen niet mijn wegen, zo luidt de godsspraak van de Heer,\nwant zoals de hemel hoger is dan de aarde, zo gaan ook mijn wegen uw wegen te boven, en mijn gedachten uw gedachten.\nWant zoals de regen en de sneeuw uit de hemel neerdalen en daarheen pas terugkeren, wanneer zij de aarde hebben gedrenkt, haar hebben bevrucht en met planten bedekt, wanneer zij zaad hebben gegeven aan de zaaier, en brood aan de eter;\nzo zal het ook gaan met het woord; dat komt uit mijn mond, het keert niet vruchteloos naar Mij terug,\nhet keert pas weer, wanneer het Mijn wil volbracht heeft en zijn zending heeft vervuld.”\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Ja, God is mijn heil, ik verlaat mij op Hem,\nik hoef voor geen onheil te vrezen.\nDe Heer is mijn sterkte, de Heer geeft mij kracht,\nHij toont zich mijn helper en redder.\nGij zult in vreugde water putten\naan de bronnen van uw Redder.\nBrengt dank aan de Heer en huldigt zijn Naam,\nverkondigt de volken zijn machtige daden,\nmaakt alom zijn grootheid bekend.\nZingt luid voor de Heer, die wonderen deed,\nlaat heel de aarde het horen.\nVerheugt u en juicht, gij die Sion bewoont,\nwant Israëls Heilige woont in uw midden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Dierbaren, iedereen die gelooft dat Jezus de verlosser is, is een kind van God. Welnu,\nwie de vader liefheeft bemint ook het kind.\nWillen wij God liefhebben en zijn geboden onder­hou­den,\ndan moeten wij ook Gods kinderen liefhebben. Dat is onze maatstaf.\nGod bemin­nen wil zeggen zijn geboden onderhouden,\nen zijn geboden zijn niet moeilijk te onder­houden,\nwant ieder die uit God geboren is overwint de wereld. En het wapen\nwaarmee wij de wereld overwinnen is geen ander dan ons geloof.\nNiemand kan de wereld overwinnen dan hij die gelooft dat Jezus de Zoon van God is.\nHij is het die gekomen is met water en bloed, Jezus Christus. Hij is gekomen niet door water alleen,\nmaar door water en door bloed. De Geest betuigt het, omdat de Geest de waarheid is.\nWant er zijn drie getuigen,\nde Geest, het water en het bloed, en deze drie stemmen overeen.\nAls wij het getuigenis van mensen aannemen, dan zeker dat van God, dat zoveel groter gezag heeft;\nGod zelf waarborgt het getuige­nis, dat Hij heeft afgelegd aangaande zijn Zoon.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd predikte Johannes: 'Na mij komt die sterker is dan ik, en ik ben niet waardig te bukken en de riem van zijn sandalen los te maken.\nIk heb u gedoopt met water, maar Hij zal u dopen met de heilige Geest.'\nIn die tijd vertrok Jezus uit Nazaret in Galilea en liet zich in de Jordaan door Johannes dopen.\nEn op hetzelfde ogenblik dat Hij uit het water opsteeg, zag Hij de hemel openscheu­ren en de Geest als een duif op zich neerdalen.\nEn er kwam een stem uit de hemel: 'Gij zijt mijn Zoon, mijn veelgelief­de; in U heb Ik welbehagen.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
     }
   },
   "upcoming_saints": [
-    {
-      "date": "26 dec",
-      "mmdd": "12-26",
-      "name": "H. Stefanus, eerste martelaar",
-      "rank": "Feest",
-      "color": "red",
-      "color_nl": "Rood"
-    },
     {
       "date": "27 dec",
       "mmdd": "12-27",
@@ -2019,6 +2012,22 @@
       "rank": "Hoogfeest",
       "color": "white",
       "color_nl": "Wit"
+    },
+    {
+      "date": "26 dec",
+      "mmdd": "12-26",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "26 dec",
+      "mmdd": "12-26",
+      "name": "H. Stefanus, eerste martelaar",
+      "rank": "Feest",
+      "color": "red",
+      "color_nl": "Rood"
     }
   ],
   "koorschool_events": []

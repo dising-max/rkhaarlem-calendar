@@ -378,6 +378,14 @@ SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
 UID:20270224-1900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270320T114500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270320T110000Z
+SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
+UID:20270320-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270131T091500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem

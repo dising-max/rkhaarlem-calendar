@@ -1491,7 +1491,7 @@ UID:liturgy-20270205@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270110
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 55\,1-11.\n- Tweede lezing: Uit de 1e brief van de apostel Johannes 5\,1-9.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1\,7-11.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20270110@rkhaarlem.nl
 END:VEVENT
@@ -1560,6 +1560,12 @@ DTSTART;VALUE=DATE:20270416
 DESCRIPTION:Liturgische dag: Feria door het jaar\nKerkelijke tijd: Tijd door het jaar\nLiturgische kleur: Groen\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270416@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271226
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:Kersttijd (Wit)
+UID:liturgy-20271226@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270104
@@ -1968,12 +1974,6 @@ DTSTART;VALUE=DATE:20270929
 DESCRIPTION:Liturgische dag: HH. Michaël\, Gabriël en Rafaël\, aartsengelen\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:HH. Michaël\, Gabriël en Rafaël\, aartsengelen (Wit)
 UID:liturgy-20270929@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261226
-DESCRIPTION:Liturgische dag: H. Stefanus\, eerste martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Ja • Credo: Nee\nRang: Feest\n\nMislezingen van de dag:\n- Eerste lezing: Uit de Handelingen der apostelen 6\,8-10.7\,54-59.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 10\,17-22.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:H. Stefanus\, eerste martelaar (Rood)
-UID:liturgy-20261226@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270522
