@@ -35,14 +35,6 @@ UID:20270214-1000-moedervandeverlosserprofe-moedervandeverlosser@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- Moeder van de Verlosser Haarlem Schalkwijk\nAdres: Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270110T094500Z
-LOCATION:Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem
-DTSTART:20270110T090000Z
-SUMMARY:- Moeder van de Verlosser Haarlem Schalkwijk
-UID:20270110-1000-moedervandeverlosserprofe-moedervandeverlosser@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:- Moeder van de Verlosser Haarlem Schalkwijk\nAdres: Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270124T094500Z
 LOCATION:Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem
 DTSTART:20270124T090000Z
@@ -51,19 +43,19 @@ UID:20270124-1000-moedervandeverlosserprofe-moedervandeverlosser@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- Moeder van de Verlosser Haarlem Schalkwijk\nAdres: Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270110T094500Z
+LOCATION:Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem
+DTSTART:20270110T090000Z
+SUMMARY:- Moeder van de Verlosser Haarlem Schalkwijk
+UID:20270110-1000-moedervandeverlosserprofe-moedervandeverlosser@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:- Moeder van de Verlosser Haarlem Schalkwijk\nAdres: Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270131T094500Z
 LOCATION:Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem
 DTSTART:20270131T090000Z
 SUMMARY:- Moeder van de Verlosser Haarlem Schalkwijk
 UID:20270131-1000-moedervandeverlosserprofe-moedervandeverlosser@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:vrijdag 25 december\, 10:00 uur - Moeder van de Verlosser Haarlem Schalkwijk\nWoord en Communieviering Dagviering van het Hoogfeest van Kerstmis\nAdres: Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261225T101500Z
-LOCATION:Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem
-DTSTART:20261225T090000Z
-SUMMARY:Woord en Communieviering Dagviering van het Hoogfeest van Kerstmis
-UID:20261225-1000-moedervandeverlosserprofe-woordencommunievieri@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- Moeder van de Verlosser Haarlem Schalkwijk\nAdres: Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem\nBron: https://rkhaarlem.nl/vieringen/
@@ -99,10 +91,10 @@ UID:20270314-1000-moedervandeverlosserprofe-moedervandeverlosser@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- Moeder van de Verlosser Haarlem Schalkwijk\nAdres: Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261227T094500Z
+DTEND:20270321T094500Z
 LOCATION:Moeder van de Verlosser\, Professor Eijkmanlaan 48\, 2035 XB Haarlem
-DTSTART:20261227T090000Z
+DTSTART:20270321T090000Z
 SUMMARY:- Moeder van de Verlosser Haarlem Schalkwijk
-UID:20261227-1000-moedervandeverlosserprofe-moedervandeverlosser@rkhaarlem.nl
+UID:20270321-1000-moedervandeverlosserprofe-moedervandeverlosser@rkhaarlem.nl
 END:VEVENT
 END:VCALENDAR

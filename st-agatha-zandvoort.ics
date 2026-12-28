@@ -43,22 +43,6 @@ UID:20270221-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261227T094500Z
-LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20261227T090000Z
-SUMMARY:- St. Agatha Zandvoort
-UID:20261227-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270117T094500Z
-LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20270117T090000Z
-SUMMARY:- St. Agatha Zandvoort
-UID:20270117-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270131T094500Z
 LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
 DTSTART:20270131T090000Z
@@ -72,6 +56,14 @@ LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
 DTSTART:20270228T090000Z
 SUMMARY:- St. Agatha Zandvoort
 UID:20270228-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:donderdag 31 december\, 17:00 uur - St. Agatha Zandvoort\nHeilige Mis Vooravond Hoogfeest Moeder Gods\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20261231T171500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20261231T160000Z
+SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
+UID:20261231-1700-stagathagrotekrocht452042-heiligemisvooravondh@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
@@ -90,12 +82,20 @@ SUMMARY:- St. Agatha Zandvoort
 UID:20270207-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:donderdag 31 december\, 17:00 uur - St. Agatha Zandvoort\nHeilige Mis Vooravond Hoogfeest Moeder Gods\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261231T171500Z
+DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270117T094500Z
 LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20261231T160000Z
-SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
-UID:20261231-1700-stagathagrotekrocht452042-heiligemisvooravondh@rkhaarlem.nl
+DTSTART:20270117T090000Z
+SUMMARY:- St. Agatha Zandvoort
+UID:20270117-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270321T094500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20270321T090000Z
+SUMMARY:- St. Agatha Zandvoort
+UID:20270321-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
@@ -104,13 +104,5 @@ LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
 DTSTART:20270307T090000Z
 SUMMARY:- St. Agatha Zandvoort
 UID:20270307-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:vrijdag 25 december\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261225T101500Z
-LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20261225T090000Z
-SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
-UID:20261225-1000-stagathagrotekrocht452042-heiligemisdagmisvanh@rkhaarlem.nl
 END:VEVENT
 END:VCALENDAR

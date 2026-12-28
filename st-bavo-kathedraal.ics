@@ -274,14 +274,6 @@ SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
 UID:20270107-1900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:zaterdag 26 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Tweede Kerstdag\, H. Stefanus\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261226T101500Z
-LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20261226T090000Z
-SUMMARY:Heilige Mis Tweede Kerstdag\, H. Stefanus
-UID:20261226-1000-kathedralebasiliekstbavol-heiligemistweedekers@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270312T084500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
@@ -546,6 +538,14 @@ SUMMARY:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)
 UID:20270203-1900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:English Mass St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270321T184500Z
+LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
+DTSTART:20270321T180000Z
+SUMMARY:English Mass St. Bavo
+UID:20270321-1900-kathedralebasiliekstbavol-englishmassstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270204T184500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
@@ -666,6 +666,14 @@ SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
 UID:20261231-1900-kathedralebasiliekstbavol-heiligemisvooravondh@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270321T094500Z
+LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
+DTSTART:20270321T090000Z
+SUMMARY:H. Mis St. Bavo
+UID:20270321-1000-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270301T084500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
@@ -680,14 +688,6 @@ LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
 DTSTART:20270131T180000Z
 SUMMARY:English Mass St. Bavo
 UID:20270131-1900-kathedralebasiliekstbavol-englishmassstbavo@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:zondag 27 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis H. Familie\, Jezus\, Maria\, Jozef\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261227T101500Z
-LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20261227T090000Z
-SUMMARY:Heilige Mis H. Familie\, Jezus\, Maria\, Jozef
-UID:20261227-1000-kathedralebasiliekstbavol-heiligemishfamilieje@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:English Mass St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
@@ -744,14 +744,6 @@ LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
 DTSTART:20270308T080000Z
 SUMMARY:H. Mis St. Bavo
 UID:20270308-0900-kathedralebasiliekstbavol-hmisstbavo@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:vrijdag 25 december\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261225T101500Z
-LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20261225T090000Z
-SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
-UID:20261225-1000-kathedralebasiliekstbavol-heiligemisdagmisvanh@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:English Mass St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/

@@ -1,12 +1,4 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
-BEGIN:VEVENT
-DESCRIPTION:vrijdag 25 december\, 10:00 uur - H. Antonius Aerdenhout\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nAdres: H. Antonius\, Sparrenlaan 9\, 2111 AE Aerdenhout\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261225T101500Z
-LOCATION:H. Antonius\, Sparrenlaan 9\, 2111 AE Aerdenhout
-DTSTART:20261225T090000Z
-SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
-UID:20261225-1000-hantoniussparrenlaan92111-heiligemisdagmisvanh@rkhaarlem.nl
-END:VEVENT
 END:VCALENDAR

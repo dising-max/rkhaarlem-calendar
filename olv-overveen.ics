@@ -11,6 +11,14 @@ UID:20270131-1000-olvonbevlektontvangenkort-olvonbevlektontvange@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- O.L.V. Onbevlekt Ontvangen Overveen\nAdres: O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270321T094500Z
+LOCATION:O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen
+DTSTART:20270321T090000Z
+SUMMARY:- O.L.V. Onbevlekt Ontvangen Overveen
+UID:20270321-1000-olvonbevlektontvangenkort-olvonbevlektontvange@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:- O.L.V. Onbevlekt Ontvangen Overveen\nAdres: O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270214T094500Z
 LOCATION:O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen
 DTSTART:20270214T090000Z
@@ -24,6 +32,14 @@ LOCATION:O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen
 DTSTART:20270101T100000Z
 SUMMARY:Heilige Mis Hoogfeest Moeder Gods
 UID:20270101-1100-olvonbevlektontvangenkort-heiligemishoogfeestm@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:- O.L.V. Onbevlekt Ontvangen Overveen\nAdres: O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270103T094500Z
+LOCATION:O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen
+DTSTART:20270103T090000Z
+SUMMARY:- O.L.V. Onbevlekt Ontvangen Overveen
+UID:20270103-1000-olvonbevlektontvangenkort-olvonbevlektontvange@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- O.L.V. Onbevlekt Ontvangen Overveen\nAdres: O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen\nBron: https://rkhaarlem.nl/vieringen/
@@ -43,22 +59,6 @@ UID:20270307-1000-olvonbevlektontvangenkort-olvonbevlektontvange@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- O.L.V. Onbevlekt Ontvangen Overveen\nAdres: O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261227T094500Z
-LOCATION:O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen
-DTSTART:20261227T090000Z
-SUMMARY:- O.L.V. Onbevlekt Ontvangen Overveen
-UID:20261227-1000-olvonbevlektontvangenkort-olvonbevlektontvange@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:vrijdag 25 december\, 10:00 uur - O.L.V. Onbevlekt Ontvangen Overveen\nHeilige Mis Dagmis van het Hoogfeest van Kerstmis\nAdres: O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261225T101500Z
-LOCATION:O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen
-DTSTART:20261225T090000Z
-SUMMARY:Heilige Mis Dagmis van het Hoogfeest van Kerstmis
-UID:20261225-1000-olvonbevlektontvangenkort-heiligemisdagmisvanh@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:- O.L.V. Onbevlekt Ontvangen Overveen\nAdres: O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270207T094500Z
 LOCATION:O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen
 DTSTART:20270207T090000Z
@@ -72,14 +72,6 @@ LOCATION:O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen
 DTSTART:20270117T090000Z
 SUMMARY:- O.L.V. Onbevlekt Ontvangen Overveen
 UID:20270117-1000-olvonbevlektontvangenkort-olvonbevlektontvange@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:- O.L.V. Onbevlekt Ontvangen Overveen\nAdres: O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270103T094500Z
-LOCATION:O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen
-DTSTART:20270103T090000Z
-SUMMARY:- O.L.V. Onbevlekt Ontvangen Overveen
-UID:20270103-1000-olvonbevlektontvangenkort-olvonbevlektontvange@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- O.L.V. Onbevlekt Ontvangen Overveen\nAdres: O.L.V. Onbevlekt Ontvangen\, Korte Zijlweg 7\, 2051 BD Overveen\nBron: https://rkhaarlem.nl/vieringen/
