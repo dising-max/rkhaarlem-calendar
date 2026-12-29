@@ -1,11 +1,6 @@
 {
-  "updated_at": "28-12-2026 om 08:31 uur",
+  "updated_at": "29-12-2026 om 08:24 uur",
   "upcoming": [
-    {
-      "title": "H. Mis St. Bavo",
-      "time": "ma 28 dec, 09:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
     {
       "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
       "time": "di 29 dec, 19:00 uur",
@@ -60,13 +55,18 @@
       "title": "H. Mis St. Bavo",
       "time": "zo 3 jan, 10:00 uur",
       "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "- St. Agatha Zandvoort",
+      "time": "zo 3 jan, 10:00 uur",
+      "location": "St. Agatha"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
       "count": 171,
-      "next_title": "H. Mis St. Bavo",
-      "next_time": "ma 28 dec, 09:00 uur"
+      "next_title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "next_time": "di 29 dec, 19:00 uur"
     },
     "english-mass.ics": {
       "count": 12,
@@ -75,8 +75,8 @@
     },
     "st-bavo-kathedraal.ics": {
       "count": 96,
-      "next_title": "H. Mis St. Bavo",
-      "next_time": "ma 28 dec, 09:00 uur"
+      "next_title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
+      "next_time": "di 29 dec, 19:00 uur"
     },
     "st-joseph.ics": {
       "count": 37,
@@ -115,28 +115,11 @@
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "HH. Onnozele Kinderen, martelaren (Rood)",
+      "next_title": "H. Thomas Becket, bisschop en martelaar (Rood)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
   "ordo_days": {
-    "2026-12-28": {
-      "fasting": "",
-      "gloria": true,
-      "credo": false,
-      "readings": {
-        "first": "Uit de 1e brief van de apostel Johannes 1,5-10.2,1-2.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 2,13-18."
-      },
-      "reading_texts": {
-        "first": "Vrienden, dit is de boodschap die wij van Jezus gehoord hebben\nen aan u doorgeven: God is licht, er is in Hem geen spoor van duisternis.\nAls wij zeggen dat wij gemeenschap met Hem hebben,\nterwijl onze wegen duister zijn, liegen wij met woord en met daad.\nMaar als wij wandelen in het licht zoals Hij zelf is in het licht dan hebben wij\ngemeenschap met elkaar en het bloed van zijn Zoon Jezus reinigt ons van elke zonde.\nAls wij beweren zonder zonde te zijn, bedriegen wij onszelf en woont de waarheid niet in ons.\nAls wij onze zonden belijden, is Hij zo getrouw en genadig,\ndat Hij onze zonden vergeeft en ons reinigt van alle kwaad.\nMaar als wij zeggen dat wij geen zonde bedreven hebben,\nmaken wij Hem tot leugenaar; dan woont zijn woord niet in ons.\nKinderen, ik schrijf u met de bedoeling dat gij niet zoudt zondigen.  Maar ook al zou iemand\nzonde bedrijven: we hebben een voorspreker bij de Vader, Jezus Christus, die geheel zondeloos is,\ndie al onze zonden goedmaakt, en niet alleen die van ons maar die van de hele wereld.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Was de Heer niet voor ons geweest\ntoen de mensen zich tegen ons keerden,\nze hadden ons levend verslonden,\nzo hevig was hun woede.\nDan had het water ons meegesleurd,\nde stroom ons overspoeld.\nWij zouden zijn overspoeld\ndoor het ziedende water.\nHet net is gescheurd en wij,\nwij zijn ontkomen.\nOnze hulp is de naam van de Heer\ndie hemel en aarde gemaakt heeft.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "Na hun vertrek verscheen een engel van de Heer in een droom aan Jozef en sprak: 'Sta op, neem het Kind en zijn moeder, vlucht naar Egypte en blijf daar tot ik u waarschuw, want Herodes komt het Kind zoeken om het te doden.'\nHij stond op en week in de nacht met het Kind en zijn moeder naar Egypte uit.\nDaar bleef hij tot aan de dood van Herodes, opdat in vervulling zou gaan wat de Heer gesproken had door de profeet: Ik heb mijn zoon geroepen uit Egypte.\nZodra Herodes bemerkte, dat hij door de Wijzen om de tuin geleid was, ontstak hij in hevige toorn; hij zond zijn mannen uit en liet in Betlehem en heel het gebied daarvan al de jongens vermoorden van twee jaar en jonger, in overeen­stemming met de tijd waarnaar hij de Wijzen nauwkeurig had gevraagd.\nToen ging in vervulling het woord dat door de profeet Jeremia gesproken was:\nEen klacht werd in Rama gehoord, geween en luid gejammer: Rachel, wenend om haar kinderen, wil niet getroost worden, omdat zij niet meer zijn.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-29": {
       "fasting": "",
       "gloria": false,
@@ -193,11 +176,15 @@
       "gloria": true,
       "credo": true,
       "readings": {
-        "first": "Lezing uit het boek Numeri 6,22-27."
+        "first": "Lezing uit het boek Numeri 6,22-27.",
+        "second": "Uit de brief van de heilige apostel Paulus aan de Galaten 4,4-7.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 2,16-21."
       },
       "reading_texts": {
         "first": "De Heer zei tegen Mozes:\n‘Zeg tegen Aäron en zijn zonen dat zij de Israëlieten met deze woorden moeten zegenen:\n\"Moge de Heer u zegenen en u beschermen,\nmoge de Heer het licht van zijn gelaat over u doen schijnen en u genadig zijn,\nmoge de Heer u zijn gelaat toewenden en u vrede geven\".\nAls zij mijn naam over het volk uitspreken, zal ik de Israëlieten zegenen.’\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "God, wees ons genadig en zegen ons,\nlaat het licht van uw gelaat over ons schijnen,\ndan zal men op aarde uw weg leren kennen,\nin heel de wereld uw reddende kracht.\nLaten de naties juichen van vreugde,\nwant u bestuurt de volken rechtvaardig\nen regeert over de landen op aarde.\nDat de volken U loven, God,\ndat alle volken U loven.\nMoge God ons blijven zegenen,\nzodat men ontzag voor Hem heeft\ntot aan de einden der aarde.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+        "psalm": "God, wees ons genadig en zegen ons,\nlaat het licht van uw gelaat over ons schijnen,\ndan zal men op aarde uw weg leren kennen,\nin heel de wereld uw reddende kracht.\nLaten de naties juichen van vreugde,\nwant u bestuurt de volken rechtvaardig\nen regeert over de landen op aarde.\nDat de volken U loven, God,\ndat alle volken U loven.\nMoge God ons blijven zegenen,\nzodat men ontzag voor Hem heeft\ntot aan de einden der aarde.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Broeders en zusters, toen de tijd gekomen was zond God zijn Zoon, geboren uit een vrouw en onderworpen aan de wet,\nmaar gezonden om ons vrij te kopen van de wet opdat wij zijn kinderen zouden worden.\nEn omdat u zijn kinderen bent, heeft God ons de Geest van zijn Zoon gegeven, die ‘Abba, Vader’ roept.\nU bent nu geen slaven meer, u bent kinderen van God en als zijn kinderen bent u erfgenamen, door de wil van God.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd haasten de herders zich naar Betlehem en vonden Maria en Jozef en het pasgeboren Kind, dat in de kribbe lag.\nToen ze dit gezien hadden, maakten ze bekend wat hun over dit kind gezegd was.\nAllen die het hoorden, stonden verwonderd over hetgeen de herders hun verhaalden.\nMaria bewaarde al deze woorden in haar hart en overwoog ze bij zichzelf.\nDe herders keerden terug, terwijl zij God verheerlijkten en loofden om alles wat zij gehoord en gezien hadden; het was juist zoals hun gezegd was.\nNadat de acht dagen voorbij waren en men Hem moest besnijden, ontving Hij de naam Jezus, zoals Hij door de engel was genoemd voordat Hij in de moederschoot werd ontvangen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
       },
       "collect_la": "",
       "collect_title": ""
@@ -206,8 +193,13 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {},
-      "reading_texts": {},
+      "readings": {
+        "first": "Uit de 1e brief van de apostel Johannes 2,22-28."
+      },
+      "reading_texts": {
+        "first": "Vrienden, wie ontkent dat Jezus de Verlosser is, is dat niet de leugenaar?\nDat is de ‘antichrist’: de loochenaar van de Vader èn van de Zoon.\nWie Christus loochent kan God niet vinden: wie de Zoon belijdt, heeft ook de Vader.\nWat u betreft, zorgt er voor dat in u levend blijft wat gij vanaf het begin gehoord hebt;\ndan zult gij zelf blijven in de Zoon en ook in de Vader.\nEn gij kent de belofte, die Hij ons zelf gedaan heeft: de belofte van eeuwig leven.\nDit met het oog op hen, die u willen misleiden.\nWat uzelf aangaat, de inwijding die gij van Hem ontvangen hebt, blijft u bij,\ngij hebt geen andere leraar nodig. Zijn wijding onderricht u in alles;\nze is waarachtig en zonder bedrog. Blijft in Hem, zoals zij het leert.\nEn nu kinderen, blijft in Hem. Dan zijn wij vol vertrouwen als Hij zal verschijnen,\nen hoeven wij bij zijn komst niet beschaamd te zijn.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Zingt voor de Heer een nieuw gezang,\nomdat Hij wonderen deed.\nZijn hand deed zich krachtig gelden,\nde macht van zijn heilige arm.\nZijn weldaden deed Hij ons kennen,\nde volkeren zijn gerechtigheid.\nOpnieuw bleek zijn goedheid en trouw,\nten gunste van Israëls huis.\nGeheel de aarde aanschouwde,\nwat onze God voor ons deed.\nVerheerlijkt de Heer, alle landen,\nweest blij, verheugt u en zingt.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
       "collect_la": "",
       "collect_title": ""
     },
@@ -291,17 +283,18 @@
       "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
+    },
+    "2027-01-12": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {},
+      "reading_texts": {},
+      "collect_la": "",
+      "collect_title": ""
     }
   },
   "upcoming_saints": [
-    {
-      "date": "28 dec",
-      "mmdd": "12-28",
-      "name": "HH. Onnozele Kinderen, martelaren",
-      "rank": "Feest",
-      "color": "red",
-      "color_nl": "Rood"
-    },
     {
       "date": "29 dec",
       "mmdd": "12-29",
@@ -1933,6 +1926,14 @@
       "rank": "Feest",
       "color": "white",
       "color_nl": "Wit"
+    },
+    {
+      "date": "28 dec",
+      "mmdd": "12-28",
+      "name": "HH. Onnozele Kinderen, martelaren",
+      "rank": "Feest",
+      "color": "red",
+      "color_nl": "Rood"
     }
   ],
   "koorschool_events": []
