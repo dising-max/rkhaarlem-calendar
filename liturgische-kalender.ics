@@ -134,12 +134,6 @@ SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270226@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261229
-DESCRIPTION:Liturgische dag: H. Thomas Becket\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 2\,3-11.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 2\,22-35.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
-SUMMARY:H. Thomas Becket\, bisschop en martelaar (Rood)
-UID:liturgy-20261229@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270525
 DESCRIPTION:Liturgische dag: H. Beda de Eerbiedwaardige / H. Gregorius VII / H. Maria Magdalena de' Pazzi\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Beda de Eerbiedwaardige / H. Gregorius VII / H. Maria Magdalena de' Pazzi (Wit)
@@ -243,7 +237,7 @@ UID:liturgy-20270424@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270112
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit de brief aan de Hebreeën 2\,5-12.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1\,21-28.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20270112@rkhaarlem.nl
 END:VEVENT
@@ -333,7 +327,7 @@ UID:liturgy-20271228@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270106
-DESCRIPTION:Liturgische dag: Openbaring des Heren – Driekoningen\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Hoogfeest\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Openbaring des Heren – Driekoningen\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Hoogfeest\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 4\,11-18.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 6\,45-52.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Openbaring des Heren – Driekoningen (Wit)
 UID:liturgy-20270106@rkhaarlem.nl
 END:VEVENT
@@ -615,7 +609,7 @@ UID:liturgy-20271224@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270102
-DESCRIPTION:Liturgische dag: HH. Basilius de Grote en Gregorius van Nazianze\, bisschoppen en kerkleraren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 2\,22-28.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: HH. Basilius de Grote en Gregorius van Nazianze\, bisschoppen en kerkleraren\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Verplichte gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 2\,22-28.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 1\,19-28.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:HH. Basilius de Grote en Gregorius van Nazianze\, bisschoppen en kerkleraren (Wit)
 UID:liturgy-20270102@rkhaarlem.nl
 END:VEVENT
@@ -663,7 +657,7 @@ UID:liturgy-20270326@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270109
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 5\,14-21.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 3\,22-30.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20270109@rkhaarlem.nl
 END:VEVENT
@@ -867,7 +861,7 @@ UID:liturgy-20270206@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270111
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit de brief aan de Hebreeën 1\,1-6.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1\,14-20.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20270111@rkhaarlem.nl
 END:VEVENT
@@ -951,7 +945,7 @@ UID:liturgy-20271227@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270105
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 4\,7-10.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 6\,34-44.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20270105@rkhaarlem.nl
 END:VEVENT
@@ -1287,7 +1281,7 @@ UID:liturgy-20270325@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270108
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nBoete / Onthouding: Wekelijkse onthoudingsdag (vrijdag)\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 5\,5-13.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 5\,12-16.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20270108@rkhaarlem.nl
 END:VEVENT
@@ -1491,7 +1485,7 @@ UID:liturgy-20270205@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270110
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 55\,1-11.\n- Tweede lezing: Uit de 1e brief van de apostel Johannes 5\,1-9.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1\,7-11.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20270110@rkhaarlem.nl
 END:VEVENT
@@ -1569,7 +1563,7 @@ UID:liturgy-20271226@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270104
-DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Kersttijd\nKerkelijke tijd: Kersttijd\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 3\,22-24.4\,1-6.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 4\,12-17.23-25.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Kersttijd (Wit)
 UID:liturgy-20270104@rkhaarlem.nl
 END:VEVENT
@@ -1815,7 +1809,7 @@ UID:liturgy-20270208@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270113
-DESCRIPTION:Liturgische dag: H. Hilarius\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: H. Hilarius\, bisschop en kerkleraar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit de brief aan de Hebreeën 2\,14-18.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1\,29-39.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Hilarius\, bisschop en kerkleraar (Wit)
 UID:liturgy-20270113@rkhaarlem.nl
 END:VEVENT
@@ -1886,8 +1880,14 @@ SUMMARY:Feria door het jaar (Groen)
 UID:liturgy-20270324@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271229
+DESCRIPTION:Liturgische dag: H. Thomas Becket\, bisschop en martelaar\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Rood\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+SUMMARY:H. Thomas Becket\, bisschop en martelaar (Rood)
+UID:liturgy-20271229@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270107
-DESCRIPTION:Liturgische dag: H. Raymundus van Peñafort\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: H. Raymundus van Peñafort\, priester\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Nee • Credo: Nee\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit de 1e brief van de apostel Johannes 4\,19-21.5\,1-4.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 4\,14-22a.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:H. Raymundus van Peñafort\, priester (Wit)
 UID:liturgy-20270107@rkhaarlem.nl
 END:VEVENT
@@ -2181,7 +2181,7 @@ UID:liturgy-20271130@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270103
-DESCRIPTION:Liturgische dag: Allerheiligste Naam van Jezus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
+DESCRIPTION:Liturgische dag: Allerheiligste Naam van Jezus\nKerkelijke tijd: Romeinse kalender\nLiturgische kleur: Wit\nOrdo: Gloria: Ja • Credo: Ja\nRang: Vrije gedachtenis\n\nMislezingen van de dag:\n- Eerste lezing: Uit profeet Jesaja 60\,1-6.\n- Tweede lezing: Uit de brief van de heilige apostel Paulus aan de christenen van Efeze 3\,2-3a.5-6.\n- Evangelie: Uit het heilig Evangelie van onze Heer Jezus Christus volgens Matteüs 2\,1-12.\n\nBron: Romeinse kalender • Bisdom Haarlem-Amsterdam
 SUMMARY:Allerheiligste Naam van Jezus (Wit)
 UID:liturgy-20270103@rkhaarlem.nl
 END:VEVENT
