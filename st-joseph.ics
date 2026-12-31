@@ -2,12 +2,36 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:zondag 24 januari\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Derde zondag door het jaar\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270124T111500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270124T100000Z
+SUMMARY:Heilige Mis Derde zondag door het jaar
+UID:20270124-1100-stjosephkerkjansstraat432-heiligemisderdezonda@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 14 februari\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Eerste zondag van de veertigdagentijd\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270214T111500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270214T100000Z
+SUMMARY:Heilige Mis Eerste zondag van de veertigdagentijd
+UID:20270214-1100-stjosephkerkjansstraat432-heiligemiseerstezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270123T114500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
 DTSTART:20270123T110000Z
 SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid
 UID:20270123-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 7 februari\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Vijfde zondag door het jaar\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270207T111500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270207T100000Z
+SUMMARY:Heilige Mis Vijfde zondag door het jaar
+UID:20270207-1100-stjosephkerkjansstraat432-heiligemisvijfdezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
@@ -18,6 +42,22 @@ SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste e
 UID:20270220-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:vrijdag 1 januari\, 13:00 uur - St. Joseph Haarlem\nHeilige Mis Heilige Maria\, Moeder van God\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270101T131500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270101T120000Z
+SUMMARY:Heilige Mis Heilige Maria\, Moeder van God
+UID:20270101-1300-stjosephkerkjansstraat432-heiligemisheiligemar@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 28 februari\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Derde zondag van de veertigdagentijd\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270228T094500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270228T083000Z
+SUMMARY:Heilige Mis Derde zondag van de veertigdagentijd
+UID:20270228-0930-stjosephkerkjansstraat432-heiligemisderdezonda@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270320T114500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
@@ -26,92 +66,44 @@ SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste e
 UID:20270320-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270117T091500Z
+DESCRIPTION:zondag 7 maart\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Vierde zondag van de veertigdagentijd\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270307T111500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270117T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270117-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+DTSTART:20270307T100000Z
+SUMMARY:Heilige Mis Vierde zondag van de veertigdagentijd
+UID:20270307-1100-stjosephkerkjansstraat432-heiligemisvierdezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270131T091500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270131T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270131-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270103T091500Z
+DESCRIPTION:zondag 3 januari\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Openbaring des Heren\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270103T094500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
 DTSTART:20270103T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270103-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+SUMMARY:Heilige Mis Openbaring des Heren
+UID:20270103-0930-stjosephkerkjansstraat432-heiligemisopenbaring@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270103T104500Z
+DESCRIPTION:zondag 31 januari\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis vierde zondag door het jaar\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270131T094500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270103T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270103-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
+DTSTART:20270131T083000Z
+SUMMARY:Heilige Mis vierde zondag door het jaar
+UID:20270131-0930-stjosephkerkjansstraat432-heiligemisvierdezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270228T091500Z
+DESCRIPTION:zondag 17 januari\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Tweede zondag door het jaar\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270117T111500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270228T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270228-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+DTSTART:20270117T100000Z
+SUMMARY:Heilige Mis Tweede zondag door het jaar
+UID:20270117-1100-stjosephkerkjansstraat432-heiligemistweedezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270124T104500Z
+DESCRIPTION:zondag 28 maart\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Paaszondag - Verrijzenis van de Heer\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270328T084500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270124T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270124-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270110T104500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270110T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270110-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270221T104500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270221T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270221-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270321T104500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270321T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270321-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270214T091500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270214T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270214-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270307T091500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270307T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270307-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+DTSTART:20270328T073000Z
+SUMMARY:Heilige Mis Paaszondag - Verrijzenis van de Heer
+UID:20270328-0930-stjosephkerkjansstraat432-heiligemispaaszondag@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
@@ -122,28 +114,68 @@ SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste e
 UID:20270130-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270321T091500Z
+DESCRIPTION:zondag 24 januari\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Derde zondag door het jaar\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270124T094500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270321T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270321-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+DTSTART:20270124T083000Z
+SUMMARY:Heilige Mis Derde zondag door het jaar
+UID:20270124-0930-stjosephkerkjansstraat432-heiligemisderdezonda@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270228T104500Z
+DESCRIPTION:zondag 14 februari\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Eerste zondag van de veertigdagentijd\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270214T094500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270228T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270228-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
+DTSTART:20270214T083000Z
+SUMMARY:Heilige Mis Eerste zondag van de veertigdagentijd
+UID:20270214-0930-stjosephkerkjansstraat432-heiligemiseerstezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270131T104500Z
+DESCRIPTION:zondag 14 maart\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Vijfde zondag van de veertigdagentijd\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270314T111500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270131T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270131-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
+DTSTART:20270314T100000Z
+SUMMARY:Heilige Mis Vijfde zondag van de veertigdagentijd
+UID:20270314-1100-stjosephkerkjansstraat432-heiligemisvijfdezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 21 maart\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Palmzondag van het lijden van de Heer\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270321T111500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270321T100000Z
+SUMMARY:Heilige Mis Palmzondag van het lijden van de Heer
+UID:20270321-1100-stjosephkerkjansstraat432-heiligemispalmzondag@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 7 februari\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Vijfde zondag door het jaar\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270207T094500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270207T083000Z
+SUMMARY:Heilige Mis Vijfde zondag door het jaar
+UID:20270207-0930-stjosephkerkjansstraat432-heiligemisvijfdezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 10 januari\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Doop van de Heer\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270110T111500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270110T100000Z
+SUMMARY:Heilige Mis Doop van de Heer
+UID:20270110-1100-stjosephkerkjansstraat432-heiligemisdoopvandeh@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 7 maart\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Vierde zondag van de veertigdagentijd\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270307T094500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270307T083000Z
+SUMMARY:Heilige Mis Vierde zondag van de veertigdagentijd
+UID:20270307-0930-stjosephkerkjansstraat432-heiligemisvierdezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 21 februari\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Tweede zondag van de veertigdagentijd\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270221T111500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270221T100000Z
+SUMMARY:Heilige Mis Tweede zondag van de veertigdagentijd
+UID:20270221-1100-stjosephkerkjansstraat432-heiligemistweedezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
@@ -162,6 +194,14 @@ SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste e
 UID:20270206-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:donderdag 25 maart\, 19:00 uur - St. Joseph Haarlem\nHeilige Mis Witte Donderdag\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270325T191500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270325T180000Z
+SUMMARY:Heilige Mis Witte Donderdag
+UID:20270325-1900-stjosephkerkjansstraat432-heiligemiswittedonde@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270306T114500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
@@ -170,60 +210,60 @@ SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste e
 UID:20270306-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270124T091500Z
+DESCRIPTION:zondag 17 januari\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Tweede zondag door het jaar\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270117T094500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270124T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270124-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+DTSTART:20270117T083000Z
+SUMMARY:Heilige Mis Tweede zondag door het jaar
+UID:20270117-0930-stjosephkerkjansstraat432-heiligemistweedezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270110T091500Z
+DESCRIPTION:zondag 14 maart\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Vijfde zondag van de veertigdagentijd\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270314T094500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270314T083000Z
+SUMMARY:Heilige Mis Vijfde zondag van de veertigdagentijd
+UID:20270314-0930-stjosephkerkjansstraat432-heiligemisvijfdezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 21 maart\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Palmzondag van het lijden van de Heer\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270321T094500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270321T083000Z
+SUMMARY:Heilige Mis Palmzondag van het lijden van de Heer
+UID:20270321-0930-stjosephkerkjansstraat432-heiligemispalmzondag@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 10 januari\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Doop van de Heer\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270110T094500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
 DTSTART:20270110T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270110-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+SUMMARY:Heilige Mis Doop van de Heer
+UID:20270110-0930-stjosephkerkjansstraat432-heiligemisdoopvandeh@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270207T104500Z
+DESCRIPTION:vrijdag 26 maart\, 15:00 uur - St. Joseph Haarlem\nKruisweg\, Goede Vrijdag\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270326T151500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270207T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270207-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
+DTSTART:20270326T140000Z
+SUMMARY:Kruisweg\, Goede Vrijdag
+UID:20270326-1500-stjosephkerkjansstraat432-kruisweggoedevrijdag@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:vrijdag 1 januari\, 13:00 uur - St. Joseph Haarlem\nHeilige Mis Hoogfeest Moeder Gods\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270101T131500Z
+DESCRIPTION:zondag 28 februari\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Derde zondag van de veertigdagentijd\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270228T111500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270101T120000Z
-SUMMARY:Heilige Mis Hoogfeest Moeder Gods
-UID:20270101-1300-stjosephkerkjansstraat432-heiligemishoogfeestm@rkhaarlem.nl
+DTSTART:20270228T100000Z
+SUMMARY:Heilige Mis Derde zondag van de veertigdagentijd
+UID:20270228-1100-stjosephkerkjansstraat432-heiligemisderdezonda@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270307T104500Z
+DESCRIPTION:zaterdag 27 maart\, 21:00 uur - St. Joseph Haarlem\nHeilige Mis Stille Zaterdag\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270327T211500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270307T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270307-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270214T104500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270214T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270214-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270207T091500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270207T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270207-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+DTSTART:20270327T200000Z
+SUMMARY:Heilige Mis Stille Zaterdag
+UID:20270327-2100-stjosephkerkjansstraat432-heiligemisstillezate@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
@@ -250,14 +290,6 @@ SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste e
 UID:20270213-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270221T091500Z
-LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270221T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270221-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste en biechtgelegenheid\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\n20 minuten voorafgaand aan de doordeweekse vieringen wordt de Rozenkrans gebeden.\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270227T114500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
@@ -274,27 +306,51 @@ SUMMARY:H. Mis St. Josephkerk\, gevolgd door aanbidding van het Allerheiligste e
 UID:20270313-1200-stjosephkerkjansstraat432-hmisstjosephkerkgevo@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270314T091500Z
+DESCRIPTION:zondag 21 februari\, 09:30 uur - St. Joseph Haarlem\nHeilige Mis Tweede zondag van de veertigdagentijd\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270221T094500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270314T083000Z
-SUMMARY:H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))
-UID:20270314-0930-stjosephkerkjansstraat432-hmisstjoseph@rkhaarlem.nl
+DTSTART:20270221T083000Z
+SUMMARY:Heilige Mis Tweede zondag van de veertigdagentijd
+UID:20270221-0930-stjosephkerkjansstraat432-heiligemistweedezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270117T104500Z
+DESCRIPTION:zondag 3 januari\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Openbaring des Heren\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270103T111500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270117T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270117-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
+DTSTART:20270103T100000Z
+SUMMARY:Heilige Mis Openbaring des Heren
+UID:20270103-1100-stjosephkerkjansstraat432-heiligemisopenbaring@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:H. Mis St. Joseph (Latijn en Gregoriaans gezang)\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270314T104500Z
+DESCRIPTION:woensdag 10 februari\, 19:30 uur - St. Joseph Haarlem\nAswoensdag\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270210T194500Z
 LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
-DTSTART:20270314T100000Z
-SUMMARY:H. Mis St. Joseph (Latijn en Gregoriaans gezang)
-UID:20270314-1100-stjosephkerkjansstraat432-hmisstjosephlatijnen@rkhaarlem.nl
+DTSTART:20270210T183000Z
+SUMMARY:Aswoensdag
+UID:20270210-1930-stjosephkerkjansstraat432-aswoensdag@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 31 januari\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis vierde zondag door het jaar\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270131T111500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270131T100000Z
+SUMMARY:Heilige Mis vierde zondag door het jaar
+UID:20270131-1100-stjosephkerkjansstraat432-heiligemisvierdezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 28 maart\, 11:00 uur - St. Joseph Haarlem\nHeilige Mis Paaszondag - Verrijzenis van de Heer\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270328T101500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270328T090000Z
+SUMMARY:Heilige Mis Paaszondag - Verrijzenis van de Heer
+UID:20270328-1100-stjosephkerkjansstraat432-heiligemispaaszondag@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:maandag 29 maart\, 10:00 uur - St. Joseph Haarlem\nHeilige Mis Tweede Paasdag\nAdres: St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270329T091500Z
+LOCATION:St. Josephkerk\, Jansstraat 43\, 2011 RT Haarlem
+DTSTART:20270329T080000Z
+SUMMARY:Heilige Mis Tweede Paasdag
+UID:20270329-1000-stjosephkerkjansstraat432-heiligemistweedepaas@rkhaarlem.nl
 END:VEVENT
 END:VCALENDAR

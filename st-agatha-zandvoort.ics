@@ -2,44 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270214T094500Z
-LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20270214T090000Z
-SUMMARY:- St. Agatha Zandvoort
-UID:20270214-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270124T094500Z
+DESCRIPTION:zondag 24 januari\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Derde zondag door het jaar\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270124T101500Z
 LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
 DTSTART:20270124T090000Z
-SUMMARY:- St. Agatha Zandvoort
-UID:20270124-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+SUMMARY:Heilige Mis Derde zondag door het jaar
+UID:20270124-1000-stagathagrotekrocht452042-heiligemisderdezonda@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270314T094500Z
+DESCRIPTION:zondag 14 februari\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Eerste zondag van de veertigdagentijd\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270214T101500Z
 LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20270314T090000Z
-SUMMARY:- St. Agatha Zandvoort
-UID:20270314-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270103T094500Z
-LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20270103T090000Z
-SUMMARY:- St. Agatha Zandvoort
-UID:20270103-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270221T094500Z
-LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20270221T090000Z
-SUMMARY:- St. Agatha Zandvoort
-UID:20270221-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+DTSTART:20270214T090000Z
+SUMMARY:Heilige Mis Eerste zondag van de veertigdagentijd
+UID:20270214-1000-stagathagrotekrocht452042-heiligemiseerstezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
@@ -50,12 +26,20 @@ SUMMARY:- St. Agatha Zandvoort
 UID:20270131-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270228T094500Z
+DESCRIPTION:woensdag 10 februari\, 19:15 uur - St. Agatha Zandvoort\nAswoensdag\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270210T193000Z
 LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20270228T090000Z
+DTSTART:20270210T181500Z
+SUMMARY:Aswoensdag
+UID:20270210-1915-stagathagrotekrocht452042-aswoensdag@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270207T094500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20270207T090000Z
 SUMMARY:- St. Agatha Zandvoort
-UID:20270228-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+UID:20270207-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:donderdag 31 december\, 17:00 uur - St. Agatha Zandvoort\nHeilige Mis Vooravond Hoogfeest Moeder Gods\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
@@ -66,20 +50,68 @@ SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
 UID:20261231-1700-stagathagrotekrocht452042-heiligemisvooravondh@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270110T094500Z
+DESCRIPTION:zondag 28 februari\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Derde zondag van de veertigdagentijd\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270228T101500Z
 LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20270110T090000Z
-SUMMARY:- St. Agatha Zandvoort
-UID:20270110-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+DTSTART:20270228T090000Z
+SUMMARY:Heilige Mis Derde zondag van de veertigdagentijd
+UID:20270228-1000-stagathagrotekrocht452042-heiligemisderdezonda@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zaterdag 27 maart\, 20:00 uur - St. Agatha Zandvoort\nHeilige Mis Stille Zaterdag\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270327T201500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20270327T190000Z
+SUMMARY:Heilige Mis Stille Zaterdag
+UID:20270327-2000-stagathagrotekrocht452042-heiligemisstillezate@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270207T094500Z
+DTEND:20270103T094500Z
 LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20270207T090000Z
+DTSTART:20270103T090000Z
 SUMMARY:- St. Agatha Zandvoort
-UID:20270207-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+UID:20270103-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:vrijdag 26 maart\, 10:30 uur - St. Agatha Zandvoort\nKruisweg\, Goede Vrijdag\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270326T104500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20270326T093000Z
+SUMMARY:Kruisweg\, Goede Vrijdag
+UID:20270326-1030-stagathagrotekrocht452042-kruisweggoedevrijdag@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270221T094500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20270221T090000Z
+SUMMARY:- St. Agatha Zandvoort
+UID:20270221-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 14 maart\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Vijfde zondag van de veertigdagentijd\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270314T101500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20270314T090000Z
+SUMMARY:Heilige Mis Vijfde zondag van de veertigdagentijd
+UID:20270314-1000-stagathagrotekrocht452042-heiligemisvijfdezond@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 21 maart\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Palmzondag van het lijden van de Heer\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270321T101500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20270321T090000Z
+SUMMARY:Heilige Mis Palmzondag van het lijden van de Heer
+UID:20270321-1000-stagathagrotekrocht452042-heiligemispalmzondag@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 10 januari\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Doop van de Heer\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270110T101500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20270110T090000Z
+SUMMARY:Heilige Mis Doop van de Heer
+UID:20270110-1000-stagathagrotekrocht452042-heiligemisdoopvandeh@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
@@ -91,18 +123,18 @@ UID:20270117-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270321T094500Z
-LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
-DTSTART:20270321T090000Z
-SUMMARY:- St. Agatha Zandvoort
-UID:20270321-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:- St. Agatha Zandvoort\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270307T094500Z
 LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
 DTSTART:20270307T090000Z
 SUMMARY:- St. Agatha Zandvoort
 UID:20270307-1000-stagathagrotekrocht452042-stagathazandvoort@rkhaarlem.nl
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:zondag 28 maart\, 10:00 uur - St. Agatha Zandvoort\nHeilige Mis Paaszondag - Verrijzenis van de Heer\nAdres: St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort\nBron: https://rkhaarlem.nl/vieringen/
+DTEND:20270328T091500Z
+LOCATION:St. Agatha\, Grote Krocht 45\, 2042 LV Zandvoort
+DTSTART:20270328T080000Z
+SUMMARY:Heilige Mis Paaszondag - Verrijzenis van de Heer
+UID:20270328-1000-stagathagrotekrocht452042-heiligemispaaszondag@rkhaarlem.nl
 END:VEVENT
 END:VCALENDAR

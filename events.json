@@ -1,16 +1,6 @@
 {
-  "updated_at": "30-12-2026 om 08:11 uur",
+  "updated_at": "31-12-2026 om 08:13 uur",
   "upcoming": [
-    {
-      "title": "Angelusgebed in Mariakapel St. Bavo",
-      "time": "wo 30 dec, 12:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
-    {
-      "title": "H. Mis St. Bavo (aansluitend Aanbidding tot 20.30 uur)",
-      "time": "wo 30 dec, 19:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
     {
       "title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
       "time": "do 31 dec, 17:00 uur",
@@ -22,17 +12,17 @@
       "location": "Kathedrale Basiliek St. Bavo"
     },
     {
-      "title": "Heilige Mis Hoogfeest Moeder Gods",
+      "title": "Heilige Mis Heilige Maria, Moeder van God",
       "time": "vr 1 jan, 10:00 uur",
       "location": "Kathedrale Basiliek St. Bavo"
     },
     {
-      "title": "Heilige Mis Hoogfeest Moeder Gods",
+      "title": "Heilige Mis Heilige Maria, Moeder van God",
       "time": "vr 1 jan, 11:00 uur",
       "location": "O.L.V. Onbevlekt Ontvangen"
     },
     {
-      "title": "Heilige Mis Hoogfeest Moeder Gods",
+      "title": "Heilige Mis Heilige Maria, Moeder van God",
       "time": "vr 1 jan, 13:00 uur",
       "location": "St. Josephkerk"
     },
@@ -42,12 +32,17 @@
       "location": "St. Josephkerk"
     },
     {
-      "title": "H. Mis St. Joseph ((creche & kinderwoorddienst tijdens mis))",
+      "title": "Heilige Mis Openbaring des Heren",
       "time": "zo 3 jan, 09:30 uur",
       "location": "St. Josephkerk"
     },
     {
-      "title": "H. Mis St. Bavo",
+      "title": "Heilige Mis Openbaring des Heren",
+      "time": "zo 3 jan, 10:00 uur",
+      "location": "O.L.V. Onbevlekt Ontvangen"
+    },
+    {
+      "title": "Heilige Mis Openbaring des Heren",
       "time": "zo 3 jan, 10:00 uur",
       "location": "Kathedrale Basiliek St. Bavo"
     },
@@ -57,30 +52,35 @@
       "location": "St. Agatha"
     },
     {
-      "title": "- O.L.V. Onbevlekt Ontvangen Overveen",
+      "title": "- Moeder van de Verlosser Haarlem Schalkwijk",
       "time": "zo 3 jan, 10:00 uur",
-      "location": "O.L.V. Onbevlekt Ontvangen"
+      "location": "Moeder van de Verlosser"
+    },
+    {
+      "title": "Heilige Mis Openbaring des Heren",
+      "time": "zo 3 jan, 11:00 uur",
+      "location": "St. Josephkerk"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
-      "count": 171,
-      "next_title": "Angelusgebed in Mariakapel St. Bavo",
-      "next_time": "wo 30 dec, 12:00 uur"
+      "count": 197,
+      "next_title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
+      "next_time": "do 31 dec, 17:00 uur"
     },
     "english-mass.ics": {
-      "count": 12,
-      "next_title": "English Mass St. Bavo",
-      "next_time": "zo 3 jan, 19:00 uur"
+      "count": 0,
+      "next_title": null,
+      "next_time": null
     },
     "st-bavo-kathedraal.ics": {
-      "count": 96,
-      "next_title": "Angelusgebed in Mariakapel St. Bavo",
-      "next_time": "wo 30 dec, 12:00 uur"
+      "count": 107,
+      "next_title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
+      "next_time": "do 31 dec, 19:00 uur"
     },
     "st-joseph.ics": {
-      "count": 37,
-      "next_title": "Heilige Mis Hoogfeest Moeder Gods",
+      "count": 44,
+      "next_title": "Heilige Mis Heilige Maria, Moeder van God",
       "next_time": "vr 1 jan, 13:00 uur"
     },
     "moeder-van-de-verlosser.ics": {
@@ -99,8 +99,8 @@
       "next_time": null
     },
     "olv-overveen.ics": {
-      "count": 13,
-      "next_title": "Heilige Mis Hoogfeest Moeder Gods",
+      "count": 17,
+      "next_title": "Heilige Mis Heilige Maria, Moeder van God",
       "next_time": "vr 1 jan, 11:00 uur"
     },
     "antonius-aerdenhout.ics": {
@@ -109,34 +109,17 @@
       "next_time": null
     },
     "st-agatha-zandvoort.ics": {
-      "count": 13,
+      "count": 17,
       "next_title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
       "next_time": "do 31 dec, 17:00 uur"
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "Kersttijd (Wit)",
+      "next_title": "H. Silvester I, paus (Wit)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
   "ordo_days": {
-    "2026-12-30": {
-      "fasting": "",
-      "gloria": false,
-      "credo": false,
-      "readings": {
-        "first": "Uit de 1e brief van de apostel Johannes 2,12-17.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 2,36-40."
-      },
-      "reading_texts": {
-        "first": "Ik schrijf u, kinderen, dat uw zonden vergeven zijn ter wille van de naam van Jezus Christus.\nIk schrijf u, vaders, dat gij Hem kent die er was vanaf het begin.\nIk schrijf u, jonge mannen, dat gij de boze overwonnen hebt.\nNogmaals, kinderen, ik schrijf u, dat gij de Vader kent. Ik schrijf u,\ndat gij Hem kent die er was vanaf het begin. Ik schrijf u, jonge mannen,\ndat gij sterk zijt. Gods woord woont in u en gij hebt de boze overwonnen.\nVerliest uw hart niet aan de wereld of aan de dingen in de wereld!\nAls iemand de wereld liefheeft, is de liefde van de Vader niet in hem.\nWant al wat in de wereld is het begeren van de lust en het begeren der ogen\nen de hovaardij van het geld het komt niet van de Vader maar van de wereld.\nEn die wereld gaat voorbij met heel haar begeerlijk­heid,\nmaar wie de wil doet van God blijft in eeuwigheid.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Huldigt de Heer, alle stammen en volken\nhuldigt de Heer om zijn glorie en macht\nHuldigt de Heer om de roem van zijn Naam.\nBeeft voor de Heer, alle mensen op aarde.\nHuldigt de Heer om de roem van zijn Naam\nEn treedt met offers zijn voorhoven binnen;\nGaat Hem aanbidden in heilige gewaad,\nBeeft voor Hem, alle mensen op aarde\nZegt tot elkander: de Heer regeert.\nOnwrikbaar heeft Hij de aarde geschapen,\nde volken bestuurt Hij met billijkheid.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd was er een profetes, Hanna, een dochter van Fanuël uit de stam van Aser. Zij was hoogbejaard en na haar jeugd had zij zeven jaren met haar man geleefd.\nNu was zij een weduwe van vierentachtig jaar. Ze verbleef voortdurend in de tempel en diende God dag en nacht door vasten en gebed.\nOp dit ogenblik kwam zij naderbij, dankte God en sprak over het Kind tot allen die de bevrijding van Jeruzalem verwachtten.\nToen zij alle voorschriften van de Wet des Heren vervuld hadden, keerden zij naar Galilea, naar hun stad Nazaret terug.\nHet Kind groeide op en nam toe in krachten; het werd vervuld van wijsheid en de genade Gods rustte op Hem.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2026-12-31": {
       "fasting": "",
       "gloria": false,
@@ -377,17 +360,26 @@
       },
       "collect_la": "",
       "collect_title": ""
+    },
+    "2027-01-14": {
+      "fasting": "",
+      "gloria": false,
+      "credo": false,
+      "readings": {
+        "first": "Uit de brief aan de Hebreeën 3,7-14.",
+        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1,40-45."
+      },
+      "reading_texts": {
+        "first": "Broeders en zusters, de heilige Geest zegt: ‘Horen jullie vandaag zijn stem,\nwees dan niet koppig, als tijdens de opstand, toen jullie mij beproefden in de woestijn,\nwaar jullie voorouders mij op de proef stelden en tartten, hoewel ze mijn daden hadden gezien,\nveertig jaar lang.  Daarom werd die generatie door mijn woede getroffen, Ik zei:\n“Altijd weer dwaalt hun hart, mijn wegen kennen ze niet.”\nEn in mijn toorn heb Ik gezworen: “Nooit zullen ze binnengaan in mijn rust.”\nZie er dus op toe, broeders en zusters, dat niemand van u door een kwaadwillig,\nongelovig hart afvallig wordt van de levende God,\nmaar wijs elkaar terecht, elke dag dat dit ‘vandaag’ nog geldt,\nopdat niemand van u halsstarrig wordt omdat hij door zonde verleid werd.\nWant alleen als we tot het einde toe resoluut vasthouden aan ons aanvankelijk vertrouwen,\nblijven we deelgenoten van Christus.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "psalm": "Komt, laat ons aanbiddend ter aarde vallen,\nneerknielen voor Hem die ons schiep.\nHij is onze God en wij zijn volk,\nHij is de herder en wij zijn kudde.\nweest niet halsstarrig als eens in Meriba,\nzoals in Massa in de woestijn;\nWaar uw vaderen Mij wilden tarten\nofschoon zij mijn daden hadden gezien.\nVeertig jaar stond dit volk mij tegen;\nIk sprak : zij zijn toch een dolend volk\nzij kennen mijn wegen niet.\nDaarom heb Ik in mijn gramschap gezworen:\nnimmer vinden zij rust bij mij.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
+        "gospel": "In die tijd kwam een melaatse bij Jezus die op zijn knieën viel en Hem smeekte: 'Als Gij wilt, kunt Gij mij reinigen.'\nDoor medelijden bewogen stak Hij de hand uit en raakte hem aan en sprak tot hem: 'Ik wil, word rein.'\nTerstond verdween de melaatsheid en was hij gereinigd.\nTerwijl Hij hem wegstuurde, vermaande Hij op strenge toon:\n'Zorg ervoor dat ge aan niemand iets zegt, maar ga u laten zien aan de priester\nen offer voor uw reiniging wat Mozes heeft voorgeschreven, om ze het bewijs te leveren.'\nEenmaal vertrokken begon de man zijn verhaal overal in het openbaar te vertellen\nen ruchtbaar­heid aan de zaak te geven, met het gevolg,\ndat Jezus niet meer openlijk in de stad kon komen, maar buiten op eenzame plaatsen verbleef.\nToch kwamen de mensen van alle kanten naar Hem toe.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+      },
+      "collect_la": "",
+      "collect_title": ""
     }
   },
   "upcoming_saints": [
-    {
-      "date": "30 dec",
-      "mmdd": "12-30",
-      "name": "Kersttijd",
-      "rank": "Gedachtenis",
-      "color": "white",
-      "color_nl": "Wit"
-    },
     {
       "date": "31 dec",
       "mmdd": "12-31",
@@ -2019,6 +2011,14 @@
       "rank": "Vrije gedachtenis",
       "color": "red",
       "color_nl": "Rood"
+    },
+    {
+      "date": "30 dec",
+      "mmdd": "12-30",
+      "name": "Kersttijd",
+      "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
     }
   ],
   "koorschool_events": []
