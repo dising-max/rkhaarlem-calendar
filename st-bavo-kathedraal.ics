@@ -722,14 +722,6 @@ SUMMARY:Heilige Mis Witte Donderdag
 UID:20270325-1900-kathedralebasiliekstbavol-heiligemiswittedonde@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:donderdag 31 december\, 19:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Vooravond Hoogfeest Moeder Gods\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20261231T191500Z
-LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20261231T180000Z
-SUMMARY:Heilige Mis Vooravond Hoogfeest Moeder Gods
-UID:20261231-1900-kathedralebasiliekstbavol-heiligemisvooravondh@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:vrijdag 26 maart\, 21:00 uur - St. Bavo Kathedraal Haarlem\nLamentations\, Goede Vrijdag\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270326T211500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem

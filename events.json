@@ -1,16 +1,6 @@
 {
-  "updated_at": "31-12-2026 om 08:13 uur",
+  "updated_at": "01-01-2027 om 08:15 uur",
   "upcoming": [
-    {
-      "title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
-      "time": "do 31 dec, 17:00 uur",
-      "location": "St. Agatha"
-    },
-    {
-      "title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
-      "time": "do 31 dec, 19:00 uur",
-      "location": "Kathedrale Basiliek St. Bavo"
-    },
     {
       "title": "Heilige Mis Heilige Maria, Moeder van God",
       "time": "vr 1 jan, 10:00 uur",
@@ -60,13 +50,23 @@
       "title": "Heilige Mis Openbaring des Heren",
       "time": "zo 3 jan, 11:00 uur",
       "location": "St. Josephkerk"
+    },
+    {
+      "title": "Holy Mass",
+      "time": "zo 3 jan, 19:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
+    },
+    {
+      "title": "H. Mis St. Bavo",
+      "time": "ma 4 jan, 09:00 uur",
+      "location": "Kathedrale Basiliek St. Bavo"
     }
   ],
   "feeds": {
     "rkhaarlem.ics": {
-      "count": 197,
-      "next_title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
-      "next_time": "do 31 dec, 17:00 uur"
+      "count": 195,
+      "next_title": "Heilige Mis Heilige Maria, Moeder van God",
+      "next_time": "vr 1 jan, 10:00 uur"
     },
     "english-mass.ics": {
       "count": 0,
@@ -74,9 +74,9 @@
       "next_time": null
     },
     "st-bavo-kathedraal.ics": {
-      "count": 107,
-      "next_title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
-      "next_time": "do 31 dec, 19:00 uur"
+      "count": 106,
+      "next_title": "Heilige Mis Heilige Maria, Moeder van God",
+      "next_time": "vr 1 jan, 10:00 uur"
     },
     "st-joseph.ics": {
       "count": 44,
@@ -109,34 +109,17 @@
       "next_time": null
     },
     "st-agatha-zandvoort.ics": {
-      "count": 17,
-      "next_title": "Heilige Mis Vooravond Hoogfeest Moeder Gods",
-      "next_time": "do 31 dec, 17:00 uur"
+      "count": 16,
+      "next_title": "- St. Agatha Zandvoort",
+      "next_time": "zo 3 jan, 10:00 uur"
     },
     "liturgische-kalender.ics": {
       "count": 365,
-      "next_title": "H. Silvester I, paus (Wit)",
+      "next_title": "H. Maria Moeder van God (Wit)",
       "next_time": "Vandaag (hele jaar)"
     }
   },
   "ordo_days": {
-    "2026-12-31": {
-      "fasting": "",
-      "gloria": false,
-      "credo": false,
-      "readings": {
-        "first": "Uit de 1e brief van de apostel Johannes 2,18-21.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 1,1-18."
-      },
-      "reading_texts": {
-        "first": "Kinderen, het is het laatste uur. Gij hebt gehoord dat de antichrist moet komen. Inderdaad,\ner zijn nu al vele antichristen opgestaan, en daarom weten wij dat het laatste uur is aangebroken.\nZij zijn uit ons midden voortgekomen, maar zij behoor­den niet werkelijk tot ons.\nHadden zij tot ons gehoord, dan waren zij bij ons gebleven;\nmaar het moest duidelijk worden dat zij geen van allen bij ons horen.\nMaar ook gij hebt van de Heilige de inwijding ontvangen, ook gij bezit allen kennis.\nEn ik schrijf u niet, omdat gij de waarheid niet zoudt kennen,\nmaar juist omdat gij haar kent en omdat de leugen onverenigbaar is met de waarheid.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Zingt voor de Heer een nieuw gezang,\nzingt voor de Heer alle landen.\nZingt voor de Heer en verheerlijkt zijn naam,\nverkondigt zijn heil iedere dag;\nDan straalt de hemel en jubelt de aarde,\nde zee neuriet mee met al wat daar leeft;\nDe velden zwaaien met al hun gewassen,\nde woudreuzen buigen hun kruin.\nZij juichen de Heer toe omdat Hij komt,\nHij komt als koning der aarde.\nRechtvaardig zal Hij de wereld regeren,\nde volkeren eerlijk en trouw.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In het begin was het Woord en het woord was bij God en het Woord was God.\nDit was in het begin bij God.\nAlles is door Hem geworden en zonder Hem is niets gewor­den van wat geworden is.\nIn Hem was leven, en dat leven was het licht der mensen.\nEn het licht schijnt in de duisternis maar de duisternis nam het niet aan.\nEr trad een mens op, een gezondene van God; zijn naam was Johannes.\nDeze kwam tot getuigenis, om te getuigen van het Licht, opdat allen door hem tot geloof zouden komen.\nNiet hij was het Licht, maar hij moest getuigen van het Licht.\nHet ware Licht, dat iedere mens verlicht, kwam in de wereld.\nHij was in de wereld; de wereld was door Hem geworden, en toch erkende de wereld Hem niet.\nHij kwam in het zijne, maar de zijnen aanvaardden Hem niet.\nAan allen echter die Hem wel aanvaardden, aan hen die in zijn Naam geloven, gaf Hij het vermogen om kinderen van God te worden;\nZij zijn niet uit bloed noch uit begeerte van het vlees of de wil van een man, maar uit God geboren.\nHet woord is vlees geworden en heeft onder ons gewoond. Wij hebben zijn heerlijkheid aanschouwd, zulk een heerlijkheid als de Eniggeborene van de Vader ontvangt, vol van genade en waarheid.\nWij hebben Johannes' getuigenis over Hem toen hij uitriep: 'Deze was het van wie ik zei: Hij die achter mij komt, is mij voor, want Hij was eerder dan ik.'\nVan zijn volheid hebben wij allen ontvangen: genade op genade.\nWerd de Wet door Mozes gegeven, de genade en de waarheid kwamen door Jezus Christus.\nNiemand heeft ooit God gezien; de eniggebo­ren Zoon, die in de schoot des Vaders is, Hij heeft Hem doen kennen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
-      "collect_la": "",
-      "collect_title": ""
-    },
     "2027-01-01": {
       "fasting": "",
       "gloria": true,
@@ -212,14 +195,11 @@
       "gloria": false,
       "credo": false,
       "readings": {
-        "first": "Uit de 1e brief van de apostel Johannes 4,7-10.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 6,34-44."
+        "first": "Uit de 1e brief van de apostel Johannes 4,7-10."
       },
       "reading_texts": {
         "first": "Dierbaren, laten wij elkander liefhebben, want de liefde komt van God.\nIedereen die liefheeft is een kind van God, en kent God.\nDe mens zonder liefde kent God niet, want God is liefde.\nEn de liefde die God is, heeft zich onder ons geopenbaard\ndoordat Hij zijn enige Zoon in de wereld gezonden heeft, om ons het leven te brengen.\nHierin bestaat de liefde: niet wij hebben God liefge­had, maar Hij heeft ons liefgehad,\nen Hij heeft zijn Zoon gezonden om door het offer van zijn leven onze zonden uit te wissen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Geef, o God, uw wetten aan de Koning,\nuw gerechtigheid aan de Koningszoon.\nMoge Hij uw volk rechtvaardig besturen,\nuw arme volk naar recht en wet.\nDe bergen zullen de vrede brengen,\nde heuvelen gerechtigheid voor het volk.\nHij zal recht verschaffen aan het volk in verdrukking,\nDe armen helpen, maar den verdrukker vertrappen.\nMoge in zijn dagen de rechtvaardige bloeien,\nde vrede wereldwijd zijn tot de maan niet meer bestaat.\nMoge Hij heersen van zee tot zee,\nvan de Grote Rivier tot de einden der aarde.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd zag Jezus een grote menigte. Hij voelde medelijden met hen,\nwant zij waren als schapen zonder herder, en Hij begon hen uitvoerig te onderrichten.\nToen het al laat was geworden, kwamen zijn leerlingen naar Hem toe en zeiden: 'Deze plek is te eenzaam en het is al laat.\nStuur hen weg om naar de hoeven en dorpen in de omtrek te gaan en daar eten te kopen.'\nMaar Hij gaf hun ten antwoord: 'Geeft gij hen maar te eten.' Zij zeiden Hem daarop:\n'Moeten wij dan voor tweehonderd denarien brood gaan kopen om hun te eten te geven?'\nHij zeide tot hen: 'Hoeveel broden hebt ge? Gaat eens kijken.'\nNa zich op de hoogte gesteld te hebben zeiden ze: 'Vijf, en twee vissen.'\nNu gaf Hij hun opdracht te zeggen dat allen zich groepsgewijze zouden neerzetten op het groene gras.\nZij gingen zitten in groepen van honderd en van vijftig.\nHij nam de vijf broden en de twee vissen, sloeg de ogen ten hemel, sprak de zegen uit,\nbrak de broden en gaf ze aan zijn leerlingen om ze aan de mensen voor te zetten;\nook de twee vissen verdeelde Hij onder allen.\nAllen aten tot ze verzadigd waren.\nMen haalde aan brokken en aan wat er aan vis over was twaalf volle korven op.\nHet waren vijfduizend mannen, die van de broden gegeten hadden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
+        "psalm": "Geef, o God, uw wetten aan de Koning,\nuw gerechtigheid aan de Koningszoon.\nMoge Hij uw volk rechtvaardig besturen,\nuw arme volk naar recht en wet.\nDe bergen zullen de vrede brengen,\nde heuvelen gerechtigheid voor het volk.\nHij zal recht verschaffen aan het volk in verdrukking,\nDe armen helpen, maar den verdrukker vertrappen.\nMoge in zijn dagen de rechtvaardige bloeien,\nde vrede wereldwijd zijn tot de maan niet meer bestaat.\nMoge Hij heersen van zee tot zee,\nvan de Grote Rivier tot de einden der aarde.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
       },
       "collect_la": "",
       "collect_title": ""
@@ -228,16 +208,8 @@
       "fasting": "",
       "gloria": true,
       "credo": true,
-      "readings": {
-        "first": "Uit de 1e brief van de apostel Johannes 4,11-18.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 6,45-52."
-      },
-      "reading_texts": {
-        "first": "Vrienden, als God ons zozeer heeft liefgehad, moeten ook wij elkander liefhebben.\nNooit heeft iemand God gezien, maar als wij elkaar liefheb­ben, woont God in ons,\nen is zijn liefde in ons volmaakt geworden.\nDit is het bewijs dat wij in Hem verblijven (zoals Hij verblijft in ons),\ndat Hij ons deel heeft gegeven aan zijn Geest.\nEn wij, wij hebben gezien en wij getuigen, dat de Vader\nzijn Zoon heeft gezonden om de Heiland van de wereld te zijn.\nAls iemand erkent dat Jezus de Zoon van God is, woont God in hem en woont hij in God.\nZo hebben wij de liefde leren kennen die God voor ons heeft, en wij geloven in haar.\nGod is liefde: wie in de liefde woont, woont in God en God is met hem.\nOnze liefde is volmaakt, als wij vertrouwvol uitzien naar de dag van het oordeel, omdat wij in deze wereld leven volgens het voorbeeld van Christus. Liefde laat geen ruimte voor vrees.\nDe volmaakte liefde drijft de vrees uit, want vrees duidt op straf en wie vreest is niet volgroeid in de liefde.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Geef, o God, uw wetten aan de Koning,\nuw gerechtigheid aan de Koningszoon.\nMoge Hij uw volk rechtvaardig besturen,\nuw arme volk naar recht en wet.\nDe koningen van Tarsis en de kustlanden,\nlaten zij Hem een geschenk brengen.\nDe koningen van Seba en Saba,\nlaten ook zij Hem schatting afdragen.\nLaten alle koningen zich neerwerpen voor Hem,\nalle volken hem dienstbaar zijn.\nHij zal bevrijden wie arm is en om hulp roept,\nwie zwak is en geen helper heeft.\nHij ontfermt zich over weerlozen en armen,\nwie arm is, redt Hij het leven.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "Na de broodvermenigvuldiging dwong Jezus onmiddellijk zijn leerlingen in de boot te gaan en\nalvast naar de overkant te varen, naar Betsaida, terwijl Hij het volk naar huis zou zenden.\nNa afscheid van hen genomen te hebben ging Hij de berg op om te bidden.\nToen de avond viel, bevond de boot zich midden op het meer en was Hij alleen aan land.\nOmdat Hij zag dat zij zich aftobden om vooruit te komen ‑ de wind zat hun tegen ‑ kwam hij\nomstreeks de vierde nachtwake te voet over het meer naar hen toe; en Hij wilde hen voor bijgaan.\nMaar toen zij Hem zo over het meer zagen gaan, meenden ze dat het een spook was, en ze schreeuwden het uit.\nWant allen zagen Hem en ze raakten van streek. Maar onmiddellijk begon Hij met hen te spreken\nen zei hun: 'Weest gerust, Ik ben het. Vreest niet.'\nHij klom bij hen in de boot en de wind ging liggen. Zij raakten buiten zichzelf van verbazing,\nwant zij waren door het gebeurde met de broden niet tot inzicht gekomen, maar hun geest was verblind.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -245,16 +217,8 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Uit de 1e brief van de apostel Johannes 4,19-21.5,1-4.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 4,14-22a."
-      },
-      "reading_texts": {
-        "first": "Wij hebben lief, omdat God ons het eerst heeft liefge­had.\nMaar als iemand zegt dat hij God liefheeft, terwijl hij zijn broeder haat, is hij een leugenaar.\nWant als hij zijn broeder die hij ziet niet liefheeft,\nkan hij God niet liefheb­ben die hij nooit heeft gezien.\nDit gebod hebben wij dan ook van Hem gekregen:\nwie God liefheeft moet ook zijn broeder liefhebben.\nIedereen die gelooft dat Jezus de verlosser is, is een kind van God. Welnu,\nwie de vader liefheeft bemint ook het kind.\nWillen wij God liefhebben en zijn geboden onder­hou­den,\ndan moeten wij ook Gods kinderen liefhebben. Dat is onze maatstaf.\nGod bemin­nen wil zeggen zijn geboden onderhouden,\nen zijn geboden zijn niet moeilijk te onder­houden,\nwant ieder die uit God geboren is overwint de wereld. En het wapen\nwaarmee wij de wereld overwinnen is geen ander dan ons geloof.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Geef, o God, uw wetten aan de Koning,\nuw gerechtigheid aan de Koningszoon.\nMoge Hij uw volk rechtvaardig besturen,\nuw arme volk naar recht en wet.\nHij verlost hen van onderdrukking en geweld,\nhun bloed is kostbaar in zijn ogen.\nZonder ophouden zal men voor Hem bidden,\nHem zegen toewensen, dag aan dag.\nZijn Naam zal eeuwig bestaan,\nzijn Naam zal voortleven zolang de zon zal schijnen.\nMen zal wensen gezegend te worden als hij,\nen alle volken prijzen hem gelukkig.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd keerde Jezus in de kracht van de Geest terug naar Galilea\nen men sprak over Hem in heel de streek.\nHij trad nu op als leraar in hun synagogen en werd algemeen geprezen.\nZo kwam Hij ook in Nazaret, waar Hij was grootge­bracht, ging volgens zijn gewoonte\nop de sabbatdag naar de synagoge en stond op om voor te lezen.\nZe reikten Hem de boekrol van de profeet Jesaja aan. Hij opende de rol\nen vond de plaats waar geschreven stond:\nDe geest des Heren is over mij gekomen, omdat Hij mij gezalfd heeft.\nHij heeft mij gezonden om aan armen de Blijde Boodschap te brengen,\naan gevangenen hun vrijlating bekend te maken, en aan blinden, dat zij zullen zien;\nom verdrukten te laten gaan in vrijheid,\nom een genade­jaar af te kondigen van de Heer.\nDaarop rolde Hij het boek dicht, gaf het terug aan de dienaar en ging zitten.\nIn de synagoge waren aller ogen gespannen op hem gevestigd.\nToen begon Hij hen toe te spreken: 'Het Schriftwoord\ndat gij zojuist gehoord hebt, is thans in vervulling gegaan.'\nAllen bevestigden Hem hun instemming en verbaasden zich,\ndat woorden, zo vol genade uit zijn mond vloeiden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -262,16 +226,8 @@
       "fasting": "Wekelijkse onthoudingsdag (vrijdag)",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Uit de 1e brief van de apostel Johannes 5,5-13.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Lucas 5,12-16."
-      },
-      "reading_texts": {
-        "first": "Vrienden, niemand kan de wereld overwinnen dan hij die gelooft dat Jezus de Zoon van God is.\nHij is het die gekomen is met water en bloed, Jezus Christus. Hij is gekomen niet door water alleen,\nmaar door water en door bloed. De Geest betuigt het, omdat de Geest de waarheid is.\nWant er zijn drie getuigen,\nde Geest, het water en het bloed, en deze drie stemmen overeen.\nAls wij het getuigenis van mensen aannemen, dan zeker dat van God, dat zoveel groter gezag heeft;\nGod zelf waarborgt het getuige­nis, dat Hij heeft afgelegd aangaande zijn Zoon.\nWie in de Zoon van God gelooft, draagt Gods getuige­nis in zijn hart. Wie God geen geloof schenkt,\nmaakt Hem tot een leugenaar, want hij weigert Gods eigen getuige­nis over zijn Zoon te aanvaarden.\nEn dit is de zin van het getuigenis: God heeft ons eeuwig leven gegeven en dat leven is in zijn Zoon.\nWie de Zoon heeft, heeft leven gevonden; wie de Zoon van God niet heeft, heeft ook het leven niet.\nIk heb u deze brief geschreven om u er van te overtuigen dat gij eeuwig leven hebt,\ngij allen die waarach­tig gelooft in de Zoon van God.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Loof nu de Heer, Jeruzalem,\nSion, verheerlijk uw God!\nWant Hij heeft uw poorten stevig gegrendeld,\nuw zonen gezegend binnen uw muur.\nHij laat in vrede uw akkers bebouwen\nen voedt u met tarwebloem\nHij zendt zijn bevel uit over de aarde\nen haastig rept zich zijn woord.\nHij is het die Jakob zijn woord heeft gezonden,\nzijn wet en geboden voor Israël.\nNooit was er een volk dat Hij zo heeft behandeld,\ngeen ander maakt Hij zijn wegen bekend.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "Terwijl Jezus eens in een van de steden vertoefde, trof Hij een man aan die overdekt was met melaatsheid.\nToen deze Jezus zag, wierp hij zich ter aarde neer en smeekte Hem: 'Heer, als Gij wilt, kunt Gij mij reinigen.'\nHij stak de hand uit, raakte hem aan en sprak: 'Ik wil, word rein.' En terstond verdween de melaatsheid.\nJezus verbood hem het aan iemand te zeggen. 'Maar,' zo zei Hij, 'ga u laten zien aan de priester\nen offer voor uw reiniging zoals Mozes heeft voorgeschre­ven om hun het bewijs te leveren.'\nIn steeds wijder kring werd over Hem gesproken en grote volksmenig­ten stroomden samen\nom Hem te horen en van hun kwalen genezen te worden.\nHij trok zich telkens terug in de eenzaamheid om te bidden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -279,16 +235,8 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Uit de 1e brief van de apostel Johannes 5,14-21.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Johannes 3,22-30."
-      },
-      "reading_texts": {
-        "first": "Vrienden, ons vertrou­wen op God geeft ons de zekerheid dat Hij naar ons luistert, als wij Hem iets vragen overeenkom­stig zijn wil.\nEn als wij weten dat Hij naar al ons vragen luistert, mogen wij er ook zeker van zijn dat onze gebeden al zijn verhoord.\nAls iemand zijn broeder een zonde ziet bedrijven die niet voert tot de dood, moet hij voor zijn broeder bidden,\nen God zal hem in leven houden, dat wil zeggen, als zijn zonde hem niet doodt.\nWant er is een zonde die voert tot de dood; hiervoor geldt mijn aansporing om te bidden niet.\nMaar hoewel elke verkeerde daad zonde is, brengt niet elke zonde de dood.\nWij weten dat een kind van God niet zondigt; de Zoon van God behoedt hem, en de boze heeft geen vat op hem.\nWij weten dat wij bij God horen, terwijl de hele boze wereld in de macht van de boze ligt.\nWij weten dat de Zoon van God gekomen is, en ons inzicht gegeven heeft\nom de waarachtige God te kennen, en wij zijn in de waarachti­ge God,\nwant wij zijn in Jezus Christus, zijn Zoon. Dit is de ware God, dit is eeuwig leven!\nKinderen, wacht u voor valse goden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Zingt voor de Heer een nieuw gezang,\nzijn lof weerklinke te midden der zijnen\nIsraël juiche zijn Schepper toe,\nLaat Sions zonen hun Koning begroeten.\nLooft zijn Naam in een heilige dans\nbespeelt voor Hem harp en citer.\nWant onze Heer, die zijn volk bemint,\nomkranst de verdrukten met zegekransen.\nJubelt dus heiligen, om uw triomf,\nviert feest in uw legerplaatsen.\nGaat met het lied van God in uw mond,\neen taak die zijn vromen tot eer strekt.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd ging Jezus met zijn leerlingen het land van Judea in, bleef daar enige tijd met hen en doopte er.\nMaar ook diende het doopsel toe, te Enom bij Salim, omdat daar veel water was;\nmen ging daarheen om zich te laten dopen.\nwas namelijk nog niet in de gevangenis geworpen.\nEnige leerlingen uit de kring van Johannes geraak­ten in een twistgesprek met een Jood over reini­gingskwes­ties.\nZij gingen naar Johannes en zeiden hem: 'Rabbi, de man die met u was aan de overkant van de Jordaan\nen over wie gij een getuigenis hebt gegeven: nu Hij aan het dopen is, lopen ze allemaal naar Hem toe.'\nJohannes gaf hun ten antwoord: 'Een mens kan zich niets toeëige­nen, tenzij het hem vanuit de hemel gegeven is.\nGij zijt zelf mijn getuigen, dat ik gezegd heb: Ik ben de Messias niet,\nmaar een gezondene om voor Hem uit te gaan.\nDe bruidegom is hij die de bruid heeft, maar de vriend van de bruidegom, die staat te luisteren of hij hem hoort,\nis al vol blijdschap wanneer hij de stem van de bruidegom verneemt.\nZo nu is mijn vreugde en ze is volkomen.\nHij moet groter worden ik kleiner.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -296,17 +244,8 @@
       "fasting": "",
       "gloria": true,
       "credo": true,
-      "readings": {
-        "first": "Uit profeet Jesaja 55,1-11.",
-        "second": "Uit de 1e brief van de apostel Johannes 5,1-9.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1,7-11."
-      },
-      "reading_texts": {
-        "first": "Zo spreekt de Heer: Hierheen! Hier is water, voor ieder die dorst heeft.  Kom, ook al heb je geen geld. Koop hier je voedsel en eet. Kom, koop voedsel zonder geld, koop wijn en melk zonder betaling.\nWaarom geld betalen voor iets dat geen brood is,\nje loon besteden aan wat niet verzadigen kan? Luister aandachtig naar mij, en je zult ruimschoots te eten hebben en genieten van een overvloedig maal.\nLeen mij je oor en kom bij mij, luister, en je zult leven. Ik sluit met jullie een eeuwigdurend verbond, als bevestiging van mijn liefde voor David.\nZie, hem had Ik tot getuige voor de volkeren aangesteld, tot vorst en gebieder over de naties.\nZie, zo komt nu een volk, dat gij niet kent, naar u toe, en een volk dat u niet kent, snelt op u af, omwille van Jahwe, uw God, en wegens de Heilige van Israël, omdat Hij u luister heeft verleend.\nZoekt Jahwe, nu Hij te vinden is, roept Hem aan: Hij is nabij,\nDe zondaar moet zijn weg verlaten en de boosdoener zijn gedachten; en terugkeren naar de Heer, die zich over hem erbarmen zal, naar onze God, die immers rijkelijk vergeeft.\nWant mijn gedachten zijn niet uw gedachten, en uw wegen niet mijn wegen, zo luidt de godsspraak van de Heer,\nwant zoals de hemel hoger is dan de aarde, zo gaan ook mijn wegen uw wegen te boven, en mijn gedachten uw gedachten.\nWant zoals de regen en de sneeuw uit de hemel neerdalen en daarheen pas terugkeren, wanneer zij de aarde hebben gedrenkt, haar hebben bevrucht en met planten bedekt, wanneer zij zaad hebben gegeven aan de zaaier, en brood aan de eter;\nzo zal het ook gaan met het woord; dat komt uit mijn mond, het keert niet vruchteloos naar Mij terug,\nhet keert pas weer, wanneer het Mijn wil volbracht heeft en zijn zending heeft vervuld.”\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Ja, God is mijn heil, ik verlaat mij op Hem,\nik hoef voor geen onheil te vrezen.\nDe Heer is mijn sterkte, de Heer geeft mij kracht,\nHij toont zich mijn helper en redder.\nGij zult in vreugde water putten\naan de bronnen van uw Redder.\nBrengt dank aan de Heer en huldigt zijn Naam,\nverkondigt de volken zijn machtige daden,\nmaakt alom zijn grootheid bekend.\nZingt luid voor de Heer, die wonderen deed,\nlaat heel de aarde het horen.\nVerheugt u en juicht, gij die Sion bewoont,\nwant Israëls Heilige woont in uw midden.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Dierbaren, iedereen die gelooft dat Jezus de verlosser is, is een kind van God. Welnu,\nwie de vader liefheeft bemint ook het kind.\nWillen wij God liefhebben en zijn geboden onder­hou­den,\ndan moeten wij ook Gods kinderen liefhebben. Dat is onze maatstaf.\nGod bemin­nen wil zeggen zijn geboden onderhouden,\nen zijn geboden zijn niet moeilijk te onder­houden,\nwant ieder die uit God geboren is overwint de wereld. En het wapen\nwaarmee wij de wereld overwinnen is geen ander dan ons geloof.\nNiemand kan de wereld overwinnen dan hij die gelooft dat Jezus de Zoon van God is.\nHij is het die gekomen is met water en bloed, Jezus Christus. Hij is gekomen niet door water alleen,\nmaar door water en door bloed. De Geest betuigt het, omdat de Geest de waarheid is.\nWant er zijn drie getuigen,\nde Geest, het water en het bloed, en deze drie stemmen overeen.\nAls wij het getuigenis van mensen aannemen, dan zeker dat van God, dat zoveel groter gezag heeft;\nGod zelf waarborgt het getuige­nis, dat Hij heeft afgelegd aangaande zijn Zoon.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd predikte Johannes: 'Na mij komt die sterker is dan ik, en ik ben niet waardig te bukken en de riem van zijn sandalen los te maken.\nIk heb u gedoopt met water, maar Hij zal u dopen met de heilige Geest.'\nIn die tijd vertrok Jezus uit Nazaret in Galilea en liet zich in de Jordaan door Johannes dopen.\nEn op hetzelfde ogenblik dat Hij uit het water opsteeg, zag Hij de hemel openscheu­ren en de Geest als een duif op zich neerdalen.\nEn er kwam een stem uit de hemel: 'Gij zijt mijn Zoon, mijn veelgelief­de; in U heb Ik welbehagen.'\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -314,16 +253,8 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Uit de brief aan de Hebreeën 1,1-6.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1,14-20."
-      },
-      "reading_texts": {
-        "first": "Broeders en zusters, nadat God eertijds op velerlei wijzen en langs velerlei wegen door de profeten, tot de voorouders gesproken heeft,\nheeft Hij nu de tijd ten einde loopt tot ons gesproken door zijn Zoon, die Hij heeft aangewezen als enig erfgenaam en door wie Hij de wereld heeft geschapen.\nIn hem schittert Gods luister, Hij is zijn evenbeeld, Hij schraagt de schepping met zijn machtig woord;\nHij heeft, na de reiniging van de zonden te hebben voltrokken, plaatsgenomen aan de rechterzijde van Gods hemelse majesteit,\nver verheven boven de engelen omdat Hij een eerbiedwaardiger naam heeft ontvangen dan zij.\nTegen wie van de engelen heeft God immers ooit gezegd: ‘Jij bent mijn zoon, ik heb je vandaag verwekt’? Of: ‘Ik zal een vader voor hem zijn, en hij voor mij een zoon’?\nMaar wanneer Hij de eerstgeborene de wereld weer binnenleidt, zegt Hij: ‘Laten al Gods engelen hem eer bewijzen.’\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "De Heer is koning, de aarde mag juichen,\nblij zijn de landen rondom de zee.\nrecht en gerechtigheid dragen zijn troon.\nDe hemel verkondigt zijn heiligheid\nen alle volken aanschouwen zijn glorie.\nVoor Hem werpen alle goden zich neer.\nWant heel de aarde staat onder uw macht,\nGij zijt de hoogste der goden\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "Nadat Johannes was gevangen genomen, ging Jezus naar Galilea en verkondigde er Gods Blijde Boodschap.\nHij zeide: 'De tijd is vervuld en het Rijk Gods is nabij; bekeert u en gelooft in de Blijde Boodschap.'\nToen Hij eens langs het meer van Galilea liep, zag Hij Simon en de broer van Simon, Andreas,\nterwijl zij bezig waren het net uit te werpen in het meer; zij waren namelijk vissers.\nJezus sprak tot hen: 'Komt, volgt Mij, Ik zal maken dat gij vissers van mensen wordt.'\nTerstond lieten zij hun netten in de steek en volgden Hem.\nIets verder gaande zag Hij Jacobus, de zoon van Zebedeüs en diens broer Johannes;\nook zij waren in de boot bezig met hun netten klaar te maken.\nOnmiddellijk riep Hij hen. Zij lieten hun vader Zebedeüs met de dagloners in de boot achter en volgden Hem.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -331,16 +262,8 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Uit de brief aan de Hebreeën 2,5-12.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1,21-28."
-      },
-      "reading_texts": {
-        "first": "Broeders en zusters, de komende wereld, waarover wij hier spreken,\nheeft de Heer niet onder het gezag van engelen gesteld.\nVeeleer geldt dit getuigenis, ooit door iemand afgelegd:\n‘Wat is de mens dat u aan hem denkt,\nhet mensenkind dat u naar hem omziet?\nU hebt hem voor korte tijd lager dan de engelen geplaatst;\nU hebt hem met eer en luister gekroond,\nalles hebt U aan hem onderworpen.’\nDoordat Hij alles aan hem onderworpen heeft, rest er niets dat niet onder zijn gezag is gesteld.\nDat alles aan Hem onderworpen is, zien wij echter nu nog niet;\nwel zien we dat Jezus – die voor korte tijd lager dan de engelen geplaatst was\nopdat zijn dood door Gods genade iedereen ten goede zou komen –\nvanwege zijn lijden en dood nu met eer en luister gekroond is.\nWant om vele kinderen in zijn luister te laten delen achtte God, voor wie\nen door wie alles bestaat, het passend de bereider van hun redding\ndoor het lijden naar de uiteindelijke volmaaktheid te voeren.\nHij die heiligt en zij die geheiligd worden hebben een en dezelfde oorsprong,\nen daarom schaamt Hij zich er niet voor hen zijn broeders en zusters te noemen\nwanneer Hij zegt: ‘Ik zal uw naam bekendmaken aan mijn broeders en zusters,\nu loven in de kring van mijn volk.’\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Heer, onze Heer,\nhoe ontzagwekkend is uw Naam op aarde!\nWat is dan de sterveling dat U aan hem denkt,\nhet mensenkind dat U naar hem omziet?\nNiet veel minder dan een engel hebt Gij hem geschapen,\nhem omkleed met schoonheid en met pracht;\nheel uw schepping aan hem onderworpen,\nalles aan zijn voeten neergelegd.\nRunderen en schapen overal,\nook de wilde dieren op de velden;\nvogels in de lucht en vissen in de zee,\nal wat wemelt in de oceanen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd kwamen Jezus en zijn leerlingen in Kafar­naüm,\nen op de eerstvolgende sabbat ging Hij naar de synagoge, waar Hij als leraar optrad.\nDe mensen waren buiten zichzelf van verbazing over zijn leer,\nwant Hij onderrichtte hen niet zoals de schriftgeleerden, maar als iemand die gezag bezit.\nEr bevond zich in hun synago­ge juist een man die in de macht was van een onreine geest\nen luid begon te schreeuwen.\n'Jezus van Nazaret, wat hebt Gij met ons te maken? Ge zijt gekomen\nom ons in het verderf te storten. Ik weet, wie Gij zijt: de heilige Gods.'\nJezus voegde hem dreigend toe: 'Zwijg stil en ga uit hem weg.'\nDe onreine geest schudde hem heen en weer,\ngaf nog een luide schreeuw en ging uit hem weg.\nAllen stonden zo verbaasd, dat ze onder elkaar vroegen: 'Wat betekent dat toch?\nEen nieuwe leer met gezag! Hij geeft bevel aan de onreine geesten en ze gehoorzamen Hem.'\nSnel verspreidde zijn faam zich naar alle kanten over heel de streek van Galilea.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -348,16 +271,8 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Uit de brief aan de Hebreeën 2,14-18.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1,29-39."
-      },
-      "reading_texts": {
-        "first": "Broeders en zusters, omdat de kinderen van mensen zijn van vlees en bloed zijn, is God mens geworden in Jezus Christus\nom door zijn dood definitief af te rekenen met de heerser over de dood, de duivel,\nen zo allen te bevrijden die slaaf waren van hun levenslange angst voor de dood.\nHet moge duidelijk zijn: Hij is niet begaan met het lot van engelen, Hij is begaan met het lot van de nakomelingen van Abraham.\nDaarom moest Hij in alles gelijk worden aan zijn broeders en zusters; alleen dan zou Hij in aangelegenheden\ntussen God en zijn volk een barmhartige en betrouwbare hogepriester zijn, die verzoening bewerkt voor hun zonden.\nJuist omdat Hij zelf op de proef werd gesteld en het lijden volbracht heeft, kan Hij ieder die beproefd wordt bijstaan.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Verheerlijkt de Heer en aanbidt zijn Naam,\nverkondigt de volken zijn daden.\nBezingt Hem en tokkelt de snaren voor Hem,\nverhaalt al zijn wondere werken.\nGaat groot op de heilige Naam van de Heer,\nverheugt u, gij die Hem aanhangt.\nVerlaat u op Hem, op zijn machtige arm,\nblijft altijd zijn Aanschijn zoeken.\nGij, kroost van zijn dienaar Abraham,\ngij zonen van Jakob, zijn welbeminde.\nDe Heer, Hij is onze enige God,\nwat Hij beslist geldt voor heel de aarde.\nVoor eeuwig blijft zijn verbond van kracht,\nwat Hij beloofd heeft voor duizend geslachten.\nDe bond die Hij vroeger met Abraham sloot,\nde eed die Hij Isaäk eens heeft gezworen.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd kwam Jezus uit de synagoge kwam, en ging Hij met Jakobus en Johannes naar het huis van Simon en Andreas.\nDe schoonmoeder van Simon lag met koorts te bed; zij spraken Hem aanstonds over haar.\nHij ging naar haar toe, pakte ze bij de hand en deed haar opstaan: zij werd vrij van koorts en bediende hen.\nIn de avond, na zonsondergang, bracht men allen die lijdend of bezeten waren bij Hem.\nHeel de stad stroomde voor de deur samen.\nVelen die aan allerhande ziekten leden, genas Hij en Hij dreef tal van geesten uit,\nmaar Hij liet niet toe dat de boze geesten spraken, omdat zij Hem kenden.\nVroeg, nog diep in de nacht, stond Hij op, ging naar buiten\nen begaf zich naar een eenzame plaats, waar Hij bleef bidden.\nSimon en zijn metgezellen kwamen Hem achterop\nen toen ze Hem gevonden hadden, zeiden ze: 'Iedereen zoekt U.'\nHij antwoordde hun: 'Laten we ergens anders heen gaan, naar de dorpen in de omtrek,\nopdat Ik ook daar kan prediken. Daartoe ben Ik immers uitgegaan.'\nHij trok door heel Galilea, predikte in hun synagogen en dreef de boze geesten uit.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     },
@@ -365,29 +280,22 @@
       "fasting": "",
       "gloria": false,
       "credo": false,
-      "readings": {
-        "first": "Uit de brief aan de Hebreeën 3,7-14.",
-        "gospel": "Uit het heilig Evangelie van onze Heer Jezus Christus volgens Marcus 1,40-45."
-      },
-      "reading_texts": {
-        "first": "Broeders en zusters, de heilige Geest zegt: ‘Horen jullie vandaag zijn stem,\nwees dan niet koppig, als tijdens de opstand, toen jullie mij beproefden in de woestijn,\nwaar jullie voorouders mij op de proef stelden en tartten, hoewel ze mijn daden hadden gezien,\nveertig jaar lang.  Daarom werd die generatie door mijn woede getroffen, Ik zei:\n“Altijd weer dwaalt hun hart, mijn wegen kennen ze niet.”\nEn in mijn toorn heb Ik gezworen: “Nooit zullen ze binnengaan in mijn rust.”\nZie er dus op toe, broeders en zusters, dat niemand van u door een kwaadwillig,\nongelovig hart afvallig wordt van de levende God,\nmaar wijs elkaar terecht, elke dag dat dit ‘vandaag’ nog geldt,\nopdat niemand van u halsstarrig wordt omdat hij door zonde verleid werd.\nWant alleen als we tot het einde toe resoluut vasthouden aan ons aanvankelijk vertrouwen,\nblijven we deelgenoten van Christus.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "psalm": "Komt, laat ons aanbiddend ter aarde vallen,\nneerknielen voor Hem die ons schiep.\nHij is onze God en wij zijn volk,\nHij is de herder en wij zijn kudde.\nweest niet halsstarrig als eens in Meriba,\nzoals in Massa in de woestijn;\nWaar uw vaderen Mij wilden tarten\nofschoon zij mijn daden hadden gezien.\nVeertig jaar stond dit volk mij tegen;\nIk sprak : zij zijn toch een dolend volk\nzij kennen mijn wegen niet.\nDaarom heb Ik in mijn gramschap gezworen:\nnimmer vinden zij rust bij mij.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "second": "Bron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org",
-        "gospel": "In die tijd kwam een melaatse bij Jezus die op zijn knieën viel en Hem smeekte: 'Als Gij wilt, kunt Gij mij reinigen.'\nDoor medelijden bewogen stak Hij de hand uit en raakte hem aan en sprak tot hem: 'Ik wil, word rein.'\nTerstond verdween de melaatsheid en was hij gereinigd.\nTerwijl Hij hem wegstuurde, vermaande Hij op strenge toon:\n'Zorg ervoor dat ge aan niemand iets zegt, maar ga u laten zien aan de priester\nen offer voor uw reiniging wat Mozes heeft voorgeschreven, om ze het bewijs te leveren.'\nEenmaal vertrokken begon de man zijn verhaal overal in het openbaar te vertellen\nen ruchtbaar­heid aan de zaak te geven, met het gevolg,\ndat Jezus niet meer openlijk in de stad kon komen, maar buiten op eenzame plaatsen verbleef.\nToch kwamen de mensen van alle kanten naar Hem toe.\nBron : Petrus Canisius bijbelvertaling & vernieuwingen\nOm de bijbellezingen iedere morgen in Uw mailbox te ontvangen, kunt u zich hier inschrijven :\ndagelijksevangelie.org"
-      },
+      "readings": {},
+      "reading_texts": {},
+      "collect_la": "",
+      "collect_title": ""
+    },
+    "2027-01-15": {
+      "fasting": "Wekelijkse onthoudingsdag (vrijdag)",
+      "gloria": false,
+      "credo": false,
+      "readings": {},
+      "reading_texts": {},
       "collect_la": "",
       "collect_title": ""
     }
   },
   "upcoming_saints": [
-    {
-      "date": "31 dec",
-      "mmdd": "12-31",
-      "name": "H. Silvester I, paus",
-      "rank": "Vrije gedachtenis",
-      "color": "white",
-      "color_nl": "Wit"
-    },
     {
       "date": "1 jan",
       "mmdd": "01-01",
@@ -2017,6 +1925,14 @@
       "mmdd": "12-30",
       "name": "Kersttijd",
       "rank": "Gedachtenis",
+      "color": "white",
+      "color_nl": "Wit"
+    },
+    {
+      "date": "31 dec",
+      "mmdd": "12-31",
+      "name": "H. Silvester I, paus",
+      "rank": "Vrije gedachtenis",
       "color": "white",
       "color_nl": "Wit"
     }
