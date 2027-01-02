@@ -226,14 +226,6 @@ SUMMARY:Heilige Mis Tweede zondag door het jaar
 UID:20270117-1000-kathedralebasiliekstbavol-heiligemistweedezond@rkhaarlem.nl
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:vrijdag 1 januari\, 10:00 uur - St. Bavo Kathedraal Haarlem\nHeilige Mis Heilige Maria\, Moeder van God\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
-DTEND:20270101T101500Z
-LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
-DTSTART:20270101T090000Z
-SUMMARY:Heilige Mis Heilige Maria\, Moeder van God
-UID:20270101-1000-kathedralebasiliekstbavol-heiligemisheiligemar@rkhaarlem.nl
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Angelusgebed in Mariakapel St. Bavo\nAdres: Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem\nBron: https://rkhaarlem.nl/vieringen/
 DTEND:20270217T111500Z
 LOCATION:Kathedrale Basiliek St. Bavo\, Leidsevaart 146\, 2014 HE Haarlem
